@@ -1,0 +1,105 @@
+{
+  "controller_seed": 44,
+  "selection": "seed closest to median aggregate held-out SPL across the displayed policies and maps",
+  "rollout_noise_seed": 2002,
+  "paths_per_panel": 6,
+  "euler_steps": 40,
+  "panels": [
+    {
+      "scene": "Navigation",
+      "map": "zigzag",
+      "policy": "GRPO",
+      "shown_successes": 5,
+      "shown_collisions": 0,
+      "full_test_spl": 0.41584232449531555
+    },
+    {
+      "scene": "Navigation",
+      "map": "u_trap",
+      "policy": "GRPO",
+      "shown_successes": 4,
+      "shown_collisions": 0,
+      "full_test_spl": 0.4250905215740204
+    },
+    {
+      "scene": "Navigation",
+      "map": "deep_wall",
+      "policy": "GRPO",
+      "shown_successes": 4,
+      "shown_collisions": 0,
+      "full_test_spl": 0.4841196537017822
+    },
+    {
+      "scene": "Navigation",
+      "map": "zigzag",
+      "policy": "Branching GRPO + AE",
+      "shown_successes": 5,
+      "shown_collisions": 0,
+      "full_test_spl": 0.3871626555919647
+    },
+    {
+      "scene": "Navigation",
+      "map": "u_trap",
+      "policy": "Branching GRPO + AE",
+      "shown_successes": 5,
+      "shown_collisions": 0,
+      "full_test_spl": 0.3964122533798218
+    },
+    {
+      "scene": "Navigation",
+      "map": "deep_wall",
+      "policy": "Branching GRPO + AE",
+      "shown_successes": 4,
+      "shown_collisions": 0,
+      "full_test_spl": 0.46521034836769104
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "zigzag",
+      "policy": "GRPO + dual feedback",
+      "shown_successes": 5,
+      "shown_collisions": 0,
+      "full_test_spl": 0.4125489592552185
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "u_trap",
+      "policy": "GRPO + dual feedback",
+      "shown_successes": 4,
+      "shown_collisions": 0,
+      "full_test_spl": 0.4173963963985443
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "deep_wall",
+      "policy": "GRPO + dual feedback",
+      "shown_successes": 0,
+      "shown_collisions": 6,
+      "full_test_spl": 0.0
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "zigzag",
+      "policy": "Branching GRPO + dual feedback + AE",
+      "shown_successes": 5,
+      "shown_collisions": 0,
+      "full_test_spl": 0.40348580479621887
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "u_trap",
+      "policy": "Branching GRPO + dual feedback + AE",
+      "shown_successes": 4,
+      "shown_collisions": 0,
+      "full_test_spl": 0.3853626847267151
+    },
+    {
+      "scene": "Joint navigation + tilt",
+      "map": "deep_wall",
+      "policy": "Branching GRPO + dual feedback + AE",
+      "shown_successes": 0,
+      "shown_collisions": 6,
+      "full_test_spl": 0.00012794155918527395
+    }
+  ]
+}

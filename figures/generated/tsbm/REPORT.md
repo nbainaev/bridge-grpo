@@ -4,7 +4,7 @@ The original frozen bridge checkpoints and local TSBM corrector came from bridge
 Six controller seeds were paired, with the original three included.
 All methods share the 4,546-parameter SiLU controller within their task.
 The navigation runs apply the archived terminal-only reward consistently to Zigzag, U-trap, and Deep Wall. They use the frozen navigation DSBM without a marginal corrector. The tilt runs use the archive’s finite-basis TSBM corrector with the frozen 4→2 DSBM.
-AM2 and navigation AM use differentiable surrogate rewards. Local RAM and the TSBM corrector use the archived adaptations.
+AM2 and navigation AM use differentiable surrogate rewards. RAM uses the archive’s rollout-based one-step estimator. The TSBM corrector also uses the archived adaptation.
 Navigation AUC is integrated over rollout transitions. Tilt AUC integrates Sliced W1 over equal stages. Reported CIs bootstrap paired differences across controller seeds. Training times exclude evaluation, include correction during training and reflect concurrent execution.
 
 | Task | Method | Final SPL or SW1 | AUC | Final minus GRPO (95% CI) | AUC minus GRPO (95% CI) | Train CPU s (median) | Train wall s (median) | CPU % (median) |
