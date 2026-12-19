@@ -128,7 +128,7 @@ def curves(manifest, rows, out):
             ax.plot(x, y_mean, color=color, label=METHOD_LABEL[method], lw=1.6)
             ax.fill_between(x, y_mean - sem, y_mean + sem, color=color, alpha=0.07, linewidth=0)
         ax.axvline(80, color=INK, ls="--", lw=1, alpha=0.6)
-        ax.set_title(MAP_LABEL[name], loc="left", fontweight="semibold", color=INK)
+        ax.set_title(MAP_LABEL[name], loc="left", fontweight="bold", color=INK)
         ax.set_xlabel("Training batches", color=INK)
         ax.set_xticks([0, 80, 160, 240])
         ax.grid(axis="y", color=BORDER, alpha=0.45, linewidth=0.7)
@@ -201,7 +201,7 @@ def stages_figure(cloud, out):
     modes = cloud["modes"]
     sample = np.random.default_rng(42).choice(len(modes), size=20, replace=False)
     for col, stage in enumerate(cloud["stages"]):
-        axes[0, col].set_title(stage, fontsize=12, weight="semibold", color=INK, pad=10)
+        axes[0, col].set_title(stage, fontsize=12, weight="bold", color=INK, pad=10)
     for row, name in enumerate(cloud["map_names"]):
         paths, collided, success = (
             cloud[f"{name}_{key}"] for key in ("paths", "collisions", "success")
@@ -214,7 +214,7 @@ def stages_figure(cloud, out):
                     xy[:, 0],
                     xy[:, 1],
                     lw=0.6,
-                    color=SOURCE_COLORS[modes[index]],
+                    color=SOURCE_COLORS[2 if collided[stage, index, -1] else modes[index]],
                     alpha=0.20,
                     zorder=3,
                 )
@@ -224,7 +224,7 @@ def stages_figure(cloud, out):
             ax.text(
                 0.03,
                 0.04,
-                f"{100 * success[stage].mean():.0f}% success",
+                f"{100 * success[stage].mean():.1f}% success",
                 transform=ax.transAxes,
                 ha="left",
                 fontsize=8.5,
@@ -232,7 +232,7 @@ def stages_figure(cloud, out):
                 zorder=6,
                 bbox={"facecolor": "white", "edgecolor": "none", "pad": 2.8, "alpha": 0.9},
             )
-        axes[row, 0].set_ylabel(MAP_LABEL[name], fontsize=11, weight="semibold", color=INK)
+        axes[row, 0].set_ylabel(MAP_LABEL[name], fontsize=11, weight="bold", color=INK)
         method = METHOD_LABEL[str(cloud[f"{name}_method"])]
         axes[row, 2].text(
             0.98,
@@ -325,7 +325,7 @@ def diffusion_gif(cloud, out, name):
     for index, ax in enumerate(axes):
         setup_map(ax, cloud, name)
         label = cloud["stages"][index] if index < 2 else method + " after fine-tuning"
-        ax.set_title(label, fontsize=10.4, color=INK, weight="semibold", pad=8)
+        ax.set_title(label, fontsize=10.4, color=INK, weight="bold", pad=8)
         plots.append(ax.scatter([], [], s=10, linewidths=0, zorder=4))
         subtitles.append(
             ax.text(
@@ -364,7 +364,7 @@ def diffusion_gif(cloud, out, name):
             plot.set_offsets(paths[index, :, step])
             plot.set_facecolors(particle_colors(modes, collided[index, :, step], alpha=0.78))
             subtitles[index].set_text(
-                f"{100 * success[index].mean():.0f}% success" if step == last else ""
+                f"{100 * success[index].mean():.1f}% success" if step == last else ""
             )
         return [time, *plots, *subtitles]
 

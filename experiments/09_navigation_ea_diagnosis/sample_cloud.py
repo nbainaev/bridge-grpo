@@ -25,10 +25,12 @@ def select_methods(results, manifest):
 
 
 @torch.no_grad()
-def sample(archive, results, output, particles, visual_seed):
+def sample(archive, results, output, particles, visual_seed, method=None):
     d.init_worker(archive)
     manifest = json.loads((results / "manifest.json").read_text())
-    winners = select_methods(results, manifest)
+    if method is not None and method not in manifest["methods"]:
+        raise ValueError(f"{method} is absent from the run matrix")
+    winners = dict.fromkeys(manifest["maps"], method) if method else select_methods(results, manifest)
     pretrained, _ = d.BRIDGE.load()
     # The archive's pretraining initializes the forward network from this seed.
     torch.manual_seed(2026)
@@ -85,8 +87,9 @@ def main():
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--particles", type=int, default=768)
     parser.add_argument("--visual-seed", type=int, default=42)
+    parser.add_argument("--method", help="Use the same completed method for every map")
     args = parser.parse_args()
-    sample(args.archive, args.results, args.output, args.particles, args.visual_seed)
+    sample(args.archive, args.results, args.output, args.particles, args.visual_seed, args.method)
 
 
 if __name__ == "__main__":
