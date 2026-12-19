@@ -106,14 +106,13 @@ def summary(manifest, rows, out):
 
 def curves(manifest, rows, out):
     fig, axes = plt.subplots(1, 3, figsize=(12.8, 4.65), sharey=True)
-    colors = {
-        "grpo": "#245f84",
-        "am": "#664e92",
-        "ram": "#536674",
-        "branch_grpo": "#2f9296",
+    styles = {
+        "grpo": ("#0067b1", "-"),
+        "am": ("#c44900", "--"),
+        "ram": ("#00836b", "-."),
     }
     for ax, name in zip(axes, manifest["maps"], strict=True):
-        for method, color in colors.items():
+        for method, (color, linestyle) in styles.items():
             if method not in manifest["methods"]:
                 continue
             runs = [rows[name, method, seed]["trace"] for seed in manifest["seeds"]]
@@ -121,7 +120,7 @@ def curves(manifest, rows, out):
             y = np.asarray([[item["spl"] for item in run] for run in runs])
             y_mean = y.mean(axis=0)
             sem = y.std(axis=0, ddof=1) / np.sqrt(len(y))
-            ax.plot(x, y_mean, color=color, label=METHOD_LABEL[method], lw=1.6)
+            ax.plot(x, y_mean, color=color, linestyle=linestyle, label=METHOD_LABEL[method], lw=1.9)
             ax.fill_between(x, y_mean - sem, y_mean + sem, color=color, alpha=0.07, linewidth=0)
         ax.axvline(80, color=INK, ls="--", lw=1, alpha=0.6)
         ax.set_title(MAP_LABEL[name], loc="left", fontweight="bold", color=INK)
@@ -135,7 +134,7 @@ def curves(manifest, rows, out):
         handles,
         labels,
         loc="lower center",
-        ncol=4,
+        ncol=3,
         frameon=False,
         fontsize=8,
         bbox_to_anchor=(0.5, 0.015),
@@ -375,7 +374,9 @@ def main():
     parser.add_argument("--results", required=True, type=Path)
     parser.add_argument("--cloud", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--gif-map", choices=MAP_LABEL, default="deep_wall")
+    parser.add_argument(
+        "--gif-map", choices=MAP_LABEL, action="append", help="Render selected maps instead of all maps"
+    )
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     manifest, rows = read_matrix(args.results)
@@ -383,7 +384,8 @@ def main():
     curves(manifest, rows, args.output)
     with np.load(args.cloud) as cloud:
         stages_figure(cloud, args.output)
-        diffusion_gif(cloud, args.output, args.gif_map)
+        for name in args.gif_map or manifest["maps"]:
+            diffusion_gif(cloud, args.output, name)
 
 
 if __name__ == "__main__":
