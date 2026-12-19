@@ -24,7 +24,7 @@ METHOD_LABEL = {
     "ea4_batch_aux": "AE with batch-normalized imitation",
     "ea2": "AE with half-sized shift",
     "am": "Adjoint Matching",
-    "ram": "Local RAM",
+    "ram": "RAM",
     "branch_grpo": "Branching GRPO",
     "branch_ea": "Branching GRPO + AE",
 }
@@ -106,20 +106,16 @@ def summary(manifest, rows, out):
 
 def curves(manifest, rows, out):
     fig, axes = plt.subplots(1, 3, figsize=(12.8, 4.65), sharey=True)
-    colors = (
-        "#245f84",
-        "#b6513c",
-        "#e49950",
-        "#984e73",
-        "#3b826e",
-        "#9b7250",
-        "#664e92",
-        "#536674",
-        "#2f9296",
-        "#b07f33",
-    )
+    colors = {
+        "grpo": "#245f84",
+        "am": "#664e92",
+        "ram": "#536674",
+        "branch_grpo": "#2f9296",
+    }
     for ax, name in zip(axes, manifest["maps"], strict=True):
-        for method, color in zip(manifest["methods"], colors, strict=True):
+        for method, color in colors.items():
+            if method not in manifest["methods"]:
+                continue
             runs = [rows[name, method, seed]["trace"] for seed in manifest["seeds"]]
             x = np.asarray([item["update"] for item in runs[0]])
             y = np.asarray([[item["spl"] for item in run] for run in runs])
@@ -139,7 +135,7 @@ def curves(manifest, rows, out):
         handles,
         labels,
         loc="lower center",
-        ncol=5,
+        ncol=4,
         frameon=False,
         fontsize=8,
         bbox_to_anchor=(0.5, 0.015),
