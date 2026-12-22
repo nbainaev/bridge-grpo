@@ -17,7 +17,7 @@ args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 files = [
     root / "configs/pusht.yaml",
-    root / "experiments/08_pusht_bridge/requirements-colab.txt",
+    root / "experiments/push_t/requirements-colab.txt",
     *(root / "src/bridge_grpo" / filename for filename in ("__init__.py", "config.py", "io.py")),
     *sorted((root / "src/bridge_grpo/pusht").glob("*.py")),
 ]
@@ -77,7 +77,7 @@ PROJECT = Path("/content/bridge_grpo_pusht")
 with zipfile.ZipFile(io.BytesIO(bundle)) as archive:
     archive.extractall(PROJECT)
 
-requirements = PROJECT / "experiments/08_pusht_bridge/requirements-colab.txt"
+requirements = PROJECT / "experiments/push_t/requirements-colab.txt"
 subprocess.run([sys.executable, "-m", "pip", "install", "-r", str(requirements)], check=True)
 '''
 

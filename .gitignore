@@ -22,3 +22,32 @@ data/checkpoints/*
 
 # Figures produced by runs; the four webp files of the preprint are tracked.
 task.md
+
+# Imported study artifacts and analysis caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log
+*.npz
+*.npy
+*.pkl
+*.pt
+# Generated per-run controller snapshots and large rollout caches
+studies/**/results/**/*.pt
+studies/**/results/**/refs_*.npz
+
+.uv-cache/
+
+checkpoints/
+!checkpoints/**/*.pt
+# Frozen inputs used directly by the archived study runners.
+!studies/terminal-tilt-single-base/models/base.pt
+!studies/terminal-tilt-multi-base/bases/*/models/base.pt
+!experiments/mnist15/vendor/mnist_sb_light/weights/backbone_end.pt
+!experiments/mnist15/vendor/mnist_sb_light/weights/finetuning_end.pt
+!experiments/mnist15/vendor/mnist_sb_light/weights/scaler.pt
+!experiments/mnist15/models/*.pt
+!experiments/mnist15/results/
+!experiments/mnist15/results/**/*.pt

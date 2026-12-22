@@ -1,6 +1,5 @@
 # Number of Euler steps and grid resolution of the reference (preprint 9, action 2).
 name: 04_discretization_and_grid
-plan: experiments/04_discretization_and_grid/plan.md
 status: planned
 provenance: Bridge_GRPO_preprint.md, section 9, first-priority action 2
 bridge: tsbm_toy_8to4

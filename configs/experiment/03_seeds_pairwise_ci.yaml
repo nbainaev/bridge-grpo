@@ -1,6 +1,5 @@
 # Several seeds, a large final sample and paired confidence intervals (preprint 9, action 1).
 name: 03_seeds_pairwise_ci
-plan: experiments/03_seeds_pairwise_ci/plan.md
 status: planned
 provenance: Bridge_GRPO_preprint.md, section 9, first-priority action 1
 bridge: tsbm_toy_8to4

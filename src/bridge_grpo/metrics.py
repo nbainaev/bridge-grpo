@@ -23,3 +23,15 @@ def quadrant_tv(p_hat, q_hat) -> float:
 def evaluate_policy(*args, **kwargs) -> dict:
     """J, SE(J), KL, mean reward, quadrant probabilities on common test starts; stub."""
     raise NotImplementedError("port from notebooks/Bridge_GRPO_AM_comparison.ipynb")
+
+
+def normalized_trapezoid_auc(x, y):
+    import numpy as np
+
+    x=np.asarray(x,dtype=float); y=np.asarray(y,dtype=float)
+    if len(x)<2 or x[-1] <= x[0]: raise ValueError("AUC needs at least two increasing x values")
+    return float(np.trapezoid(y,x)/(x[-1]-x[0]))
+
+def mean_ci_from_summary(mean, low, high):
+    """Return archived interval endpoints without recomputing or pooling them."""
+    return float(mean), float(low), float(high)

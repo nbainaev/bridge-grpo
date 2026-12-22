@@ -1,6 +1,5 @@
 # Adjoint Matching on a smooth approximation of the step reward (preprint 9, action 4).
 name: 06_am_sigmoid_surrogate
-plan: experiments/06_am_sigmoid_surrogate/plan.md
 status: planned
 provenance: Bridge_GRPO_preprint.md, section 9, first-priority action 4
 bridge: tsbm_toy_8to4

@@ -22,14 +22,13 @@ class ConfigTest(unittest.TestCase):
         for group in GROUPS:
             self.assertTrue(self.store.table(group), group)
 
-    def test_every_experiment_resolves_and_has_a_plan(self):
+    def test_every_legacy_experiment_matrix_resolves(self):
         experiments = self.store.table("experiment")
         self.assertEqual(len(experiments), 7)
         for name in experiments:
             spec, runs = load_experiment(self.store, name)
             self.assertEqual(spec["name"], name)
             self.assertTrue(runs, name)
-            self.assertTrue((repo_root() / spec["plan"]).is_file(), name)
             for run in runs:
                 self.assertEqual(run.results_dir(repo_root()).name, run.run_id)
 

@@ -1,32 +1,35 @@
 [project]
 name = "bridge-grpo"
 version = "0.1.0"
-description = "KL-regularized fine-tuning of pretrained diffusion bridges with terminal rewards (Bridge-GRPO)"
+description = "Black-box RL fine-tuning experiments for pretrained diffusion bridges"
 readme = "README.md"
-requires-python = ">=3.10"
-dependencies = [
-    "torch",
-    "numpy",
-    "scipy",
-    "matplotlib",
-    "pyyaml",
-]
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy==2.3.5", "torch==2.10.0", "matplotlib==3.10.8", "scipy", "pyyaml"]
+
+[dependency-groups]
+dev = ["pytest==9.0.2", "ruff"]
 
 [project.scripts]
 bridge-grpo = "bridge_grpo.cli:main"
 
-[dependency-groups]
-dev = [
-    "pytest",
-    "ruff",
-]
-
 [build-system]
-requires = ["uv_build>=0.12.12,<0.13.0"]
-build-backend = "uv_build"
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bridge_grpo"]
 
 [tool.pytest.ini_options]
+pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [tool.ruff]
 line-length = 100

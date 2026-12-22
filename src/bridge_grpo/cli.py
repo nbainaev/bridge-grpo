@@ -22,6 +22,7 @@ from pathlib import Path
 from bridge_grpo import repro, report
 from bridge_grpo.config import ConfigError, ConfigStore, RunSpec, load_experiment
 from bridge_grpo.io import read_json, utc_now
+from bridge_grpo.training import STUDY_PHASES, run_study, study_name
 from bridge_grpo.registry import Implementation, implementation
 
 PRETRAIN_SOURCE = "notebooks/TSBM_2D_AM_baseline.ipynb"
@@ -159,6 +160,10 @@ def cmd_pretrain(args: argparse.Namespace) -> int:
     return _refuse("pretrain", args.config, PRETRAIN_SOURCE)
 
 
+def cmd_study(args: argparse.Namespace) -> int:
+    return run_study(args.series, args.phase, args.workers)
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python -m bridge_grpo", description=__doc__.split("\n\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
@@ -194,11 +199,18 @@ def build_parser() -> argparse.ArgumentParser:
     reference.add_argument("--solver", required=True)
     pretrain = add("pretrain", "pretrain the base bridge [stub]", cmd_pretrain)
     pretrain.add_argument("--config", required=True, help="bridge config name")
+    for series, phases in STUDY_PHASES.items():
+        study = commands.add_parser(series, help=f"run archived {series} study phases")
+        study.add_argument("phase", choices=phases)
+        study.add_argument("--workers", type=int, default=1)
+        study.set_defaults(handler=cmd_study, series=series)
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
-    arguments = sys.argv[1:] if argv is None else argv
+    arguments = list(sys.argv[1:] if argv is None else argv)
+    if arguments and arguments[0] in {"bridge13", "bridge14"}:
+        arguments[0] = study_name(arguments[0])
     args = build_parser().parse_args(arguments)
     args.command_line = shlex.join(["python -m bridge_grpo", *arguments])
     try:

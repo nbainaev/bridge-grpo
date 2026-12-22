@@ -1,6 +1,5 @@
 # Pilot 2 of the preprint (section 7, Tables 2-3): discontinuous reward, no reward gradient.
 name: 02_step_bridge_grpo
-plan: experiments/02_step_bridge_grpo/plan.md
 status: ran_in_notebooks
 provenance: Bridge_GRPO_preprint.md, section 7, Tables 2-3 (seed 42)
 bridge: tsbm_toy_8to4

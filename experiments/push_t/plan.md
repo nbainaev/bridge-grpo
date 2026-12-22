@@ -5,13 +5,19 @@
 - Origin Skill — ARS experiment-agent
 - Origin Mode — code experiment
 - Origin Date — 2026-12-19
-- Verification Status — pending GPU run
-- Version Label — code_plan_v1
+- Verification Status — planned, no Push-T results
+- Version Label — code_plan_v2
 - Upstream Dependencies — report.md, gym-pusht 0.1.6, pinned lerobot/pusht demonstrations
 
 ## Question
 
 For a conditional action-chunk bridge, compare Adjoint Matching and policy-gradient controllers on the same reward-tilted action marginal. Measure how marginal matching translates to full closed-loop PushT success under a matched simulator-query and optimizer budget.
+
+## What transfers from the new studies
+
+- In the [extended obstacle-navigation study](../../figures/generated/tsbm/extended_navigation/REPORT.md), final SPL rose for all 30 map–method cells when the training budget tripled. Use the same fixed budget ladder for all Push-T methods and compare the curves over a common budget. The Push-T pilot determines feasible budget points before the held-out study runs.
+- In the [joint navigation study](../../figures/generated/tsbm/main_branching/REPORT.md), goal capture and marginal agreement could coexist with collisions. For Push-T, closed-loop success and success AUC are primary. Conditional action-marginal agreement, reference ESS, and chunk overlap diagnose the mechanism.
+- In the [branching terminal-tilt study](../../figures/generated/tsbm/branching/REPORT.md), direct imitation of successful exploratory continuations reduced AUC, while trajectory importance weighting had low ESS. Include a shared-prefix AE imitation arm and its no-shift control after validating their implementation. Compare against standard GRPO and branching alone on identical simulator-query and update budgets.
 
 ## Bridge and terminal reward
 
@@ -35,11 +41,13 @@ Corrector Matching fits the gradient of a conditional scalar potential to the Br
 | TSBM with PPO | Clipped reward-to-go score update without group centering |
 | TSBM with reward-weighted regression | Self-normalized importance-weighted maximum likelihood for the corrected endpoint tilt |
 
-Match optimizer passes, simulator contexts, and proposed chunks across fine-tuning arms. Warm-up simulator steps and corrector samples are recorded. Episode termination changes actual simulator steps and branching changes bridge evaluations, so compare on matched updates and common simulator-step support. A GPU pilot calibrates the feasible study budget.
+The table above describes the current runner. Planned extensions include RAM with the archived rollout-based estimator, branching GRPO with AE imitation, and an AE gate that admits proposals only when their regularized reward exceeds the best ordinary pilot. Implement and smoke-test each extension before adding it to the matched study. Log trigger rate, gain over ordinary retries, accepted proposals, and collision-free or successful completion under the unperturbed policy. If importance weighting is evaluated, report the proposal ESS separately.
+
+Match optimizer passes, simulator contexts, and proposed chunks across arms. Report actual simulator steps, bridge transitions with shared prefixes counted once, warm-up steps, and corrector samples. Use executed simulator steps as the primary learning-curve axis, compare over common support, and report optimizer updates separately. A GPU pilot calibrates the budget without using the held-out study seeds.
 
 ## Evaluation and outputs
 
-Pair reset seeds and sampler noise across methods. Report stock closed-loop success, final overlap, maximum environment reward, success time, and simulator-step and wall-time learning-curve AUC. Break out resets into three predetermined initial block-to-goal distance strata. Compare the learned conditional action marginal against self-normalized frozen samples with sliced Wasserstein distance. Report reference ESS and the best-of-N chunk reward alongside that estimate. Low ESS limits the interpretation of the empirical marginal diagnostic, especially on the binary reward.
+Pair reset seeds and sampler noise across methods. Report stock closed-loop success and success AUC over simulator steps, plus final overlap, maximum reward, success time, and wall time. Break out resets into the three predetermined initial block-to-goal distance strata. Report sliced Wasserstein distance against the self-normalized frozen action reference as a secondary metric, together with reference ESS and best-of-N chunk reward. Push-T has a manipulation-success metric and no validated shortest-path oracle for SPL.
 
 Runs save configuration, environment, source digests, frozen checkpoint SHA-256, full evaluation episodes, training trace, and resumable weights. Paired inference uses independent training seeds as replicates and reports pilot runs descriptively.
 

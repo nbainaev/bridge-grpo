@@ -1,6 +1,5 @@
 # Group size, advantage estimation and beta (preprint 9, action 3).
 name: 05_advantage_ablation
-plan: experiments/05_advantage_ablation/plan.md
 status: planned
 provenance: Bridge_GRPO_preprint.md, section 9, first-priority action 3
 bridge: tsbm_toy_8to4

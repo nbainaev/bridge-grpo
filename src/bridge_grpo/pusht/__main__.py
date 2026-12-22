@@ -32,7 +32,7 @@ from .simulator import (
 )
 
 ROOT = Path(__file__).resolve().parents[3]
-RESULTS = ROOT / "experiments/08_pusht_bridge/results"
+RESULTS = ROOT / "experiments/push_t/results"
 
 
 def json_write(path, data):
