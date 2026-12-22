@@ -38,14 +38,6 @@ For endpoint-only rewards, the KL-regularized optimum reweights the frozen bridg
 
 Each value is the mean fraction of the KL-regularized objective gap closed between the frozen bridge and the numerical optimum. Adjoint Matching used a smooth training surrogate for the hard step, and RAM used the paper’s endpoint adaptation. With four times the training iterations, Bridge-GRPO reached **86.5%** on the hard step, below the prespecified **90%** target. [Evaluation protocol and seed variation](paper.pdf)
 
-### MNIST 2 → 3 · Learning from a binary score
-
-Bridge-GRPO raised the fraction of outputs above the mean-intensity threshold from **17.6% to 71.5%**. The digit classifier still recognized **99.5%** of fine-tuned outputs as threes. [MNIST evaluation](paper.pdf)
-
-![Ten MNIST inputs and the corresponding outputs of the frozen bridge, Bridge-GRPO, RAM, and TSBM+RAM](assets/mnist_2_to_3.png)
-
-*Figure 1 from the paper. Each column uses the same input and sampling noise across methods. The Bridge-GRPO row shows seed 44, the highest-success seed of the three runs.*
-
 ### Obstacle navigation · Reaching a goal efficiently
 
 A frozen bridge carries particles toward a goal without accounting for walls. The controller receives a score after the rollout that combines goal arrival, obstacle crossings, and rounded path length. **SPL** rewards collision-free arrivals in proportion to shortest-path efficiency. **AUC SPL** measures SPL across training and captures how quickly the policy improves.
@@ -54,13 +46,35 @@ A frozen bridge carries particles toward a goal without accounting for walls. Th
 
 *Deep Wall. All three stages use the same starting particles and sampling noise. The fine-tuned panel uses the Bridge-GRPO checkpoint at 240 training batches.*
 
-| Map | Bridge-GRPO SPL | Adjoint Matching SPL | RAM SPL |
-| :--- | ---: | ---: | ---: |
-| Zigzag | 0.4235 | **0.4460** | 0.4237 |
-| U-trap | 0.4243 | **0.4431** | 0.4315 |
-| Deep Wall | 0.4809 | **0.4958** | 0.4888 |
+#### EA-GRPO and baseline comparison
 
-These are final held-out means over 15 paired controller seeds per map and method, using one frozen navigation bridge. Adjoint Matching uses a differentiable reward surrogate. RAM uses the one-step adaptation described in the paper. [Extended navigation report](figures/generated/tsbm/extended_navigation/REPORT.md) · [Learning curves](figures/generated/tsbm/extended_navigation/extended_learning_curves.png) · [Static comparison on all three maps](figures/generated/tsbm/extended_navigation/bridge_before_after.pdf)
+Each cell shows **final SPL / AUC SPL**. All methods use the same frozen navigation bridge, six paired controller seeds, and 1,843,200 training transitions per run. Adjoint Matching trains on a differentiable reward surrogate. The RAM baseline uses our one-step adaptation of the published method. [Full benchmark and protocol](figures/generated/tsbm/main_long/REPORT.md) · [Navigation comparison plot](figures/generated/tsbm/main_long/main_navigation_spl.pdf)
+
+| Method | Zigzag | U-trap | Deep Wall |
+| :--- | ---: | ---: | ---: |
+| Adjoint Matching | **0.443 / 0.350** | **0.444 / 0.359** | **0.493 / 0.350** |
+| RAM | 0.423 / 0.333 | 0.426 / 0.346 | 0.491 / 0.315 |
+| GRPO | 0.418 / 0.337 | 0.423 / 0.342 | 0.476 / 0.311 |
+| **EA-GRPO** | 0.390 / 0.277 | 0.404 / 0.306 | 0.472 / 0.325 |
+| Branching GRPO | 0.418 / 0.345 | 0.432 / 0.337 | 0.476 / 0.198 |
+| Branching GRPO + AE | 0.396 / 0.290 | 0.400 / 0.307 | 0.445 / 0.218 |
+
+On Deep Wall, EA-GRPO had higher AUC SPL than GRPO and RAM, with slightly lower final SPL. On Zigzag and U-trap, EA-GRPO trailed both baselines on both metrics. Adjoint Matching led on all three maps. The joint tilt and navigation experiments also track how often trajectories end in the desired mode. [Joint results and terminal mode mass](figures/generated/tsbm/main_long/REPORT.md#joint-navigation--tilt)
+
+#### CPU usage
+
+| Method | Zigzag | U-trap | Deep Wall |
+| :--- | ---: | ---: | ---: |
+| Adjoint Matching | 65.1 s | 66.6 s | 67.9 s |
+| RAM | 54.8 s | 55.3 s | 55.9 s |
+| GRPO | 42.8 s | 43.4 s | 43.8 s |
+| **EA-GRPO** | 43.5 s | 43.2 s | 43.3 s |
+| Branching GRPO | 40.2 s | 40.0 s | 40.8 s |
+| Branching GRPO + AE | 41.8 s | 41.5 s | 42.2 s |
+
+These are median CPU seconds per run over the same six seeds and training budget as the SPL comparison. EA-GRPO stayed within one CPU second of GRPO on all three maps. Peak memory was not recorded in the benchmark summary. [Archived CPU and wall-clock timings](figures/generated/tsbm/main_long/summary.csv)
+
+The separate 15-seed comparison extends the GRPO, Adjoint Matching, and RAM learning curves. [Extended navigation report](figures/generated/tsbm/extended_navigation/REPORT.md) · [Learning curves](figures/generated/tsbm/extended_navigation/extended_learning_curves.png) · [Static comparison on all three maps](figures/generated/tsbm/extended_navigation/bridge_before_after.pdf)
 
 ## Experiment reports
 
@@ -69,7 +83,6 @@ These are final held-out means over 15 paired controller seeds per map and metho
 | Terminal tilt | Does adaptive exploration improve endpoint distribution matching across pretrained bases? | [Single-base and multi-base results](experiments/terminal_tilt/REPORT.md) |
 | Adaptive exploration in navigation | Can shifted rollouts discover high-reward paths, and how should the policy learn from them? | [Proposal and imitation ablations](experiments/obstacle_navigation/report.md) |
 | Branching GRPO and joint tilt + navigation | What happens when rollouts share prefixes and the controller must also steer the endpoint distribution? | [Matched final SPL and AUC SPL](figures/generated/tsbm/main_branching/REPORT.md) · [Longer-budget comparison](figures/generated/tsbm/main_long/REPORT.md) |
-| MNIST 1 → 7 | Can reward-only adaptation produce sevens with high ink mass? | [MNIST15 feasibility study](experiments/mnist15/REPORT.md) |
 | Push-T | How could the bridge controller adapt action chunks for a manipulation task? | [Experiment plan](experiments/push_t/plan.md) · [Colab notebook](notebooks/PushT_TSBM_Colab.ipynb) |
 
 **What adaptive exploration found.** Early shifted rollouts found more collision-free paths. In the shorter-budget navigation ablation, removing the auxiliary imitation loss recovered **75%** of the AUC SPL gap on Zigzag and **89%** on U-trap. On Deep Wall, the archived exploration variant improved AUC SPL over GRPO despite a slightly lower final SPL. The effect depended on the map and on how the update weighted the successful proposals. [Adaptive exploration diagnosis](experiments/obstacle_navigation/report.md)
