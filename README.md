@@ -38,6 +38,24 @@ For endpoint-only rewards, the KL-regularized optimum reweights the frozen bridg
 
 Each value is the mean fraction of the KL-regularized objective gap closed between the frozen bridge and the numerical optimum. Adjoint Matching used a smooth training surrogate for the hard step, and RAM used the paper’s endpoint adaptation. With four times the training iterations, Bridge-GRPO reached **86.5%** on the hard step, below the prespecified **90%** target. [Evaluation protocol and seed variation](paper.pdf)
 
+### EA-GRPO vs. published baselines on terminal tilt
+
+The multi-base study evaluates a binary endpoint reward on **three independently pretrained bridges**, with ten controller seeds per bridge. DPOK, Flow-GRPO, and RAM use adaptations of their published objectives within the same sampler and corrector. Adjoint Matching has access to a smooth reward oracle.
+
+| Method | Completed | Mean SW1 AUC ↓ | Median SW1 AUC ↓ | Median final SW1 ↓ | Median training time |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| DPOK | 30/30 | 0.3931 | 0.3912 | 0.2175 | 10.0 s |
+| Flow-GRPO | 30/30 | 0.4909 | 0.4865 | 0.4346 | 19.8 s |
+| RAM | 29/30 | 51.8600 | 0.1693 | 0.0464 | 34.9 s |
+| GRPO-LOO | 30/30 | 0.1837 | 0.1766 | 0.0468 | 33.9 s |
+| **EA-GRPO** | 30/30 | 0.1084 | 0.1069 | 0.0333 | 13.8 s |
+| EA → GRPO | 30/30 | 0.1086 | 0.1088 | 0.0318 | 11.2 s |
+| Adjoint Matching (smooth oracle) | 30/30 | 0.4402 | 0.4292 | 0.0485 | 26.8 s |
+
+EA-GRPO's mean AUC was **41% lower** than GRPO-LOO's and was lower in **all 30 paired runs**. The 95% interval across the three pretrained bases included zero. RAM's mean was dominated by extreme finite outliers, and one run failed. In the single-base study, EA-GRPO also had lower mean AUC than GRPO-LOO (**0.158 vs. 0.473**) and RAM (**0.158 vs. 0.448**). Lower SW1 AUC indicates faster matching of the tilted endpoint distribution over the reward-query budget.
+
+Training time is median elapsed wall-clock time on CPU among completed runs and excludes evaluation. Optimizer updates per batch varied by method. The archive contains no process CPU-time or peak-memory measurements for these studies. [Study report](experiments/terminal_tilt/REPORT.md) · [Single-base data](experiments/terminal_tilt/single-base-summary.csv) · [Multi-base data](experiments/terminal_tilt/multi-base-summary.csv)
+
 ### Obstacle navigation · Reaching a goal efficiently
 
 A frozen bridge carries particles toward a goal without accounting for walls. The controller receives a score after the rollout that combines goal arrival, obstacle crossings, and rounded path length. **SPL** rewards collision-free arrivals in proportion to shortest-path efficiency. **AUC SPL** measures SPL across training and captures how quickly the policy improves.
@@ -46,35 +64,7 @@ A frozen bridge carries particles toward a goal without accounting for walls. Th
 
 *Deep Wall. All three stages use the same starting particles and sampling noise. The fine-tuned panel uses the Bridge-GRPO checkpoint at 240 training batches.*
 
-#### EA-GRPO and baseline comparison
-
-Each cell shows **final SPL / AUC SPL**. All methods use the same frozen navigation bridge, six paired controller seeds, and 1,843,200 training transitions per run. Adjoint Matching trains on a differentiable reward surrogate. The RAM baseline uses our one-step adaptation of the published method. [Full benchmark and protocol](figures/generated/tsbm/main_long/REPORT.md) · [Navigation comparison plot](figures/generated/tsbm/main_long/main_navigation_spl.pdf)
-
-| Method | Zigzag | U-trap | Deep Wall |
-| :--- | ---: | ---: | ---: |
-| Adjoint Matching | **0.443 / 0.350** | **0.444 / 0.359** | **0.493 / 0.350** |
-| RAM | 0.423 / 0.333 | 0.426 / 0.346 | 0.491 / 0.315 |
-| GRPO | 0.418 / 0.337 | 0.423 / 0.342 | 0.476 / 0.311 |
-| **EA-GRPO** | 0.390 / 0.277 | 0.404 / 0.306 | 0.472 / 0.325 |
-| Branching GRPO | 0.418 / 0.345 | 0.432 / 0.337 | 0.476 / 0.198 |
-| Branching GRPO + AE | 0.396 / 0.290 | 0.400 / 0.307 | 0.445 / 0.218 |
-
-On Deep Wall, EA-GRPO had higher AUC SPL than GRPO and RAM, with slightly lower final SPL. On Zigzag and U-trap, EA-GRPO trailed both baselines on both metrics. Adjoint Matching led on all three maps. The joint tilt and navigation experiments also track how often trajectories end in the desired mode. [Joint results and terminal mode mass](figures/generated/tsbm/main_long/REPORT.md#joint-navigation--tilt)
-
-#### CPU usage
-
-| Method | Zigzag | U-trap | Deep Wall |
-| :--- | ---: | ---: | ---: |
-| Adjoint Matching | 65.1 s | 66.6 s | 67.9 s |
-| RAM | 54.8 s | 55.3 s | 55.9 s |
-| GRPO | 42.8 s | 43.4 s | 43.8 s |
-| **EA-GRPO** | 43.5 s | 43.2 s | 43.3 s |
-| Branching GRPO | 40.2 s | 40.0 s | 40.8 s |
-| Branching GRPO + AE | 41.8 s | 41.5 s | 42.2 s |
-
-These are median CPU seconds per run over the same six seeds and training budget as the SPL comparison. EA-GRPO stayed within one CPU second of GRPO on all three maps. Peak memory was not recorded in the benchmark summary. [Archived CPU and wall-clock timings](figures/generated/tsbm/main_long/summary.csv)
-
-The separate 15-seed comparison extends the GRPO, Adjoint Matching, and RAM learning curves. [Extended navigation report](figures/generated/tsbm/extended_navigation/REPORT.md) · [Learning curves](figures/generated/tsbm/extended_navigation/extended_learning_curves.png) · [Static comparison on all three maps](figures/generated/tsbm/extended_navigation/bridge_before_after.pdf)
+[Archived navigation report](figures/generated/tsbm/extended_navigation/REPORT.md) · [Learning curves](figures/generated/tsbm/extended_navigation/extended_learning_curves.png) · [Static comparison on all three maps](figures/generated/tsbm/extended_navigation/bridge_before_after.pdf)
 
 ## Experiment reports
 
