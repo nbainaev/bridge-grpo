@@ -1,0 +1,36 @@
+{
+  "python": "3.12.16",
+  "torch": "2.16.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "device": "cpu",
+  "threads_per_worker": 1,
+  "tuning_workers": 3,
+  "main_workers_planned": 6,
+  "N": 40,
+  "sigma": 0.75,
+  "base_context_reference_hashes": {
+    "legacy": {
+      "models/base.pt": "2efc9fc0ca617ce190be773df9018ff42fd7bb2bfd3f9c505703a82b625b7bce",
+      "models/context.json": "4de0ff12ff133cd57dac24af9987ee50cf318ac8819f93dede72645e8c450f2b",
+      "evaluation_refs.json": "e311d32612234443af3de40478c57e830ec140097b4201d990115411117ead30"
+    },
+    "401": {
+      "models/base.pt": "e478961e1e7a4bb05a134f2d41a199c0e55425fe40e69ccc0ef853075bacf9d1",
+      "models/context.json": "beb1045f71cad52c67289342f8859054deb3a210e7e4980aa21f87c1d0ccb425",
+      "evaluation_refs.json": "88869f7efcbe35db10a7d724a237816891f7c1e9ccc1045f3c450bbcc0e0cdcd"
+    },
+    "402": {
+      "models/base.pt": "32ae7bd8a6e094edf05b2efee122d78adda05a9c3511e0bc3252b19152508ba8",
+      "models/context.json": "4afe5bb7f68c35c30ee782374944f0cb5c0fa03d32e25a3ed11cd1c8f55d59dc",
+      "evaluation_refs.json": "5eee103072fc94f7618396c26106ba7a1adc1401717c03b5416a4470c82c12b6"
+    },
+    "403": {
+      "models/base.pt": "3b49c122a7e43b732d230fea854a8c306fe995b7f1ba962809cdb50db5f2138d",
+      "models/context.json": "5d582137bf2df10e1d79c3ae07a22a91511453afcf98d90cadc0567559b1e040",
+      "evaluation_refs.json": "23faa2609eeed357c24779fa71687b11e631c4bdcaab2deb67a1a97e302aedfe"
+    }
+  },
+  "cache_note": "Calibration contexts and endpoint reference caches are sampler-specific. Regenerate after changing checkpoint, N, sigma, reward, source law, or projection directions."
+}

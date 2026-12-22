@@ -1,0 +1,8 @@
+{
+  "paths": 32,
+  "steps": 30,
+  "threads": 2,
+  "wall": 5.541925567998987,
+  "cpu": 3.643989192,
+  "context": "concurrent with 3 main workers; no task reward queries"
+}

@@ -1,0 +1,23 @@
+{
+  "seed": 403,
+  "stages": 30,
+  "steps_per_direction": 400,
+  "pool": 8192,
+  "batch": 256,
+  "architecture_width": 128,
+  "n_euler_steps": 40,
+  "sigma": 0.75,
+  "component_std": 0.19,
+  "training_endpoints": "balanced modes; within-mode Gaussian",
+  "lr_initial": 0.001,
+  "lr_final": 0.00025,
+  "lr_schedule": "linear in last 10 stages",
+  "validation_n": 4096,
+  "validation_seed": 24680,
+  "test_n": 32768,
+  "test_seed": 97531,
+  "selection": "minimum mean forward/reverse validation SW1, stages>=10",
+  "no_downstream_reward": true,
+  "threads": 1,
+  "parameters_per_direction": 17282
+}

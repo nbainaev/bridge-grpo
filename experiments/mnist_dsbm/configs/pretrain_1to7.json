@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "pretrain",
+  "name": "dsbm_1_to_7",
+  "test_only": false,
+  "data": {
+    "root": "data/mnist",
+    "split_seed": 1601,
+    "val_fraction": 0.15,
+    "image_size": 32
+  },
+  "initialization": "random",
+  "source_classes": [
+    1
+  ],
+  "target_classes": [
+    7
+  ],
+  "balanced_target": false,
+  "source_partition": "fit",
+  "target_partition": "fit",
+  "base_direction": "forward",
+  "quality": {
+    "min_samples": 256,
+    "min_class_accuracy": 0.9,
+    "max_class_gap": 0.05,
+    "max_sw1_ratio": 3,
+    "max_sw1_floor": 0.05,
+    "max_clip_mae": 0.02,
+    "max_class_mass_tv": 0.1,
+    "min_evaluator_accuracy": 0.95
+  },
+  "dsbm": {
+    "seed": 1601,
+    "device": "cpu",
+    "model": {
+      "image_channels": 1,
+      "base_channels": 24,
+      "time_dim": 64
+    },
+    "sigma": 0.4,
+    "steps": 30,
+    "cycles": 6,
+    "updates_per_projection": 5000,
+    "first_projection_updates": 10000,
+    "batch_size": 64,
+    "cache_size": 2048,
+    "cache_refresh_updates": 500,
+    "rollout_batch_size": 64,
+    "lr": 0.0002,
+    "grad_clip": 1,
+    "loss_weighting": "none",
+    "initial_coupling": "independent",
+    "test_only": false
+  },
+  "proposal_status": "unvalidated_defaults_not_executed"
+}

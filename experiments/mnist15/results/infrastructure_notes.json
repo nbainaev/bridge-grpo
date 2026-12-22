@@ -1,0 +1,6 @@
+{
+  "pre_main_events": [
+    "Two diagnostic-only reference/exploration jobs were interrupted and restarted with progress logging and bounded inference batches. No policy training was involved.",
+    "An initial main launcher was stopped while the test reference was still being built; added a required-reference preflight guard. No main training result was selected or replaced."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "study": "mnist15",
+  "date": "2026-12-22",
+  "intent": "Small CPU feasibility pilot; no base pretraining.",
+  "methods": [
+    "dpok",
+    "flow_grpo",
+    "ram_local",
+    "grpo",
+    "ea_grpo",
+    "ea_anneal",
+    "am",
+    "gt_matching"
+  ],
+  "controller_seeds": [
+    2101,
+    2102,
+    2103
+  ],
+  "base_checkpoints": 1,
+  "updates": 60,
+  "groups": 4,
+  "group_size": 8,
+  "time_samples": 8,
+  "training_terminal_queries_per_rl_run": 1920,
+  "learning_rate": 0.001,
+  "beta": 0.02,
+  "optimizer": "Adam",
+  "epochs_per_batch": 1,
+  "matched": "Same controller, frozen base, scored rollout count, optimizer update count; actual compute differs.",
+  "controller_parameters": 1645,
+  "controller_output": "Unbounded whitened additive mean shift; zero final layer initialization.",
+  "ea": {
+    "amplitude": 6.0,
+    "bonus": 1.0,
+    "warm_full_through": 10,
+    "ordinary_grpo_from": 20,
+    "directions": "Random smooth4x4 bilinearfields normalizedtoL2=1; not goal-directed.",
+    "biased": true
+  },
+  "test_policy": "All main configs fixed before test-reference construction and main training; evaluation only, no retuning after test.",
+  "prior_test_peek": "Discarded scratch work had inspected test and monitored a discarded classifier. Current training uses fit/val only. Test not pristine to researcher.",
+  "corrector": "No unvalidated image TSBM corrector. Fixed-source conditional reward adaptation. Global frozen-marginal tilt evaluated only as diagnostic.",
+  "oracle": "GT one-sided supervised bridge matching with realFIT source,target samples satisfying exacthardcriterion.0trainingrewardqueries. Same60updates; optionalseparatelabeled400-update extension.",
+  "selection": "Leg and reward threshold from validation only. No optimizer hyperparameter search in this feasibility pilot.",
+  "ppo_limitation": "One gradient update from each behavior batch: PPO ratio begins at1 and clipping is inactive. Flow-GRPO differs primarily in group normalization; no full PPO multi-epoch comparison claimed.",
+  "precommitted_metric": "Independent success and featureSW1torealsubtype; also hardreward,classaccuracy,attribute,globaltiltSW1,update/query/timeAUC,KL.",
+  "failures": "All numericfailures retained; no seedreplacement. Finiteoutliers retained. No inferred results for failed runs.",
+  "uncertainty": "Three controller seeds at one fixedbase, not independentpretrainedmodels. Small-evaluation MC and imperfectclassifiers limit precision.",
+  "task_config_sha256": "fa86cdd689e5a9989846ba36a95ef509a811cadf635d97a0baa9df84c199b5cc"
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "controller_exact_equal": true,
+  "corrector_exact_equal": true,
+  "evaluation_curves_exact_equal": true,
+  "ordinary_branch_after_cutoff": true,
+  "terminal_queries": [
+    288,
+    288,
+    288
+  ],
+  "expected_queries": 288,
+  "switches_keep_adam_and_corrector": true,
+  "scope": "Does not prove unbiasedness of earlier exploratory or clipped updates."
+}

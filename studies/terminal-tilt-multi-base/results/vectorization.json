@@ -1,0 +1,324 @@
+{
+  "scope": "Isolated sampler microbenchmark, not end-to-end training speed; not used in 210 main runs.",
+  "protocol": "Frozen controllers; CPU threads1; pre-generated common inputs/noise/directions; ABBA per block; untimed warmup.",
+  "exact_query_cost": "8 terminal evaluations/group for either method; discarded normal proposals never scored.",
+  "compute_cost": "Reference8BN transitions; speculative8BN+4FN where F is number of all-failed pilot groups.",
+  "numerical_note": "Equivalent in exact arithmetic; dense GEMM batching causes small floating-point differences.",
+  "timing_interval": "95% Student-t across ABBA timing blocks; describes timing variability, not training-seed or hardware generalization.",
+  "isolation": "Guard excludes known project training scripts; no guarantee against unrelated OS workload.",
+  "threads": 1,
+  "torch_version": "2.16.0+cpu",
+  "system_load_start": [
+    9.638671875,
+    12.60986328125,
+    13.82958984375
+  ],
+  "system_load_end": [
+    8.55810546875,
+    11.76513671875,
+    13.45654296875
+  ],
+  "seconds_total": 64.60383608499978,
+  "rows": [
+    {
+      "base_id": "401",
+      "controller": "cold",
+      "controller_seed": null,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.4609375,
+      "successful_exploratory_fraction": 0.037543402777777776,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 4725.0,
+      "sde_transition_ratio": 1.23046875,
+      "sequential_seconds_per_batch": {
+        "mean": 0.028509369161458336,
+        "median": 0.028031068750000002,
+        "sd": 0.004132279942815663,
+        "ci95_half": 0.0017449087870796368,
+        "n": 24,
+        "min": 0.020661732250000002,
+        "max": 0.040041834625
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.029082327786458334,
+        "median": 0.0292162313125,
+        "sd": 0.004853805810001855,
+        "ci95_half": 0.002049582440167279,
+        "n": 24,
+        "min": 0.018197049625000003,
+        "max": 0.037007427625000006
+      },
+      "paired_block_speedup": {
+        "mean": 0.9948916860719098,
+        "median": 1.000677833162021,
+        "sd": 0.1396763912303882,
+        "ci95_half": 0.05898016731156147,
+        "n": 24,
+        "min": 0.7499138019323491,
+        "max": 1.2609758511389255
+      },
+      "ratio_mean_seconds": 0.9802987357405831,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    },
+    {
+      "base_id": "401",
+      "controller": "warm",
+      "controller_seed": 201,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.0,
+      "successful_exploratory_fraction": 0.0,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 3840.0,
+      "sde_transition_ratio": 1.0,
+      "sequential_seconds_per_batch": {
+        "mean": 0.029202405880208337,
+        "median": 0.0274111309375,
+        "sd": 0.0073587684683976695,
+        "ci95_half": 0.003107335403284039,
+        "n": 24,
+        "min": 0.015754250125,
+        "max": 0.0469936705
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.02018295910416667,
+        "median": 0.0181338478125,
+        "sd": 0.005896818021965778,
+        "ci95_half": 0.0024900078708913957,
+        "n": 24,
+        "min": 0.011158209375000002,
+        "max": 0.032228808750000004
+      },
+      "paired_block_speedup": {
+        "mean": 1.4993627452974774,
+        "median": 1.551387066521226,
+        "sd": 0.3239694077548567,
+        "ci95_half": 0.13680028317521292,
+        "n": 24,
+        "min": 0.7867280098952516,
+        "max": 2.1876997165488734
+      },
+      "ratio_mean_seconds": 1.446884261593715,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    },
+    {
+      "base_id": "402",
+      "controller": "cold",
+      "controller_seed": null,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.4652777777777778,
+      "successful_exploratory_fraction": 0.03493923611111111,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 4733.333333333333,
+      "sde_transition_ratio": 1.2326388888888888,
+      "sequential_seconds_per_batch": {
+        "mean": 0.028281706130208334,
+        "median": 0.0287745723125,
+        "sd": 0.0036891498312465886,
+        "ci95_half": 0.0015577913516210897,
+        "n": 24,
+        "min": 0.022956142000000002,
+        "max": 0.035870543500000004
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.030558787380208337,
+        "median": 0.0300176788125,
+        "sd": 0.003269292416183771,
+        "ci95_half": 0.0013805011140278294,
+        "n": 24,
+        "min": 0.026106805125,
+        "max": 0.040511675875
+      },
+      "paired_block_speedup": {
+        "mean": 0.9326271493555293,
+        "median": 0.9097480163331537,
+        "sd": 0.13855091807780429,
+        "ci95_half": 0.05850492167943042,
+        "n": 24,
+        "min": 0.6133650537358818,
+        "max": 1.2377991617350455
+      },
+      "ratio_mean_seconds": 0.9254852222482239,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    },
+    {
+      "base_id": "402",
+      "controller": "warm",
+      "controller_seed": 201,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.0,
+      "successful_exploratory_fraction": 0.0,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 3840.0,
+      "sde_transition_ratio": 1.0,
+      "sequential_seconds_per_batch": {
+        "mean": 0.027657327869791665,
+        "median": 0.026984278375000004,
+        "sd": 0.0036849786014817457,
+        "ci95_half": 0.001556029995766616,
+        "n": 24,
+        "min": 0.023088122625,
+        "max": 0.038482533
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.018592551083333336,
+        "median": 0.017849421562500002,
+        "sd": 0.0032171053310733476,
+        "ci95_half": 0.001358464440655889,
+        "n": 24,
+        "min": 0.014655220375000002,
+        "max": 0.02796780575
+      },
+      "paired_block_speedup": {
+        "mean": 1.514934434091096,
+        "median": 1.4990308338990923,
+        "sd": 0.25758287509258915,
+        "ci95_half": 0.10876770895730797,
+        "n": 24,
+        "min": 0.9983445072375761,
+        "max": 2.1241046048886596
+      },
+      "ratio_mean_seconds": 1.4875488439337483,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    },
+    {
+      "base_id": "403",
+      "controller": "cold",
+      "controller_seed": null,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.4548611111111111,
+      "successful_exploratory_fraction": 0.044270833333333336,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 4713.333333333333,
+      "sde_transition_ratio": 1.2274305555555556,
+      "sequential_seconds_per_batch": {
+        "mean": 0.029815898338541664,
+        "median": 0.029674658625000003,
+        "sd": 0.004652892524391136,
+        "ci95_half": 0.0019647442001751673,
+        "n": 24,
+        "min": 0.02276471475,
+        "max": 0.044690156125000005
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.032025694536458336,
+        "median": 0.030607393250000003,
+        "sd": 0.005792929978552192,
+        "ci95_half": 0.0024461397974952456,
+        "n": 24,
+        "min": 0.020890956250000002,
+        "max": 0.045592755375
+      },
+      "paired_block_speedup": {
+        "mean": 0.94600500913905,
+        "median": 0.9860311058912028,
+        "sd": 0.14122842428651228,
+        "ci95_half": 0.05963553339395319,
+        "n": 24,
+        "min": 0.6691601393555129,
+        "max": 1.1554331315015798
+      },
+      "ratio_mean_seconds": 0.930999273242895,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    },
+    {
+      "base_id": "403",
+      "controller": "warm",
+      "controller_seed": 201,
+      "groups": 12,
+      "paths_per_group": 8,
+      "euler_steps": 40,
+      "blocks": 24,
+      "batches_per_block": 4,
+      "terminal_queries_per_batch": 96.0,
+      "failed_group_fraction": 0.0,
+      "successful_exploratory_fraction": 0.0,
+      "sequential_sde_transitions_per_batch": 3840.0,
+      "speculative_sde_transitions_per_batch": 3840.0,
+      "sde_transition_ratio": 1.0,
+      "sequential_seconds_per_batch": {
+        "mean": 0.03126943028125,
+        "median": 0.029986012000000003,
+        "sd": 0.004702944836138733,
+        "ci95_half": 0.0019858794378141064,
+        "n": 24,
+        "min": 0.023611060875,
+        "max": 0.042631109625000004
+      },
+      "speculative_seconds_per_batch": {
+        "mean": 0.019355399166666665,
+        "median": 0.019293867562500004,
+        "sd": 0.002257666108413529,
+        "ci95_half": 0.0009533287883149567,
+        "n": 24,
+        "min": 0.016067092499999998,
+        "max": 0.025044471
+      },
+      "paired_block_speedup": {
+        "mean": 1.6285445647323986,
+        "median": 1.6230721450660894,
+        "sd": 0.255743263338356,
+        "ci95_half": 0.10799090904074927,
+        "n": 24,
+        "min": 1.132952712400323,
+        "max": 2.1604846953940307
+      },
+      "ratio_mean_seconds": 1.615540450082856,
+      "first_fixture_max_abs_errors": {
+        "paths": 0.0,
+        "controls": 0.0,
+        "raw": 0.0,
+        "eps_ratio": 0.0
+      }
+    }
+  ]
+}

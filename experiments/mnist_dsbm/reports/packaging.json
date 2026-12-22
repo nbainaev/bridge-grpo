@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "error": null,
+  "commands": [
+    {
+      "command": [
+        "uv",
+        "lock",
+        "--check",
+        "--offline"
+      ],
+      "returncode": 0,
+      "seconds": 0.03716347600129666,
+      "stdout": "",
+      "stderr": "Using CPython 3.12.16 interpreter at: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12\nResolved 36 packages in 1ms\n"
+    },
+    {
+      "command": [
+        "uv",
+        "build",
+        "--wheel",
+        "--no-build-isolation",
+        "--out-dir",
+        "/tmp/bridge_mnist_package_v0bn7ah5/dist"
+      ],
+      "returncode": 0,
+      "seconds": 0.3361913629996707,
+      "stdout": "",
+      "stderr": "Building wheel...\nrunning bdist_wheel\nrunning build\nrunning build_py\ncreating build/lib/bridge_mnist\ncopying src/bridge_mnist/io.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/analysis.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/smoke.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/oracle.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/__main__.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/sde.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/config.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/__init__.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/rl.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/cli.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/validation.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/models.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/data.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/metrics.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/dsbm.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/evaluators.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/rewards.py -> build/lib/bridge_mnist\ncopying src/bridge_mnist/workflow.py -> build/lib/bridge_mnist\nrunning egg_info\ncreating src/bridge_mnist.egg-info\nwriting src/bridge_mnist.egg-info/PKG-INFO\nwriting dependency_links to src/bridge_mnist.egg-info/dependency_links.txt\nwriting entry points to src/bridge_mnist.egg-info/entry_points.txt\nwriting requirements to src/bridge_mnist.egg-info/requires.txt\nwriting top-level names to src/bridge_mnist.egg-info/top_level.txt\nwriting manifest file 'src/bridge_mnist.egg-info/SOURCES.txt'\nreading manifest file 'src/bridge_mnist.egg-info/SOURCES.txt'\nadding license file 'LICENSE'\nwriting manifest file 'src/bridge_mnist.egg-info/SOURCES.txt'\ninstalling to build/bdist.linux-x86_64/wheel\nrunning install\nrunning install_lib\ncreating build/bdist.linux-x86_64/wheel\ncreating build/bdist.linux-x86_64/wheel/bridge_mnist\ncopying build/lib/bridge_mnist/io.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/analysis.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/smoke.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/oracle.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/__main__.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/sde.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/config.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/__init__.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/rl.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/cli.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/validation.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/models.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/data.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/metrics.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/dsbm.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/evaluators.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/rewards.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\ncopying build/lib/bridge_mnist/workflow.py -> build/bdist.linux-x86_64/wheel/./bridge_mnist\nrunning install_egg_info\nCopying src/bridge_mnist.egg-info to build/bdist.linux-x86_64/wheel/./bridge_mnist-0.1.0-py3.12.egg-info\nrunning install_scripts\ncreating build/bdist.linux-x86_64/wheel/bridge_mnist-0.1.0.dist-info/WHEEL\ncreating '/tmp/bridge_mnist_package_v0bn7ah5/dist/.tmp-du5kl_us/bridge_mnist-0.1.0-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it\nadding 'bridge_mnist/__init__.py'\nadding 'bridge_mnist/__main__.py'\nadding 'bridge_mnist/analysis.py'\nadding 'bridge_mnist/cli.py'\nadding 'bridge_mnist/config.py'\nadding 'bridge_mnist/data.py'\nadding 'bridge_mnist/dsbm.py'\nadding 'bridge_mnist/evaluators.py'\nadding 'bridge_mnist/io.py'\nadding 'bridge_mnist/metrics.py'\nadding 'bridge_mnist/models.py'\nadding 'bridge_mnist/oracle.py'\nadding 'bridge_mnist/rewards.py'\nadding 'bridge_mnist/rl.py'\nadding 'bridge_mnist/sde.py'\nadding 'bridge_mnist/smoke.py'\nadding 'bridge_mnist/validation.py'\nadding 'bridge_mnist/workflow.py'\nadding 'bridge_mnist-0.1.0.dist-info/licenses/LICENSE'\nadding 'bridge_mnist-0.1.0.dist-info/METADATA'\nadding 'bridge_mnist-0.1.0.dist-info/WHEEL'\nadding 'bridge_mnist-0.1.0.dist-info/entry_points.txt'\nadding 'bridge_mnist-0.1.0.dist-info/top_level.txt'\nadding 'bridge_mnist-0.1.0.dist-info/RECORD'\nremoving build/bdist.linux-x86_64/wheel\nSuccessfully built /tmp/bridge_mnist_package_v0bn7ah5/dist/bridge_mnist-0.1.0-py3-none-any.whl\n"
+    },
+    {
+      "command": [
+        "uv",
+        "venv",
+        "--system-site-packages",
+        "--python",
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv"
+      ],
+      "returncode": 0,
+      "seconds": 0.021990057000948582,
+      "stdout": "",
+      "stderr": "Using CPython 3.12.16 interpreter at: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python\nCreating virtual environment at: /tmp/bridge_mnist_package_v0bn7ah5/venv\n"
+    },
+    {
+      "command": [
+        "uv",
+        "pip",
+        "install",
+        "--python",
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv/bin/python",
+        "--no-deps",
+        "/tmp/bridge_mnist_package_v0bn7ah5/dist/bridge_mnist-0.1.0-py3-none-any.whl"
+      ],
+      "returncode": 0,
+      "seconds": 0.10599484800331993,
+      "stdout": "",
+      "stderr": "Using Python 3.12.16 environment at: /tmp/bridge_mnist_package_v0bn7ah5/venv\nResolved 1 package in 6ms\nPrepared 1 package in 13ms\nwarning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.\n         If the cache and target directories are on different filesystems, hardlinking may not be supported.\n         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.\nInstalled 1 package in 2ms\n + bridge-mnist==0.1.0 (from file:///tmp/bridge_mnist_package_v0bn7ah5/dist/bridge_mnist-0.1.0-py3-none-any.whl)\n"
+    },
+    {
+      "command": [
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv/bin/bridge-mnist",
+        "--help"
+      ],
+      "returncode": 0,
+      "seconds": 2.006804642998759,
+      "stdout": "usage: bridge-mnist [-h] [--threads THREADS]\n                    {check-config,plan,audit-data,smoke,summarize,train-evaluators,pretrain,validate-base,calibrate-task,finetune,oracle,evaluate}\n                    ...\n\nFrom-scratch DSBM and terminal-reward MNIST adaptation\n\npositional arguments:\n  {check-config,plan,audit-data,smoke,summarize,train-evaluators,pretrain,validate-base,calibrate-task,finetune,oracle,evaluate}\n    smoke               Bounded tests only, always test_only; no research\n                        schedule\n    summarize           Aggregate explicit completed/failed/missing run paths;\n                        does not train\n\noptions:\n  -h, --help            show this help message and exit\n  --threads THREADS     PyTorch CPU threads; default 2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv/bin/bridge-mnist",
+        "plan",
+        "--config",
+        "/workspace/scratch/f7d2c3e38328/research/mnist_dsbm/configs/finetune_grpo_loo.json"
+      ],
+      "returncode": 0,
+      "seconds": 1.624322020001273,
+      "stdout": "{\n  \"status\": \"plan_only\",\n  \"kind\": \"finetune\",\n  \"name\": \"grpo_loo\",\n  \"experiments_executed\": false,\n  \"wall_time_prediction\": null,\n  \"note\": \"Proposed, unvalidated settings; wall time and success require an actual run.\",\n  \"method\": \"grpo_loo\",\n  \"training_reward_queries\": 6400,\n  \"rollout_trajectories\": 6400,\n  \"rollout_transitions\": 192000,\n  \"optimizer_updates\": 800,\n  \"evaluation_calls\": 11,\n  \"evaluation_reward_queries\": 2816,\n  \"intermediate_task_rewards\": 0,\n  \"additional_privileged_access\": null,\n  \"smooth_reward_queries\": 0,\n  \"caveat\": \"Equal queries and updates do not imply equal FLOPs; adjoint VJPs are extra and logged at runtime.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv/bin/bridge-mnist",
+        "audit-data",
+        "--config",
+        "/workspace/scratch/f7d2c3e38328/research/mnist_dsbm/configs/evaluators.json",
+        "--data-root",
+        "/workspace/scratch/f7d2c3e38328/research/mnist_dsbm/data/mnist"
+      ],
+      "returncode": 0,
+      "seconds": 1.6243547400008538,
+      "stdout": "{\n  \"sha256\": {\n    \"mnist_train.npz\": \"463a0439adb1ce0bbe1acd5d9fea6e5f509e983080c85637d5aaa245c5ff4658\",\n    \"mnist_test.npz\": \"aa2ae2b9d184a54aeb901c5f8adc008c4e385e606f3ce0b8655b197e5f467fc6\"\n  },\n  \"fingerprint\": \"d358457cf17980390d0bd3593d6af014db3817f61884d9318eea6d15e7be336c\",\n  \"fit_count\": 19683,\n  \"val_count\": 3473,\n  \"fit_val_overlap\": 0,\n  \"normalization\": \"fixed 2*pixels-1\",\n  \"test_loaded\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/bridge_mnist_package_v0bn7ah5/venv/bin/python",
+        "-c",
+        "import json,torch,numpy,PIL,bridge_mnist; import bridge_mnist.workflow,bridge_mnist.analysis; print(json.dumps({'module':bridge_mnist.__file__,'torch':str(torch.__version__),'numpy':numpy.__version__,'pillow':PIL.__version__}))"
+      ],
+      "returncode": 0,
+      "seconds": 2.1172308050008724,
+      "stdout": "{\"module\": \"/tmp/bridge_mnist_package_v0bn7ah5/venv/lib/python3.12/site-packages/bridge_mnist/__init__.py\", \"torch\": \"2.16.0+cpu\", \"numpy\": \"2.3.5\", \"pillow\": \"13.0.0\"}\n",
+      "stderr": ""
+    }
+  ],
+  "wall_seconds": 7.876857933999418,
+  "dependency_installation": "none; existing environment reused",
+  "research_experiments_executed": false,
+  "installed_wheel_verified": true
+}

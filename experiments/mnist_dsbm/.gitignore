@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.tmp
+.DS_Store
+
+# Generated research artifacts; keep checked-in protocols and test summaries.
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Offline data is distributed in the archive with explicit provenance, but is
+# excluded from ordinary source-control commits to avoid accidental expansion.
+data/mnist/*.npz

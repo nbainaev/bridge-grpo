@@ -1,0 +1,72 @@
+{
+  "commit": "0e4649ccd86083e480e32466d1af4073a0cb6593",
+  "method": "Read-only urllib HTTPS fetch of small source/weight files at exact commit; no new model/data download beyond comparing archived small weights.",
+  "files": [
+    {
+      "remote_path": "sb/model.py",
+      "local_path": "upstream/sb/model.py",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/sb/model.py",
+      "remote_bytes": 21590,
+      "local_bytes": 21590,
+      "remote_sha256": "bce341b6f09be8b8cb3883ca497ea8e5c571b5af046acf904588f9e22f22648e",
+      "local_sha256": "bce341b6f09be8b8cb3883ca497ea8e5c571b5af046acf904588f9e22f22648e",
+      "byte_equal": true,
+      "status": "verified"
+    },
+    {
+      "remote_path": "sb/networks.py",
+      "local_path": "upstream/sb/networks.py",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/sb/networks.py",
+      "remote_bytes": 3599,
+      "local_bytes": 3599,
+      "remote_sha256": "2c7ce50c69f750a5d5381b65b81ec95962f55064896874fda82d38884b27a52f",
+      "local_sha256": "2c7ce50c69f750a5d5381b65b81ec95962f55064896874fda82d38884b27a52f",
+      "byte_equal": true,
+      "status": "verified"
+    },
+    {
+      "remote_path": "README.md",
+      "local_path": "upstream/README.md",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/README.md",
+      "remote_bytes": 4835,
+      "local_bytes": 4835,
+      "remote_sha256": "fac76e6752aec700d7c97dbedc6e54d4544dc591eeab684b8485cc85df55d961",
+      "local_sha256": "fac76e6752aec700d7c97dbedc6e54d4544dc591eeab684b8485cc85df55d961",
+      "byte_equal": true,
+      "status": "verified"
+    },
+    {
+      "remote_path": "LICENSE",
+      "local_path": "upstream/LICENSE",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/LICENSE",
+      "remote_bytes": 1067,
+      "local_bytes": 1067,
+      "remote_sha256": "dd1c37d7c39376ed8c54ba9aee31b2f74cf77483415ee5dbfa1aa04942f1a8ba",
+      "local_sha256": "dd1c37d7c39376ed8c54ba9aee31b2f74cf77483415ee5dbfa1aa04942f1a8ba",
+      "byte_equal": true,
+      "status": "verified"
+    },
+    {
+      "remote_path": "model_history/backbone_end.pt",
+      "local_path": "weights/backbone_end.pt",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/model_history/backbone_end.pt",
+      "remote_bytes": 1368585,
+      "local_bytes": 1368585,
+      "remote_sha256": "65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7",
+      "local_sha256": "65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7",
+      "byte_equal": true,
+      "status": "verified"
+    },
+    {
+      "remote_path": "model_history/finetuning_end.pt",
+      "local_path": "weights/finetuning_end.pt",
+      "url": "https://raw.githubusercontent.com/1257813194/Schrodinger-Bridge-Flow-PyTorch/0e4649ccd86083e480e32466d1af4073a0cb6593/model_history/finetuning_end.pt",
+      "remote_bytes": 1355363,
+      "local_bytes": 1355363,
+      "remote_sha256": "6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86",
+      "local_sha256": "6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86",
+      "byte_equal": true,
+      "status": "verified"
+    }
+  ]
+}

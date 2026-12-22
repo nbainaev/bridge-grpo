@@ -1,0 +1,63 @@
+{
+  "study": "bridge14",
+  "date": "2026-12-22",
+  "entries": [
+    {
+      "phase": "tune",
+      "run": "ram_local_h5_s32",
+      "reason": "recover structured numerical-failure record",
+      "unique_scientific_attempts": 1,
+      "repeated_same_seed_config": true,
+      "additional_executions": 1,
+      "retained_status": "failed",
+      "recorded_recovery_execution_queries": 26976,
+      "warning": []
+    },
+    {
+      "phase": "tune",
+      "run": "ram_local_h11_s31",
+      "reason": "recover structured numerical-failure record",
+      "unique_scientific_attempts": 1,
+      "repeated_same_seed_config": true,
+      "additional_executions": 1,
+      "retained_status": "failed",
+      "recorded_recovery_execution_queries": 6912,
+      "warning": []
+    },
+    {
+      "phase": "tune",
+      "run": "ram_local_h11_s32",
+      "reason": "recover structured numerical-failure record",
+      "unique_scientific_attempts": 1,
+      "repeated_same_seed_config": true,
+      "additional_executions": 1,
+      "retained_status": "failed",
+      "recorded_recovery_execution_queries": 6720,
+      "warning": []
+    },
+    {
+      "phase": "main",
+      "run": "grpo_b403_s202",
+      "reason": "recover completed result after JSON serialization rejected an infinite gradient-clipping norm",
+      "unique_scientific_attempts": 1,
+      "repeated_same_seed_config": true,
+      "additional_executions": 1,
+      "retained_status": "completed",
+      "recorded_recovery_execution_queries": 28800,
+      "warning": [
+        {
+          "batch": 153,
+          "field": "gradient_norm",
+          "value": "inf"
+        }
+      ]
+    }
+  ],
+  "unique_controller_attempts": 394,
+  "additional_record_recovery_executions": 4,
+  "query_sum_of_retained_records": 11285088,
+  "recovery_execution_queries": 69408,
+  "note": "The first failed executions were not saved as separate complete telemetry records. Recovery executions are extra computation, not independent replications or successful replacement seeds.",
+  "heldout_numeric_failure_not_retried": "ram_local_b402_s204",
+  "numerical_warning": "grpo_b403_s202 had an infinite norm in gradient clipping at batch153. This can affect updates. Clipping and Adam behavior were unchanged; only JSON recording was repaired."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "finetune",
+  "name": "am",
+  "test_only": false,
+  "data": {
+    "root": "data/mnist",
+    "split_seed": 1601,
+    "val_fraction": 0.15,
+    "image_size": 32
+  },
+  "base_direction": "forward",
+  "source_partition": "fit",
+  "target_examples_visible": false,
+  "reward_access": "smooth_terminal_privileged",
+  "controller": {
+    "width": 12,
+    "image_channels": 1
+  },
+  "evaluation": {
+    "partition": "test",
+    "samples": 256
+  },
+  "rl": {
+    "method": "am",
+    "steps": 30,
+    "sigma": 0.4,
+    "beta": 0.1,
+    "groups": 4,
+    "group_size": 8,
+    "batches": 200,
+    "epochs": 4,
+    "time_samples": 8,
+    "lr": 0.0003,
+    "grad_clip": 1,
+    "clip_ratio": 0.2,
+    "seed": 2101,
+    "ea_amplitude": 2,
+    "ea_bonus": 1,
+    "ea_anneal_start": 40,
+    "ea_anneal_end": 80,
+    "eval_every": 20,
+    "vjp_batch_size": 128
+  },
+  "proposal_status": "unvalidated_defaults_not_executed"
+}

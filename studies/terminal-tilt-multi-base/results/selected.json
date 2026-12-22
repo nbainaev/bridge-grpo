@@ -1,0 +1,107 @@
+{
+  "dpok": {
+    "method": "dpok",
+    "id": 10,
+    "parameters": {
+      "lr": 0.012,
+      "epochs": 1
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.3797895124407765,
+    "seed_aucs": [
+      0.3431529766213922,
+      0.4164260482601608
+    ],
+    "mean_final_sw1": 0.1306302612185984
+  },
+  "flow_grpo": {
+    "method": "flow_grpo",
+    "id": 9,
+    "parameters": {
+      "lr": 0.002,
+      "epochs": 4,
+      "kl_scale": 0.3
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.6076001261418271,
+    "seed_aucs": [
+      0.5627404507177949,
+      0.6524598015658594
+    ],
+    "mean_final_sw1": 0.45208441688826784
+  },
+  "ram_local": {
+    "method": "ram_local",
+    "id": 8,
+    "parameters": {
+      "lr": 0.004,
+      "epochs": 8
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.17251064826114657,
+    "seed_aucs": [
+      0.14788213613211687,
+      0.19713916039017626
+    ],
+    "mean_final_sw1": 0.06973852969937591
+  },
+  "grpo": {
+    "method": "grpo",
+    "id": 11,
+    "parameters": {
+      "lr": 0.008,
+      "epochs": 8
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.16154355466118725,
+    "seed_aucs": [
+      0.15034309820821043,
+      0.17274401111416407
+    ],
+    "mean_final_sw1": 0.04658111808677458
+  },
+  "ea_grpo": {
+    "method": "ea_grpo",
+    "id": 9,
+    "parameters": {
+      "lr": 0.008,
+      "epochs": 1
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.09725907202917486,
+    "seed_aucs": [
+      0.0934459019609675,
+      0.1010722420973822
+    ],
+    "mean_final_sw1": 0.025276621203945675
+  },
+  "am": {
+    "method": "am",
+    "id": 9,
+    "parameters": {
+      "lr": 0.004,
+      "epochs": 4,
+      "steepness": 2.0
+    },
+    "eligible": true,
+    "failed_runs": [],
+    "mean_validation_auc": 0.28308575140872205,
+    "seed_aucs": [
+      0.3455225579653155,
+      0.22064894485212863
+    ],
+    "mean_final_sw1": 0.032553073224370704
+  },
+  "ea_anneal": {
+    "parameters": {
+      "lr": 0.008,
+      "epochs": 1
+    },
+    "reason": "Inherits fixed-EA optimizer settings. Fixed full EA1-25, linear taper26-49, exact GRPO50-300."
+  }
+}

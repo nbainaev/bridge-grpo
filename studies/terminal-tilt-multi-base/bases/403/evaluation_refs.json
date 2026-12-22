@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "n_ref_per_split": 65536,
+  "checkpoint_sha256": "7d3d2f7f6252ffd04908f0eb2aa13bea2e2a1e3f7630420f82f3ee182187d2e9",
+  "primary_target": "frozen_model_endpoint * exp(hard_reward), unconditional",
+  "reward": "-5 * indicator(y <= 0); beta=1",
+  "projection_directions": 32,
+  "ideal_base_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "ideal_finite_tilt_weights": [
+    0.0033464254621424273,
+    0.0033464254621424273,
+    0.4966535745378575,
+    0.4966535745378575
+  ],
+  "ideal_note": "Finite-weight GMM; opposite-half-plane component tails <1.4e-10.",
+  "splits": {
+    "val": {
+      "seed": 7001,
+      "n_ref": 65536,
+      "actual_base_mode_masses": [
+        0.2321624755859375,
+        0.2645416259765625,
+        0.240234375,
+        0.2630615234375
+      ],
+      "actual_tilt_mode_masses": [
+        0.003087577430312216,
+        0.003518194538897114,
+        0.4741692555820024,
+        0.5192249724487882
+      ],
+      "ideal_tilt_empirical_mode_masses": [
+        0.003448486328125,
+        0.0030975341796875,
+        0.497406005859375,
+        0.4960479736328125
+      ],
+      "base_mode_tv_to_ideal": 0.0276031494140625,
+      "tilt_mode_tv_to_ideal": 0.02274316698768534,
+      "base_upper": 0.5032958984375,
+      "tilt_upper": 0.9933942280307896,
+      "base_mean_reward": -2.4835205078125,
+      "tilt_mean_reward": -0.03302885984605224,
+      "tilt_normalizer": 0.5066426643480565,
+      "tilt_ess": 33422.62829265403,
+      "tilt_ess_fraction": 0.5099888350319524,
+      "sw1_base_vs_ideal": 0.04137310465624969,
+      "sw1_tilt_vs_ideal": 0.04421765738600539
+    },
+    "test": {
+      "seed": 7002,
+      "n_ref": 65536,
+      "actual_base_mode_masses": [
+        0.231414794921875,
+        0.269744873046875,
+        0.235748291015625,
+        0.263092041015625
+      ],
+      "actual_tilt_mode_masses": [
+        0.0031047540257555695,
+        0.0036190057805158262,
+        0.469415083537046,
+        0.5238611566566826
+      ],
+      "ideal_tilt_empirical_mode_masses": [
+        0.003204345703125,
+        0.00323486328125,
+        0.497833251953125,
+        0.4957275390625
+      ],
+      "base_mode_tv_to_ideal": 0.0328369140625,
+      "tilt_mode_tv_to_ideal": 0.027480162437198467,
+      "base_upper": 0.49884033203125,
+      "tilt_upper": 0.9932762401937273,
+      "base_mean_reward": -2.50579833984375,
+      "tilt_mean_reward": -0.033618799031362806,
+      "tilt_normalizer": 0.5022171193121028,
+      "tilt_ess": 33134.589008416966,
+      "tilt_ess_fraction": 0.5055937043520655,
+      "sw1_base_vs_ideal": 0.04073356137913733,
+      "sw1_tilt_vs_ideal": 0.04441931140821384
+    }
+  }
+}

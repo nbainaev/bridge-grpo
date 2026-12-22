@@ -1,0 +1,12 @@
+{
+  "design_locked_before_main": true,
+  "main_results_present": 0,
+  "files": {
+    "core.py": "17bd3405f9c4e470edad845febaf858c4a2c122147ccd65f5d40764daf204d02",
+    "train.py": "d3c94c4f8fae91bf28d2dc1e8cbb45d1006859b6704a1add8f5187e64d1d6595",
+    "evaluation.py": "9fa46fd9e9f7efc7d04aa5d73d3374ab8dfd27a92a51d922e926ff2380d583b5",
+    "run_study.py": "1d26ab450902cc32df974d1250f26be1ce4200677ebcc3c0f5a05ee121dcc1c8",
+    "design.md": "9e641f8bbce03ca45e609757299a348fd67cba3b9eb9538018a45cc7a77231e8",
+    "check_schedule.py": "1a3a04aad24867c801f29abf6a323597cf87a3588828ecd798e94e80c0cc5ae1"
+  }
+}

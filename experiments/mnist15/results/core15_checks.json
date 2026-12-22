@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "dtype": "float64 synthetic drift/control",
+  "bgt_layout": true,
+  "recurrent_equation_max_abs_error": 0.0,
+  "source_exactly_preserved": true,
+  "deterministic_final_exact": true,
+  "ram_scaling_error": 8.526512829121202e-14,
+  "controller_parameters": 1645
+}

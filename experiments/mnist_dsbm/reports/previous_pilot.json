@@ -1,0 +1,2637 @@
+{
+  "provenance": {
+    "status": "previous_completed_SBFlow_pilot_only",
+    "source_file": "mnist15/results/summary15.json",
+    "source_sha256": "6400b9169ba10dcd209e035d7c72690003d0268c99d2a98da9413e4464690fb9",
+    "independent_pretrained_bases": 1,
+    "seeds": [
+      2101,
+      2102,
+      2103
+    ],
+    "new_DSBM_experiments_executed": false
+  },
+  "completed_attempts": 24,
+  "failed_attempts": 0,
+  "matched_frozen_base": {
+    "reward": {
+      "n": 3,
+      "mean": 0.0442708320915699,
+      "sd": 0.0078125,
+      "median": 0.0442708320915699,
+      "min": 0.0364583320915699,
+      "max": 0.0520833320915699,
+      "ci95_low": 0.024863506218520445,
+      "ci95_high": 0.06367815796461936,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "reward_class": {
+      "n": 3,
+      "mean": 0.9001736044883728,
+      "sd": 0.02659989648404677,
+      "median": 0.9114583134651184,
+      "min": 0.8697916865348816,
+      "max": 0.9192708134651184,
+      "ci95_low": 0.8340957985036972,
+      "ci95_high": 0.9662514104730484,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_class": {
+      "n": 3,
+      "mean": 0.8350694378217062,
+      "sd": 0.01772617367826562,
+      "median": 0.8411458134651184,
+      "min": 0.8151041865348816,
+      "max": 0.8489583134651184,
+      "ci95_low": 0.7910351813024905,
+      "ci95_high": 0.8791036943409218,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_success": {
+      "n": 3,
+      "mean": 0.033854166666666664,
+      "sd": 0.004510548978043952,
+      "median": 0.03125,
+      "min": 0.03125,
+      "max": 0.0390625,
+      "ci95_low": 0.022649341849610774,
+      "ci95_high": 0.045058991483722555,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "attribute": {
+      "n": 3,
+      "mean": 0.058159722636143364,
+      "sd": 0.0039779301552728425,
+      "median": 0.0572916679084301,
+      "min": 0.0546875,
+      "max": 0.0625,
+      "ci95_low": 0.04827799632272125,
+      "ci95_high": 0.06804144894956549,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "ink": {
+      "n": 3,
+      "mean": 0.13078388075033823,
+      "sd": 0.0006879432185140028,
+      "median": 0.13096147775650024,
+      "min": 0.13002455234527588,
+      "max": 0.1313656121492386,
+      "ci95_low": 0.1290749350576847,
+      "ci95_high": 0.13249282644299176,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_confidence": {
+      "n": 3,
+      "mean": 0.803372879823049,
+      "sd": 0.022434517848711102,
+      "median": 0.8081989288330078,
+      "min": 0.7789180874824524,
+      "max": 0.8230016231536865,
+      "ci95_low": 0.7476424479901298,
+      "ci95_high": 0.8591033116559681,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "kl": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "kl_max": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "raw_endpoint_rms": {
+      "n": 3,
+      "mean": 9.119083086649576,
+      "sd": 0.010578104804429068,
+      "median": 9.119987487792969,
+      "min": 9.108081817626953,
+      "max": 9.129179954528809,
+      "ci95_low": 9.092805617586047,
+      "ci95_high": 9.145360555713106,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "centroid_shift": {
+      "n": 3,
+      "mean": 0.05012222131093343,
+      "sd": 0.0013316543825433109,
+      "median": 0.05010288953781128,
+      "min": 0.04880033805966377,
+      "max": 0.05146343633532524,
+      "ci95_low": 0.04681420844023999,
+      "ci95_high": 0.05343023418162687,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "feature_spread": {
+      "n": 3,
+      "mean": 0.5226098497708639,
+      "sd": 0.015506713188559134,
+      "median": 0.5151030421257019,
+      "min": 0.5122851133346558,
+      "max": 0.5404413938522339,
+      "ci95_low": 0.48408903875386794,
+      "ci95_high": 0.5611306607878599,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_global": {
+      "n": 3,
+      "mean": 0.25990357403176806,
+      "sd": 0.008954414202142765,
+      "median": 0.25975896448920843,
+      "min": 0.25102234040955856,
+      "max": 0.2689294171965371,
+      "ci95_low": 0.23765957602559246,
+      "ci95_high": 0.28214757203794366,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_real_subtype": {
+      "n": 3,
+      "mean": 0.23503740404764217,
+      "sd": 0.006838828390695489,
+      "median": 0.2328110816121923,
+      "min": 0.22958914849248627,
+      "max": 0.24271198203824795,
+      "ci95_low": 0.2180488125381267,
+      "ci95_high": 0.25202599555715766,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_real_class": {
+      "n": 3,
+      "mean": 0.2544376201418172,
+      "sd": 0.010260793490158146,
+      "median": 0.25495202136708905,
+      "min": 0.24392930122032097,
+      "max": 0.2644315378380416,
+      "ci95_low": 0.22894839608043305,
+      "ci95_high": 0.27992684420320135,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    }
+  },
+  "methods": {
+    "dpok": {
+      "name": "DPOK adaptation",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0451388880610466,
+          "sd": 0.006553675149396882,
+          "median": 0.0442708320915699,
+          "min": 0.0390625,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.02885865647186883,
+          "ci95_high": 0.06141911965022437,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.8993055621782938,
+          "sd": 0.02569208884325215,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9166666865348816,
+          "ci95_low": 0.8354828753891312,
+          "ci95_high": 0.9631282489674564,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8342013756434122,
+          "sd": 0.01919560021658259,
+          "median": 0.8411458134651184,
+          "min": 0.8125,
+          "max": 0.8489583134651184,
+          "ci95_low": 0.7865168612457166,
+          "ci95_high": 0.8818858900411078,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.035590278605620064,
+          "sd": 0.005421005704046294,
+          "median": 0.0338541679084301,
+          "min": 0.03125,
+          "max": 0.0416666679084301,
+          "ci95_low": 0.02212375390058502,
+          "ci95_high": 0.04905680331065511,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.060763890544573464,
+          "sd": 0.006014066020991054,
+          "median": 0.0572916679084301,
+          "min": 0.0572916679084301,
+          "max": 0.0677083358168602,
+          "ci95_low": 0.04582412234087334,
+          "ci95_high": 0.07570365874827359,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13143061101436615,
+          "sd": 0.0008471318587931796,
+          "median": 0.13173368573188782,
+          "min": 0.13047362864017487,
+          "max": 0.13208451867103577,
+          "ci95_low": 0.12932621881711287,
+          "ci95_high": 0.13353500321161943,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.801866888999939,
+          "sd": 0.022793807864795217,
+          "median": 0.8062251210212708,
+          "min": 0.7772086262702942,
+          "max": 0.822166919708252,
+          "ci95_low": 0.7452439312886099,
+          "ci95_high": 0.858489846711268,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 0.45676664014657337,
+          "sd": 0.20829490311384968,
+          "median": 0.45828577876091003,
+          "min": 0.24771632254123688,
+          "max": 0.6642978191375732,
+          "ci95_low": -0.06066658384392193,
+          "ci95_high": 0.9741998641370686,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 0.5215697785218557,
+          "sd": 0.23137446196605466,
+          "median": 0.4838210344314575,
+          "min": 0.31139084696769714,
+          "max": 0.7694974541664124,
+          "ci95_low": -0.05319624798396305,
+          "ci95_high": 1.0963358050276746,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.105949719746908,
+          "sd": 0.01511793392406991,
+          "median": 9.107666015625,
+          "min": 9.090046882629395,
+          "max": 9.120136260986328,
+          "ci95_low": 9.068394689962377,
+          "ci95_high": 9.14350474953144,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.04996652031938235,
+          "sd": 0.0012743931269676933,
+          "median": 0.04992983862757683,
+          "min": 0.048710864037275314,
+          "max": 0.05125885829329491,
+          "ci95_low": 0.04680075229308647,
+          "ci95_high": 0.05313228834567822,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.52304607629776,
+          "sd": 0.015528696071023763,
+          "median": 0.5156466960906982,
+          "min": 0.5126008987426758,
+          "max": 0.540890634059906,
+          "ci95_low": 0.4844706567734207,
+          "ci95_high": 0.5616214958220993,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25830082883171196,
+          "sd": 0.009206565974657712,
+          "median": 0.25762876689477104,
+          "min": 0.24944870946344921,
+          "max": 0.26782501013691573,
+          "ci95_low": 0.23543045109834732,
+          "ci95_high": 0.2811712065650766,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23564570528935222,
+          "sd": 0.0070804457474754326,
+          "median": 0.2335056164711752,
+          "min": 0.22988217619179876,
+          "max": 0.2435493232050826,
+          "ci95_low": 0.21805690299204625,
+          "ci95_high": 0.2532345075866582,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.25749112219790976,
+          "sd": 0.010925445163227441,
+          "median": 0.25879528338030094,
+          "min": 0.24597213198518666,
+          "max": 0.26770595122824176,
+          "ci95_low": 0.23035081185027623,
+          "ci95_high": 0.2846314325455433,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044704861111111105,
+            "sd": 0.02457915822008293,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.07161458333333333,
+            "ci95_low": -0.016353152746475023,
+            "ci95_high": 0.10576287496869724,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.03862847222222222,
+            "sd": 0.019932226568064294,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.061197916666666664,
+            "ci95_low": -0.010885923474658152,
+            "ci95_high": 0.08814286791910259,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23545870800610902,
+            "sd": 0.010636377036429714,
+            "median": 0.24060546079556275,
+            "min": 0.22322791382740506,
+            "max": 0.24254274939535925,
+            "ci95_low": 0.20903648269351877,
+            "ci95_high": 0.26188093331869927,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2599429670159572,
+            "sd": 0.021407700931048056,
+            "median": 0.26356275749958585,
+            "min": 0.23695613864410328,
+            "max": 0.2793100049041825,
+            "ci95_low": 0.20676328981126807,
+            "ci95_high": 0.31312264422064634,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044704861111111105,
+            "sd": 0.02457915822008293,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.07161458333333333,
+            "ci95_low": -0.016353152746475023,
+            "ci95_high": 0.10576287496869724,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.03862847222222222,
+            "sd": 0.019932226568064294,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.061197916666666664,
+            "ci95_low": -0.010885923474658152,
+            "ci95_high": 0.08814286791910259,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23545870800610902,
+            "sd": 0.010636377036429714,
+            "median": 0.24060546079556275,
+            "min": 0.22322791382740506,
+            "max": 0.24254274939535925,
+            "ci95_low": 0.20903648269351877,
+            "ci95_high": 0.26188093331869927,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2599429670159572,
+            "sd": 0.021407700931048056,
+            "median": 0.26356275749958585,
+            "min": 0.23695613864410328,
+            "max": 0.2793100049041825,
+            "ci95_low": 0.20676328981126807,
+            "ci95_high": 0.31312264422064634,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044520782153393425,
+            "sd": 0.024277070110259945,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0710623464601803,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.038812551179939904,
+            "sd": 0.02024497445237886,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.061750153539819705,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23542656019414,
+            "sd": 0.010604564705709339,
+            "median": 0.24060433719867869,
+            "min": 0.22322779335934068,
+            "max": 0.2424475500244006,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2600214221914952,
+            "sd": 0.021350131137975403,
+            "median": 0.26367007003990806,
+            "min": 0.23708208876533846,
+            "max": 0.27931210776923904,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "flow_grpo": {
+      "name": "Flow-GRPO objective",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.048611110697189965,
+          "sd": 0.003977930561735524,
+          "median": 0.0494791679084301,
+          "min": 0.0442708320915699,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.038729383374058575,
+          "ci95_high": 0.058492838020321354,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.9010416666666666,
+          "sd": 0.027188280121505568,
+          "median": 0.9140625,
+          "min": 0.8697916865348816,
+          "max": 0.9192708134651184,
+          "ci95_low": 0.8335022346992028,
+          "ci95_high": 0.9685810986341304,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8324652711550394,
+          "sd": 0.019718445750649603,
+          "median": 0.8411458134651184,
+          "min": 0.8098958134651184,
+          "max": 0.8463541865348816,
+          "ci95_low": 0.7834819364487478,
+          "ci95_high": 0.8814486058613311,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.0373263880610466,
+          "sd": 0.0015035170429471027,
+          "median": 0.0364583320915699,
+          "min": 0.0364583320915699,
+          "max": 0.0390625,
+          "ci95_low": 0.033591444674402365,
+          "ci95_high": 0.041061331447690835,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.0625,
+          "sd": 0.0,
+          "median": 0.0625,
+          "min": 0.0625,
+          "max": 0.0625,
+          "ci95_low": 0.0625,
+          "ci95_high": 0.0625,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.1315914491812388,
+          "sd": 0.0008179104731587591,
+          "median": 0.1311458945274353,
+          "min": 0.13109305500984192,
+          "max": 0.1325353980064392,
+          "ci95_low": 0.12955964693002958,
+          "ci95_high": 0.13362325143244802,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8013217647870382,
+          "sd": 0.022849017668690203,
+          "median": 0.8070433139801025,
+          "min": 0.7761557102203369,
+          "max": 0.820766270160675,
+          "ci95_low": 0.7445616583197953,
+          "ci95_high": 0.8580818712542811,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 1.3149814208348591,
+          "sd": 0.14622386050091296,
+          "median": 1.2779805660247803,
+          "min": 1.1908122301101685,
+          "max": 1.476151466369629,
+          "ci95_low": 0.9517412146068218,
+          "ci95_high": 1.6782216270628965,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 1.9496690432230632,
+          "sd": 1.075008605688917,
+          "median": 1.396274209022522,
+          "min": 1.2640987634658813,
+          "max": 3.188634157180786,
+          "ci95_low": -0.7208003746249159,
+          "ci95_high": 4.6201384610710425,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.099933306376139,
+          "sd": 0.0061639813633861595,
+          "median": 9.10001277923584,
+          "min": 9.093729972839355,
+          "max": 9.106057167053223,
+          "ci95_low": 9.084621127816824,
+          "ci95_high": 9.115245484935453,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.04993535329898199,
+          "sd": 0.0013827711445597373,
+          "median": 0.04981103539466858,
+          "min": 0.04861893877387047,
+          "max": 0.051376085728406906,
+          "ci95_low": 0.046500359352060976,
+          "ci95_high": 0.053370347245903,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.523190995057424,
+          "sd": 0.015620365243077836,
+          "median": 0.5153295397758484,
+          "min": 0.5130631327629089,
+          "max": 0.5411803126335144,
+          "ci95_low": 0.48438785668578016,
+          "ci95_high": 0.5619941334290677,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25770368070946076,
+          "sd": 0.008851279550607834,
+          "median": 0.2584541529802363,
+          "min": 0.24850105859570396,
+          "max": 0.266155830552442,
+          "ci95_low": 0.23571588338055133,
+          "ci95_high": 0.2796914780383702,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.2360176851592024,
+          "sd": 0.00715482861712373,
+          "median": 0.2334767341026492,
+          "min": 0.23048013246070412,
+          "max": 0.2440961889142539,
+          "ci95_low": 0.2182441055702949,
+          "ci95_high": 0.2537912647481099,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.25882031121644916,
+          "sd": 0.01029772723515405,
+          "median": 0.25747047873890666,
+          "min": 0.2492640666989053,
+          "max": 0.2697263882115355,
+          "ci95_low": 0.23323933864628452,
+          "ci95_high": 0.2844012837866138,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.045572916666666664,
+            "sd": 0.02303620574603403,
+            "median": 0.041666666666666664,
+            "min": 0.024739583333333332,
+            "max": 0.0703125,
+            "ci95_low": -0.011652190762696114,
+            "ci95_high": 0.10279802409602945,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.04036458333333333,
+            "sd": 0.0197040962896114,
+            "median": 0.033854166666666664,
+            "min": 0.024739583333333332,
+            "max": 0.0625,
+            "ci95_low": -0.008583105335650106,
+            "ci95_high": 0.08931227200231676,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23548582357846712,
+            "sd": 0.010730714649073866,
+            "median": 0.2407069043377539,
+            "min": 0.22314371222294307,
+            "max": 0.24260685417470434,
+            "ci95_low": 0.208829250644671,
+            "ci95_high": 0.26214239651226323,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25997609020490126,
+            "sd": 0.021384025111279185,
+            "median": 0.26370294433182995,
+            "min": 0.2369736128151506,
+            "max": 0.2792517134677232,
+            "ci95_low": 0.20685522699695658,
+            "ci95_high": 0.31309695341284594,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.045572916666666664,
+            "sd": 0.02303620574603403,
+            "median": 0.041666666666666664,
+            "min": 0.024739583333333332,
+            "max": 0.0703125,
+            "ci95_low": -0.011652190762696114,
+            "ci95_high": 0.10279802409602945,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.04036458333333333,
+            "sd": 0.0197040962896114,
+            "median": 0.033854166666666664,
+            "min": 0.024739583333333332,
+            "max": 0.0625,
+            "ci95_low": -0.008583105335650106,
+            "ci95_high": 0.08931227200231676,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23548582357846712,
+            "sd": 0.010730714649073866,
+            "median": 0.2407069043377539,
+            "min": 0.22314371222294307,
+            "max": 0.24260685417470434,
+            "ci95_low": 0.208829250644671,
+            "ci95_high": 0.26214239651226323,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25997609020490126,
+            "sd": 0.021384025111279185,
+            "median": 0.26370294433182995,
+            "min": 0.2369736128151506,
+            "max": 0.2792517134677232,
+            "ci95_low": 0.20685522699695658,
+            "ci95_high": 0.31309695341284594,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.04543538141165873,
+            "sd": 0.023163746848565047,
+            "median": 0.0415059875360595,
+            "min": 0.02448765669891671,
+            "max": 0.0703125,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0402270480783254,
+            "sd": 0.01983053506160243,
+            "median": 0.0336934875360595,
+            "min": 0.02448765669891671,
+            "max": 0.0625,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23546002980212255,
+            "sd": 0.010698759416834808,
+            "median": 0.24069465605186624,
+            "min": 0.22315187207636927,
+            "max": 0.24253356127813205,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2600237739390692,
+            "sd": 0.02140726747873475,
+            "median": 0.2638144976714797,
+            "min": 0.23697436018925314,
+            "max": 0.2792824639564748,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "ram_local": {
+      "name": "RAM-local",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0451388880610466,
+          "sd": 0.006553675149396882,
+          "median": 0.0442708320915699,
+          "min": 0.0390625,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.02885865647186883,
+          "ci95_high": 0.06141911965022437,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.9001736044883728,
+          "sd": 0.02659989648404677,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9192708134651184,
+          "ci95_low": 0.8340957985036972,
+          "ci95_high": 0.9662514104730484,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8350694378217062,
+          "sd": 0.01772617367826562,
+          "median": 0.8411458134651184,
+          "min": 0.8151041865348816,
+          "max": 0.8489583134651184,
+          "ci95_low": 0.7910351813024905,
+          "ci95_high": 0.8791036943409218,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.034722222636143364,
+          "sd": 0.003977930155272842,
+          "median": 0.0338541679084301,
+          "min": 0.03125,
+          "max": 0.0390625,
+          "ci95_low": 0.02484049632272125,
+          "ci95_high": 0.04460394894956548,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.059027778605620064,
+          "sd": 0.0030070319350968488,
+          "median": 0.0572916679084301,
+          "min": 0.0572916679084301,
+          "max": 0.0625,
+          "ci95_low": 0.05155789717520841,
+          "ci95_high": 0.06649766003603172,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13087269167105356,
+          "sd": 0.0005629973281710261,
+          "median": 0.13107766211032867,
+          "min": 0.1302359253168106,
+          "max": 0.13130448758602142,
+          "ci95_low": 0.12947412877652922,
+          "ci95_high": 0.1322712545655779,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8031659921010336,
+          "sd": 0.022152651080405768,
+          "median": 0.8079872727394104,
+          "min": 0.7789997458457947,
+          "max": 0.8225109577178955,
+          "ci95_low": 0.7481357561369509,
+          "ci95_high": 0.8581962280651162,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 0.038492715607086815,
+          "sd": 0.028394992603435802,
+          "median": 0.049497682601213455,
+          "min": 0.0062424540519714355,
+          "max": 0.05973801016807556,
+          "ci95_low": -0.03204435634397975,
+          "ci95_high": 0.10902978755815337,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 0.05839750186229745,
+          "sd": 0.05357401675995819,
+          "median": 0.05348450317978859,
+          "min": 0.007449206430464983,
+          "max": 0.1142587959766388,
+          "ci95_low": -0.07468773354105893,
+          "ci95_high": 0.19148273726565382,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.116915384928385,
+          "sd": 0.011030236653162578,
+          "median": 9.121262550354004,
+          "min": 9.104373931884766,
+          "max": 9.125109672546387,
+          "ci95_low": 9.089514758088733,
+          "ci95_high": 9.144316011768037,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.05008936176697413,
+          "sd": 0.001320405545849007,
+          "median": 0.05011926218867302,
+          "min": 0.0487542599439621,
+          "max": 0.05139456316828728,
+          "ci95_low": 0.04680929255572633,
+          "ci95_high": 0.05336943097822193,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5226812163988749,
+          "sd": 0.015436121705268108,
+          "median": 0.5151059627532959,
+          "min": 0.5124961733818054,
+          "max": 0.5404415130615234,
+          "ci95_low": 0.4843357643476506,
+          "ci95_high": 0.5610266684500992,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.2596011476176563,
+          "sd": 0.008593608911631526,
+          "median": 0.2593695304925707,
+          "min": 0.2511256885637994,
+          "max": 0.2683082237965988,
+          "ci95_low": 0.2382534396402387,
+          "ci95_high": 0.2809488555950739,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23511242699291324,
+          "sd": 0.006748359707702424,
+          "median": 0.23288425801490953,
+          "min": 0.22975991995324732,
+          "max": 0.2426931030105829,
+          "ci95_low": 0.2183485721505532,
+          "ci95_high": 0.2518762818352733,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.2549032261506221,
+          "sd": 0.009637852366591948,
+          "median": 0.2555248770717255,
+          "min": 0.2449695964813462,
+          "max": 0.26421520489879463,
+          "ci95_low": 0.2309614736264889,
+          "ci95_high": 0.27884497867475533,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": -0.01501952656661603,
+            "ci95_high": 0.1035611932332827,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": -0.012284457872878345,
+            "ci95_high": 0.09040945787287835,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23538647561203938,
+            "sd": 0.01057729902569011,
+            "median": 0.2406923429618353,
+            "min": 0.2232064708537159,
+            "max": 0.24226061302056684,
+            "ci95_low": 0.20911100821386255,
+            "ci95_high": 0.2616619430102162,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.260337378539856,
+            "sd": 0.021245325555929066,
+            "median": 0.2644625551327948,
+            "min": 0.2373319860726168,
+            "max": 0.2792175944141565,
+            "ci95_low": 0.20756106412795955,
+            "ci95_high": 0.31311369295175245,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": -0.01501952656661603,
+            "ci95_high": 0.1035611932332827,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": -0.012284457872878345,
+            "ci95_high": 0.09040945787287835,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23538647561203938,
+            "sd": 0.01057729902569011,
+            "median": 0.2406923429618353,
+            "min": 0.2232064708537159,
+            "max": 0.24226061302056684,
+            "ci95_low": 0.20911100821386255,
+            "ci95_high": 0.2616619430102162,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.260337378539856,
+            "sd": 0.021245325555929066,
+            "median": 0.2644625551327948,
+            "min": 0.2373319860726168,
+            "max": 0.2792175944141565,
+            "ci95_low": 0.20756106412795955,
+            "ci95_high": 0.31311369295175245,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.2353901909076285,
+            "sd": 0.010580939201458226,
+            "median": 0.24069255526878938,
+            "min": 0.22320643438844082,
+            "max": 0.24227158306565535,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.260333269914399,
+            "sd": 0.021250323078961714,
+            "median": 0.2644613885672265,
+            "min": 0.23732177140675392,
+            "max": 0.2792166497692166,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "grpo": {
+      "name": "GRPO-LOO",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0451388880610466,
+          "sd": 0.006553675149396882,
+          "median": 0.0442708320915699,
+          "min": 0.0390625,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.02885865647186883,
+          "ci95_high": 0.06141911965022437,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.8993055621782938,
+          "sd": 0.02569208884325215,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9166666865348816,
+          "ci95_low": 0.8354828753891312,
+          "ci95_high": 0.9631282489674564,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8342013756434122,
+          "sd": 0.01919560021658259,
+          "median": 0.8411458134651184,
+          "min": 0.8125,
+          "max": 0.8489583134651184,
+          "ci95_low": 0.7865168612457166,
+          "ci95_high": 0.8818858900411078,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.035590278605620064,
+          "sd": 0.005421005704046294,
+          "median": 0.0338541679084301,
+          "min": 0.03125,
+          "max": 0.0416666679084301,
+          "ci95_low": 0.02212375390058502,
+          "ci95_high": 0.04905680331065511,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.060763890544573464,
+          "sd": 0.006014066020991054,
+          "median": 0.0572916679084301,
+          "min": 0.0572916679084301,
+          "max": 0.0677083358168602,
+          "ci95_low": 0.04582412234087334,
+          "ci95_high": 0.07570365874827359,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13143082956473032,
+          "sd": 0.000847025029753901,
+          "median": 0.1317341923713684,
+          "min": 0.13047389686107635,
+          "max": 0.13208439946174622,
+          "ci95_low": 0.12932670274552222,
+          "ci95_high": 0.13353495638393842,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8018662929534912,
+          "sd": 0.0227934493308533,
+          "median": 0.8062238693237305,
+          "min": 0.7772086262702942,
+          "max": 0.822166383266449,
+          "ci95_low": 0.7452442258898482,
+          "ci95_high": 0.8584883600171342,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 0.45711251596609753,
+          "sd": 0.20859737360791872,
+          "median": 0.45823967456817627,
+          "min": 0.2479538470506668,
+          "max": 0.6651440262794495,
+          "ci95_low": -0.06107208638540634,
+          "ci95_high": 0.9752971183176014,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 0.5219542781511942,
+          "sd": 0.23176411568290253,
+          "median": 0.4837825298309326,
+          "min": 0.3116457462310791,
+          "max": 0.770434558391571,
+          "ci95_low": -0.05377970184717007,
+          "ci95_high": 1.0976882581495584,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.105942726135254,
+          "sd": 0.015121051955324306,
+          "median": 9.107662200927734,
+          "min": 9.090035438537598,
+          "max": 9.12013053894043,
+          "ci95_low": 9.068379950731696,
+          "ci95_high": 9.143505501538812,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.04996648555000623,
+          "sd": 0.0012743580564597583,
+          "median": 0.04992987588047981,
+          "min": 0.04871082678437233,
+          "max": 0.05125875398516655,
+          "ci95_low": 0.04680080464368169,
+          "ci95_high": 0.05313216645633077,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5230461955070496,
+          "sd": 0.0155285448828782,
+          "median": 0.5156469345092773,
+          "min": 0.5126010775566101,
+          "max": 0.5408905744552612,
+          "ci95_low": 0.4844711515548842,
+          "ci95_high": 0.5616212394592149,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25830013391039347,
+          "sd": 0.009206295228115334,
+          "median": 0.25762748941628005,
+          "min": 0.2494486090828835,
+          "max": 0.26782430323201684,
+          "ci95_low": 0.23543042874872505,
+          "ci95_high": 0.2811698390720619,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23564603777142157,
+          "sd": 0.007080445760519523,
+          "median": 0.2335060894547051,
+          "min": 0.22988240540986693,
+          "max": 0.24354961844969267,
+          "ci95_low": 0.21805723544171227,
+          "ci95_high": 0.25323484010113084,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.2574925758128524,
+          "sd": 0.010925113518111826,
+          "median": 0.2587977878169469,
+          "min": 0.24597348824583185,
+          "max": 0.26770645137577853,
+          "ci95_low": 0.23035308931735748,
+          "ci95_high": 0.2846320623083473,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044704861111111105,
+            "sd": 0.02457915822008293,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.07161458333333333,
+            "ci95_low": -0.016353152746475023,
+            "ci95_high": 0.10576287496869724,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.03862847222222222,
+            "sd": 0.019932226568064294,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.061197916666666664,
+            "ci95_low": -0.010885923474658152,
+            "ci95_high": 0.08814286791910259,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23545903765791984,
+            "sd": 0.010636118792763523,
+            "median": 0.24060556650159542,
+            "min": 0.22322855036303574,
+            "max": 0.24254299610912836,
+            "ci95_low": 0.20903745385815958,
+            "ci95_high": 0.2618806214576801,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25994236552034916,
+            "sd": 0.021407705999486396,
+            "median": 0.2635617103144748,
+            "min": 0.23695569773663216,
+            "max": 0.27930968850994053,
+            "ci95_low": 0.2067626757249612,
+            "ci95_high": 0.3131220553157371,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044704861111111105,
+            "sd": 0.02457915822008293,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.07161458333333333,
+            "ci95_low": -0.016353152746475023,
+            "ci95_high": 0.10576287496869724,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.03862847222222222,
+            "sd": 0.019932226568064294,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.061197916666666664,
+            "ci95_low": -0.010885923474658152,
+            "ci95_high": 0.08814286791910259,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23545903765791984,
+            "sd": 0.010636118792763523,
+            "median": 0.24060556650159542,
+            "min": 0.22322855036303574,
+            "max": 0.24254299610912836,
+            "ci95_low": 0.20903745385815958,
+            "ci95_high": 0.2618806214576801,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25994236552034916,
+            "sd": 0.021407705999486396,
+            "median": 0.2635617103144748,
+            "min": 0.23695569773663216,
+            "max": 0.27930968850994053,
+            "ci95_low": 0.2067626757249612,
+            "ci95_high": 0.3131220553157371,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044945821326478765,
+            "sd": 0.024975222154577353,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.07233746397943629,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.038387512006854564,
+            "sd": 0.019523135681919372,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.060475036020563706,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23548968393870798,
+            "sd": 0.010667117082079942,
+            "median": 0.240606645306167,
+            "min": 0.22322811526116174,
+            "max": 0.24263429124879524,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25989548245609084,
+            "sd": 0.021485135395561773,
+            "median": 0.26356809951577587,
+            "min": 0.23681076325826417,
+            "max": 0.27930758459423255,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "ea_grpo": {
+      "name": "EA-GRPO",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0538194440305233,
+          "sd": 0.009145533419819893,
+          "median": 0.0546875,
+          "min": 0.0442708320915699,
+          "max": 0.0625,
+          "ci95_low": 0.03110067956827574,
+          "ci95_high": 0.07653820849277086,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.8993055621782938,
+          "sd": 0.02569208884325215,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9166666865348816,
+          "ci95_low": 0.8354828753891312,
+          "ci95_high": 0.9631282489674564,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8315972288449606,
+          "sd": 0.01733940459644132,
+          "median": 0.8359375,
+          "min": 0.8125,
+          "max": 0.8463541865348816,
+          "ci95_low": 0.7885237599876437,
+          "ci95_high": 0.8746706977022775,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.0442708320915699,
+          "sd": 0.0078125,
+          "median": 0.0442708320915699,
+          "min": 0.0364583320915699,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.024863506218520445,
+          "ci95_high": 0.06367815796461936,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.07118055472771327,
+          "sd": 0.00914553147508092,
+          "median": 0.0703125,
+          "min": 0.0625,
+          "max": 0.0807291641831398,
+          "ci95_low": 0.048461795096465136,
+          "ci95_high": 0.0938993143589614,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13251477976640066,
+          "sd": 0.0013081902112947262,
+          "median": 0.13278675079345703,
+          "min": 0.13109198212623596,
+          "max": 0.13366560637950897,
+          "ci95_low": 0.1292650551283808,
+          "ci95_high": 0.13576450440442053,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.7999915281931559,
+          "sd": 0.023217697120549347,
+          "median": 0.8040738105773926,
+          "min": 0.7750034332275391,
+          "max": 0.8208973407745361,
+          "ci95_low": 0.7423155711960022,
+          "ci95_high": 0.8576674851903096,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 3.4392432371775308,
+          "sd": 2.8893939795827697,
+          "median": 2.7615861892700195,
+          "min": 0.9489052295684814,
+          "max": 6.607238292694092,
+          "ci95_low": -3.738409311608391,
+          "ci95_high": 10.616895785963452,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 5.4166247844696045,
+          "sd": 6.047833647052767,
+          "median": 2.9410717487335205,
+          "min": 0.9993133544921875,
+          "max": 12.309489250183105,
+          "ci95_low": -9.607026852566708,
+          "ci95_high": 20.440276421505917,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.094218254089355,
+          "sd": 0.01828640630445745,
+          "median": 9.097536087036133,
+          "min": 9.07450008392334,
+          "max": 9.110618591308594,
+          "ci95_low": 9.048792302576064,
+          "ci95_high": 9.139644205602647,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.04974131161967913,
+          "sd": 0.0012550800880696497,
+          "median": 0.04959805682301521,
+          "min": 0.04856400564312935,
+          "max": 0.05106187239289284,
+          "ci95_low": 0.046623519841638386,
+          "ci95_high": 0.052859103397719875,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5236420432726542,
+          "sd": 0.015724329607994494,
+          "median": 0.5162035822868347,
+          "min": 0.5130170583724976,
+          "max": 0.5417054891586304,
+          "ci95_low": 0.4845806431014428,
+          "ci95_high": 0.5627034434438656,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25659994064837244,
+          "sd": 0.009218461527318991,
+          "median": 0.2556316963953432,
+          "min": 0.24790381712291687,
+          "max": 0.2662643084268572,
+          "ci95_low": 0.23370001272403979,
+          "ci95_high": 0.2794998685727051,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23617238660804463,
+          "sd": 0.007360663742373237,
+          "median": 0.23401101011443282,
+          "min": 0.23013438751321688,
+          "max": 0.24437176219648413,
+          "ci95_low": 0.21788748422210197,
+          "ci95_high": 0.2544572889939873,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.2609597955033037,
+          "sd": 0.011813323793414468,
+          "median": 0.26259582752409777,
+          "min": 0.24841372899556255,
+          "max": 0.2718698299902509,
+          "ci95_low": 0.23161387236696537,
+          "ci95_high": 0.29030571863964205,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.04991319444444445,
+            "sd": 0.025856546889941805,
+            "median": 0.044270833333333336,
+            "min": 0.02734375,
+            "max": 0.078125,
+            "ci95_low": -0.014318028780500702,
+            "ci95_high": 0.1141444176693896,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.04340277777777778,
+            "sd": 0.01674244923783499,
+            "median": 0.036458333333333336,
+            "min": 0.03125,
+            "max": 0.0625,
+            "ci95_low": 0.0018122282390063138,
+            "ci95_high": 0.08499332731654925,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23560469064824585,
+            "sd": 0.010846875679686537,
+            "median": 0.24077333226258332,
+            "min": 0.2231401588156243,
+            "max": 0.24290058086652994,
+            "ci95_low": 0.20865955771766903,
+            "ci95_high": 0.26254982357882267,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2585168233936716,
+            "sd": 0.02118176758400129,
+            "median": 0.2617498727213266,
+            "min": 0.2359043986058589,
+            "max": 0.2778961988538292,
+            "ci95_low": 0.20589839573672333,
+            "ci95_high": 0.3111352510506199,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.04991319444444445,
+            "sd": 0.025856546889941805,
+            "median": 0.044270833333333336,
+            "min": 0.02734375,
+            "max": 0.078125,
+            "ci95_low": -0.014318028780500702,
+            "ci95_high": 0.1141444176693896,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.04340277777777778,
+            "sd": 0.01674244923783499,
+            "median": 0.036458333333333336,
+            "min": 0.03125,
+            "max": 0.0625,
+            "ci95_low": 0.0018122282390063138,
+            "ci95_high": 0.08499332731654925,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23560469064824585,
+            "sd": 0.010846875679686537,
+            "median": 0.24077333226258332,
+            "min": 0.2231401588156243,
+            "max": 0.24290058086652994,
+            "ci95_low": 0.20865955771766903,
+            "ci95_high": 0.26254982357882267,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2585168233936716,
+            "sd": 0.02118176758400129,
+            "median": 0.2617498727213266,
+            "min": 0.2359043986058589,
+            "max": 0.2778961988538292,
+            "ci95_low": 0.20589839573672333,
+            "ci95_high": 0.3111352510506199,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.05086867755896815,
+            "sd": 0.02731695181015914,
+            "median": 0.04430348192980322,
+            "min": 0.02743256449593431,
+            "max": 0.08086998625116693,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.043472870307223944,
+            "sd": 0.016671326701939857,
+            "median": 0.03649098192980322,
+            "min": 0.03142762899186862,
+            "max": 0.0625,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23574842209482758,
+            "sd": 0.010994234115439165,
+            "median": 0.2407741922447824,
+            "min": 0.22313952743264423,
+            "max": 0.24333154660705605,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25825805741521396,
+            "sd": 0.021556997053762808,
+            "median": 0.26169407055955696,
+            "min": 0.2351894189500547,
+            "max": 0.2778906827360302,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "ea_anneal": {
+      "name": "EA → GRPO",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0460069440305233,
+          "sd": 0.006553675149396882,
+          "median": 0.046875,
+          "min": 0.0390625,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.02972671244134553,
+          "ci95_high": 0.06228717561970107,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.8993055621782938,
+          "sd": 0.02569208884325215,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9166666865348816,
+          "ci95_low": 0.8354828753891312,
+          "ci95_high": 0.9631282489674564,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8333333333333334,
+          "sd": 0.018229169504993693,
+          "median": 0.8411458134651184,
+          "min": 0.8125,
+          "max": 0.8463541865348816,
+          "ci95_low": 0.7880495659120894,
+          "ci95_high": 0.8786171007545773,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.036458334575096764,
+          "sd": 0.004510548978043952,
+          "median": 0.0338541679084301,
+          "min": 0.0338541679084301,
+          "max": 0.0416666679084301,
+          "ci95_low": 0.025253509758040874,
+          "ci95_high": 0.047663159392152654,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.061631945272286735,
+          "sd": 0.005421006300570348,
+          "median": 0.0598958320915699,
+          "min": 0.0572916679084301,
+          "max": 0.0677083358168602,
+          "ci95_low": 0.04816541908540379,
+          "ci95_high": 0.07509847145916967,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13142565389474234,
+          "sd": 0.0008128860421947224,
+          "median": 0.13153623044490814,
+          "min": 0.1305631399154663,
+          "max": 0.13217759132385254,
+          "ci95_low": 0.12940633302197097,
+          "ci95_high": 0.1334449747675137,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8018678029378256,
+          "sd": 0.022858393759140713,
+          "median": 0.8067000508308411,
+          "min": 0.7769796252250671,
+          "max": 0.8219237327575684,
+          "ci95_low": 0.7450844049707057,
+          "ci95_high": 0.8586512009049454,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 0.4370345671971639,
+          "sd": 0.1521799125169771,
+          "median": 0.42381051182746887,
+          "min": 0.2918982207775116,
+          "max": 0.5953949689865112,
+          "ci95_low": 0.05899870754287495,
+          "ci95_high": 0.8150704268514528,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 0.486273854970932,
+          "sd": 0.16321862156922848,
+          "median": 0.4934578239917755,
+          "min": 0.31958186626434326,
+          "max": 0.6457818746566772,
+          "ci95_low": 0.0808163218709057,
+          "ci95_high": 0.8917313880709583,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.106492360432943,
+          "sd": 0.011942142925922463,
+          "median": 9.106642723083496,
+          "min": 9.094475746154785,
+          "max": 9.118358612060547,
+          "ci95_low": 9.076826432831547,
+          "ci95_high": 9.13615828803434,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.04997328047951063,
+          "sd": 0.0013085905756632962,
+          "median": 0.04990631714463234,
+          "min": 0.048699457198381424,
+          "max": 0.05131406709551811,
+          "ci95_low": 0.04672256128126436,
+          "ci95_high": 0.05322399967775689,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5230437715848287,
+          "sd": 0.015582334140636513,
+          "median": 0.5155009031295776,
+          "min": 0.5126681923866272,
+          "max": 0.5409622192382812,
+          "ci95_low": 0.4843351077089789,
+          "ci95_high": 0.5617524354606785,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25831286250072044,
+          "sd": 0.009157934840023271,
+          "median": 0.258147436435522,
+          "min": 0.24923876133858866,
+          "max": 0.2675523897280506,
+          "ci95_low": 0.2355632912028664,
+          "ci95_high": 0.2810624337985745,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23564289300024358,
+          "sd": 0.007142020486094763,
+          "median": 0.23332191515965348,
+          "min": 0.22995004309764258,
+          "max": 0.24365672074343472,
+          "ci95_low": 0.21790113057264215,
+          "ci95_high": 0.253384655427845,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.2574572484068758,
+          "sd": 0.0108399841668702,
+          "median": 0.2578384234562827,
+          "min": 0.24643170421754834,
+          "max": 0.26810161754679623,
+          "ci95_low": 0.23052923494317704,
+          "ci95_high": 0.28438526187057456,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.04470486111111111,
+            "sd": 0.023304503053227083,
+            "median": 0.0390625,
+            "min": 0.024739583333333332,
+            "max": 0.0703125,
+            "ci95_low": -0.01318673377701099,
+            "ci95_high": 0.10259645599923321,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.039496527777777776,
+            "sd": 0.020185791587210913,
+            "median": 0.03125,
+            "min": 0.024739583333333332,
+            "max": 0.0625,
+            "ci95_low": -0.010647758345545412,
+            "ci95_high": 0.08964081390110096,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23547217784967497,
+            "sd": 0.010709581263440515,
+            "median": 0.24075607680512529,
+            "min": 0.22314748910510598,
+            "max": 0.24251296763879365,
+            "ci95_low": 0.20886810315610765,
+            "ci95_high": 0.2620762525432423,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25972947175826244,
+            "sd": 0.021217409323046065,
+            "median": 0.26371002154271195,
+            "min": 0.23680370365613643,
+            "max": 0.2786746900759389,
+            "ci95_low": 0.20702250511324066,
+            "ci95_high": 0.3124364384032842,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.04470486111111111,
+            "sd": 0.023304503053227083,
+            "median": 0.0390625,
+            "min": 0.024739583333333332,
+            "max": 0.0703125,
+            "ci95_low": -0.01318673377701099,
+            "ci95_high": 0.10259645599923321,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.039496527777777776,
+            "sd": 0.020185791587210913,
+            "median": 0.03125,
+            "min": 0.024739583333333332,
+            "max": 0.0625,
+            "ci95_low": -0.010647758345545412,
+            "ci95_high": 0.08964081390110096,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23547217784967497,
+            "sd": 0.010709581263440515,
+            "median": 0.24075607680512529,
+            "min": 0.22314748910510598,
+            "max": 0.24251296763879365,
+            "ci95_low": 0.20886810315610765,
+            "ci95_high": 0.2620762525432423,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25972947175826244,
+            "sd": 0.021217409323046065,
+            "median": 0.26371002154271195,
+            "min": 0.23680370365613643,
+            "max": 0.2786746900759389,
+            "ci95_low": 0.20702250511324066,
+            "ci95_high": 0.3124364384032842,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044664071720118416,
+            "sd": 0.023356968305963635,
+            "median": 0.0390625,
+            "min": 0.02461721516035524,
+            "max": 0.0703125,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.03945573838678508,
+            "sd": 0.020230594495861294,
+            "median": 0.03125,
+            "min": 0.02461721516035524,
+            "max": 0.0625,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.2354693529707875,
+            "sd": 0.010707404643259954,
+            "median": 0.24075672945940182,
+            "min": 0.2231467571644028,
+            "max": 0.2425045722885578,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25974339059115087,
+            "sd": 0.02122481566316935,
+            "median": 0.26375767538814054,
+            "min": 0.23679807878575673,
+            "max": 0.27867441759955525,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "am": {
+      "name": "AM (smooth oracle)",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.0451388880610466,
+          "sd": 0.006553675149396882,
+          "median": 0.0442708320915699,
+          "min": 0.0390625,
+          "max": 0.0520833320915699,
+          "ci95_low": 0.02885865647186883,
+          "ci95_high": 0.06141911965022437,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.9001736044883728,
+          "sd": 0.02659989648404677,
+          "median": 0.9114583134651184,
+          "min": 0.8697916865348816,
+          "max": 0.9192708134651184,
+          "ci95_low": 0.8340957985036972,
+          "ci95_high": 0.9662514104730484,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8350694378217062,
+          "sd": 0.01772617367826562,
+          "median": 0.8411458134651184,
+          "min": 0.8151041865348816,
+          "max": 0.8489583134651184,
+          "ci95_low": 0.7910351813024905,
+          "ci95_high": 0.8791036943409218,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.034722222636143364,
+          "sd": 0.003977930155272842,
+          "median": 0.0338541679084301,
+          "min": 0.03125,
+          "max": 0.0390625,
+          "ci95_low": 0.02484049632272125,
+          "ci95_high": 0.04460394894956548,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.059027778605620064,
+          "sd": 0.0030070319350968488,
+          "median": 0.0572916679084301,
+          "min": 0.0572916679084301,
+          "max": 0.0625,
+          "ci95_low": 0.05155789717520841,
+          "ci95_high": 0.06649766003603172,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.13098224004109701,
+          "sd": 0.0006149580832784611,
+          "median": 0.13114367425441742,
+          "min": 0.13030266761779785,
+          "max": 0.13150037825107574,
+          "ci95_low": 0.1294545994752793,
+          "ci95_high": 0.13250988060691474,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8030814329783121,
+          "sd": 0.02235630765266401,
+          "median": 0.8079422116279602,
+          "min": 0.7786946296691895,
+          "max": 0.8226074576377869,
+          "ci95_low": 0.747545286042837,
+          "ci95_high": 0.8586175799137873,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 0.03217161074280739,
+          "sd": 0.01939743456799187,
+          "median": 0.025797629728913307,
+          "min": 0.016763178631663322,
+          "max": 0.053954023867845535,
+          "ci95_low": -0.016014287978750694,
+          "ci95_high": 0.08035750946436547,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 0.04121966473758221,
+          "sd": 0.01796347220846278,
+          "median": 0.0403289832174778,
+          "min": 0.023718101903796196,
+          "max": 0.059611909091472626,
+          "ci95_low": -0.0034040740094391717,
+          "ci95_high": 0.08584340348460359,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.1167844136556,
+          "sd": 0.009659107085396173,
+          "median": 9.11902141571045,
+          "min": 9.106203079223633,
+          "max": 9.125128746032715,
+          "ci95_low": 9.092789861482933,
+          "ci95_high": 9.140778965828266,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.050087964783112206,
+          "sd": 0.0013412090268304492,
+          "median": 0.05008883401751518,
+          "min": 0.048746321350336075,
+          "max": 0.05142873898148537,
+          "ci95_low": 0.04675621686022273,
+          "ci95_high": 0.05341971270600168,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5226749777793884,
+          "sd": 0.015514135000617633,
+          "median": 0.5151332020759583,
+          "min": 0.5123735666275024,
+          "max": 0.5405181646347046,
+          "ci95_low": 0.4841357299591684,
+          "ci95_high": 0.5612142255996084,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.25947685955056804,
+          "sd": 0.008746811577217298,
+          "median": 0.2594357003186912,
+          "min": 0.2507507002195865,
+          "max": 0.2682441781134264,
+          "ci95_low": 0.23774857505402816,
+          "ci95_high": 0.2812051440471079,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.23504325778779223,
+          "sd": 0.006892296482772943,
+          "median": 0.23276006148513897,
+          "min": 0.22958227979119697,
+          "max": 0.24278743208704076,
+          "ci95_low": 0.2179218441743718,
+          "ci95_high": 0.2521646714012127,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.2550365306794174,
+          "sd": 0.010010371191816768,
+          "median": 0.25538792878095995,
+          "min": 0.2448550872321192,
+          "max": 0.264866576025173,
+          "ci95_low": 0.23016939009320625,
+          "ci95_high": 0.27990367126562854,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": -0.01501952656661603,
+            "ci95_high": 0.1035611932332827,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": -0.012284457872878345,
+            "ci95_high": 0.09040945787287835,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23538356075418218,
+            "sd": 0.010611865857571125,
+            "median": 0.2406358475575628,
+            "min": 0.2231698311348686,
+            "max": 0.24234500357011507,
+            "ci95_low": 0.209022224585354,
+            "ci95_high": 0.2617448969230104,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2599826595089623,
+            "sd": 0.02127381054246525,
+            "median": 0.2639641262790065,
+            "min": 0.23699940467543437,
+            "max": 0.2789844475724462,
+            "ci95_low": 0.20713558446779265,
+            "ci95_high": 0.31282973455013197,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": -0.01501952656661603,
+            "ci95_high": 0.1035611932332827,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": -0.012284457872878345,
+            "ci95_high": 0.09040945787287835,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23538356075418218,
+            "sd": 0.010611865857571125,
+            "median": 0.2406358475575628,
+            "min": 0.2231698311348686,
+            "max": 0.24234500357011507,
+            "ci95_low": 0.209022224585354,
+            "ci95_high": 0.2617448969230104,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2599826595089623,
+            "sd": 0.02127381054246525,
+            "median": 0.2639641262790065,
+            "min": 0.23699940467543437,
+            "max": 0.2789844475724462,
+            "ci95_low": 0.20713558446779265,
+            "ci95_high": 0.31282973455013197,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.044270833333333336,
+            "sd": 0.023867581744561665,
+            "median": 0.0390625,
+            "min": 0.0234375,
+            "max": 0.0703125,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.0390625,
+            "sd": 0.020669932117692115,
+            "median": 0.03125,
+            "min": 0.0234375,
+            "max": 0.0625,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.23538228906423245,
+            "sd": 0.010610238579658256,
+            "median": 0.24063114447517783,
+            "min": 0.2231706667548357,
+            "max": 0.24234505596268383,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2599806632347772,
+            "sd": 0.021269730366982927,
+            "median": 0.26396851980316277,
+            "min": 0.23699925821142767,
+            "max": 0.27897421168974107,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    },
+    "gt_matching": {
+      "name": "GT matching (target-data oracle)",
+      "completed": 3,
+      "failed": 0,
+      "final": {
+        "reward": {
+          "n": 3,
+          "mean": 0.07552083333333333,
+          "sd": 0.004510548978043951,
+          "median": 0.078125,
+          "min": 0.0703125,
+          "max": 0.078125,
+          "ci95_low": 0.06431600851627745,
+          "ci95_high": 0.08672565815038921,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "reward_class": {
+          "n": 3,
+          "mean": 0.9019097089767456,
+          "sd": 0.026085040939107837,
+          "median": 0.9114583134651184,
+          "min": 0.8723958134651184,
+          "max": 0.921875,
+          "ci95_low": 0.8371108750673566,
+          "ci95_high": 0.9667085428861346,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_class": {
+          "n": 3,
+          "mean": 0.8394097288449606,
+          "sd": 0.011742837163631512,
+          "median": 0.8385416865348816,
+          "min": 0.828125,
+          "max": 0.8515625,
+          "ci95_low": 0.8102389042038403,
+          "ci95_high": 0.8685805534860809,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_success": {
+          "n": 3,
+          "mean": 0.061631945272286735,
+          "sd": 0.006553676876390563,
+          "median": 0.0625,
+          "min": 0.0546875,
+          "max": 0.0677083358168602,
+          "ci95_low": 0.04535170939301883,
+          "ci95_high": 0.07791218115155464,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "attribute": {
+          "n": 3,
+          "mean": 0.09375,
+          "sd": 0.0078125,
+          "median": 0.09375,
+          "min": 0.0859375,
+          "max": 0.1015625,
+          "ci95_low": 0.07434267412695054,
+          "ci95_high": 0.11315732587304946,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "ink": {
+          "n": 3,
+          "mean": 0.134033794204394,
+          "sd": 0.0013592247828593852,
+          "median": 0.13445554673671722,
+          "min": 0.13251368701457977,
+          "max": 0.13513214886188507,
+          "ci95_low": 0.13065729266254736,
+          "ci95_high": 0.13741029574624067,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "independent_confidence": {
+          "n": 3,
+          "mean": 0.8085211316744486,
+          "sd": 0.020676143399238393,
+          "median": 0.8152475953102112,
+          "min": 0.7853193283081055,
+          "max": 0.8249964714050293,
+          "ci95_low": 0.7571587441228429,
+          "ci95_high": 0.8598835192260543,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl": {
+          "n": 3,
+          "mean": 221.7348429361979,
+          "sd": 46.230870530166676,
+          "median": 209.8633270263672,
+          "min": 182.59739685058594,
+          "max": 272.7438049316406,
+          "ci95_low": 106.8909940051639,
+          "ci95_high": 336.5786918672319,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "kl_max": {
+          "n": 3,
+          "mean": 289.7410837809245,
+          "sd": 60.29761693213686,
+          "median": 272.5911865234375,
+          "min": 239.87620544433594,
+          "max": 356.755859375,
+          "ci95_low": 139.95349963112807,
+          "ci95_high": 439.5286679307209,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "raw_endpoint_rms": {
+          "n": 3,
+          "mean": 9.107492446899414,
+          "sd": 0.04563690907833482,
+          "median": 9.129592895507812,
+          "min": 9.055012702941895,
+          "max": 9.137871742248535,
+          "ci95_low": 8.994124080010202,
+          "ci95_high": 9.220860813788626,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "centroid_shift": {
+          "n": 3,
+          "mean": 0.05147515113155047,
+          "sd": 0.0019296538538554364,
+          "median": 0.05115927383303642,
+          "min": 0.04972292482852936,
+          "max": 0.05354325473308563,
+          "ci95_low": 0.04668162522256382,
+          "ci95_high": 0.05626867704053712,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "feature_spread": {
+          "n": 3,
+          "mean": 0.5185585021972656,
+          "sd": 0.016131669627439015,
+          "median": 0.5108882784843445,
+          "min": 0.5076930522918701,
+          "max": 0.5370941758155823,
+          "ci95_low": 0.47848521332224697,
+          "ci95_high": 0.5586317910722842,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_global": {
+          "n": 3,
+          "mean": 0.2633461587153503,
+          "sd": 0.007903901444592156,
+          "median": 0.26737184293844946,
+          "min": 0.2542398648384227,
+          "max": 0.2684267683691786,
+          "ci95_low": 0.243711779066881,
+          "ci95_high": 0.28298053836381953,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_subtype": {
+          "n": 3,
+          "mean": 0.22848072955270463,
+          "sd": 0.00818291194034436,
+          "median": 0.22451753474866962,
+          "min": 0.2230340120022997,
+          "max": 0.23789064190714457,
+          "ci95_low": 0.20815324940976312,
+          "ci95_high": 0.24880820969564613,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        },
+        "sw1_real_class": {
+          "n": 3,
+          "mean": 0.25084501900943124,
+          "sd": 0.010267817061539402,
+          "median": 0.24957391084133665,
+          "min": 0.24127193556303442,
+          "max": 0.26168921062392264,
+          "ci95_low": 0.22533834742950776,
+          "ci95_high": 0.2763516905893547,
+          "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+        }
+      },
+      "auc": {
+        "reward_queries": null,
+        "updates": {
+          "reward": {
+            "n": 3,
+            "mean": 0.06727430555555555,
+            "sd": 0.030822084683300333,
+            "median": 0.049479166666666664,
+            "min": 0.049479166666666664,
+            "max": 0.10286458333333333,
+            "ci95_low": -0.009291997360993023,
+            "ci95_high": 0.14384060847210411,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.05946180555555556,
+            "sd": 0.02618234571502721,
+            "median": 0.052083333333333336,
+            "min": 0.037760416666666664,
+            "max": 0.08854166666666667,
+            "ci95_low": -0.00557874681722819,
+            "ci95_high": 0.1245023579283393,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.2333023561542783,
+            "sd": 0.011240720425844305,
+            "median": 0.23910949256151945,
+            "min": 0.22034584456313364,
+            "max": 0.2404517313381818,
+            "ci95_low": 0.20537885863719624,
+            "ci95_high": 0.26122585367136036,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.25934935173125123,
+            "sd": 0.022628331616449008,
+            "median": 0.2604877894383737,
+            "min": 0.236173289634233,
+            "max": 0.281386976121147,
+            "ci95_low": 0.20313745980883796,
+            "ci95_high": 0.3155612436536645,
+            "ci_scope": "Exploratory run-seed interval conditional on one supplied pretrained base, fixed evaluators/reference and recorded runtime allocation; final-metric variation combines controller and evaluation-source/noise variability, not new-base variability."
+          }
+        },
+        "seconds": {
+          "reward": {
+            "n": 3,
+            "mean": 0.06708110049292583,
+            "sd": 0.031230091297335515,
+            "median": 0.04919960149649514,
+            "min": 0.048901606672350724,
+            "max": 0.10314209330993161,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "independent_success": {
+            "n": 3,
+            "mean": 0.05933855878336545,
+            "sd": 0.026508858842089658,
+            "median": 0.05182228621630298,
+            "min": 0.0373994416702192,
+            "max": 0.08879394846357419,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_real_subtype": {
+            "n": 3,
+            "mean": 0.2333415248828352,
+            "sd": 0.011239453968831734,
+            "median": 0.2392128980197518,
+            "min": 0.2203823379959847,
+            "max": 0.24042933863276902,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          },
+          "sw1_global": {
+            "n": 3,
+            "mean": 0.2593254262683248,
+            "sd": 0.02259352601890983,
+            "median": 0.260485241834271,
+            "min": 0.23617433023889692,
+            "max": 0.2813167067318064,
+            "ci95_low": null,
+            "ci95_high": null,
+            "ci_scope": "No time CI reported: thread allocation differs by seed and shared process load varies. Mean/SD/range are descriptive, not a hardware-speed ranking."
+          }
+        }
+      }
+    }
+  },
+  "note": "Historical outcomes of a different base, state scaling and sampler, not results from the new from-scratch DSBM package. No new experiments were run."
+}

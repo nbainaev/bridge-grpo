@@ -1,0 +1,87 @@
+{
+  "wall_seconds": 161.59975135300192,
+  "attempts": [
+    {
+      "seed": 2101,
+      "status": "completed",
+      "costs": {
+        "training_reward_queries": 0,
+        "learning_hard_reward_queries": 0,
+        "diagnostic_hard_reward_queries": 0,
+        "eval_reward_queries": 1024,
+        "smooth_reward_evaluations": 0,
+        "optimizer_updates": 400,
+        "training_seconds": 12.977372729994386,
+        "evaluation_seconds": 26.85833650501081,
+        "controller_rollout_transitions": 0,
+        "rollout_stochastic_transitions": 0,
+        "rollout_deterministic_transitions": 0,
+        "base_drift_evaluations": 12800,
+        "base_vjp_examples": 0,
+        "controller_forward_examples": 12800,
+        "evaluation_transitions": 30720,
+        "target_sample_exposures": 12800,
+        "source_sample_exposures": 12800,
+        "matching_training_points": 12800,
+        "oracle_setup_classifier_evaluations": 481,
+        "setup_seconds": 3.1233204800009844,
+        "total_seconds": 42.96794565500022
+      }
+    },
+    {
+      "seed": 2102,
+      "status": "completed",
+      "costs": {
+        "training_reward_queries": 0,
+        "learning_hard_reward_queries": 0,
+        "diagnostic_hard_reward_queries": 0,
+        "eval_reward_queries": 1024,
+        "smooth_reward_evaluations": 0,
+        "optimizer_updates": 400,
+        "training_seconds": 21.314931153014186,
+        "evaluation_seconds": 40.315539178995095,
+        "controller_rollout_transitions": 0,
+        "rollout_stochastic_transitions": 0,
+        "rollout_deterministic_transitions": 0,
+        "base_drift_evaluations": 12800,
+        "base_vjp_examples": 0,
+        "controller_forward_examples": 12800,
+        "evaluation_transitions": 30720,
+        "target_sample_exposures": 12800,
+        "source_sample_exposures": 12800,
+        "matching_training_points": 12800,
+        "oracle_setup_classifier_evaluations": 481,
+        "setup_seconds": 0.1823730770011025,
+        "total_seconds": 61.82127725800092
+      }
+    },
+    {
+      "seed": 2103,
+      "status": "completed",
+      "costs": {
+        "training_reward_queries": 0,
+        "learning_hard_reward_queries": 0,
+        "diagnostic_hard_reward_queries": 0,
+        "eval_reward_queries": 1024,
+        "smooth_reward_evaluations": 0,
+        "optimizer_updates": 400,
+        "training_seconds": 17.763843550030288,
+        "evaluation_seconds": 38.565263164997305,
+        "controller_rollout_transitions": 0,
+        "rollout_stochastic_transitions": 0,
+        "rollout_deterministic_transitions": 0,
+        "base_drift_evaluations": 12800,
+        "base_vjp_examples": 0,
+        "controller_forward_examples": 12800,
+        "evaluation_transitions": 30720,
+        "target_sample_exposures": 12800,
+        "source_sample_exposures": 12800,
+        "matching_training_points": 12800,
+        "oracle_setup_classifier_evaluations": 481,
+        "setup_seconds": 0.3992944070014346,
+        "total_seconds": 56.735765820998495
+      }
+    }
+  ],
+  "comparison": "Separate 400-update, 12800-target-exposure diagnostic, outside the main 60-update ranking; repeated first60 updates are not new independent replicas."
+}

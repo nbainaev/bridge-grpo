@@ -1,0 +1,41 @@
+{
+  "phases": [
+    {
+      "command": [
+        "oracle_long15.py"
+      ],
+      "seconds": 165.7576063560009,
+      "returncode": 0
+    },
+    {
+      "command": [
+        "analyze15.py"
+      ],
+      "seconds": 2.7102704029966844,
+      "returncode": 0
+    },
+    {
+      "command": [
+        "report15.py"
+      ],
+      "seconds": 1.5432063290027145,
+      "returncode": 0
+    },
+    {
+      "command": [
+        "plots15.py"
+      ],
+      "seconds": 2.0775072399992496,
+      "returncode": 0
+    },
+    {
+      "command": [
+        "finish15.py",
+        "--include-oracle-long"
+      ],
+      "seconds": 16.87280137200287,
+      "returncode": 0
+    }
+  ],
+  "wall_including_wait": 4189.437597797998
+}

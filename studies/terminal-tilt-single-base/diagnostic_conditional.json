@@ -1,0 +1,463 @@
+{
+  "description": "Independent frozen bridge diagnostic, nested K candidates at identical source inputs",
+  "n_sources": 512,
+  "source_pool_size": 1024,
+  "source_seed": 87001,
+  "noise_seed": 87002,
+  "source_selection": "first n_sources of the original CondSNIS 1024-source pool",
+  "candidate_pool": "new independent candidate noise; nested across K within this diagnostic",
+  "source_mode_counts": [
+    125,
+    126,
+    120,
+    141
+  ],
+  "source_mode_masses": [
+    0.244140625,
+    0.24609375,
+    0.234375,
+    0.275390625
+  ],
+  "max_K": 1024,
+  "actual_reward_queries": 524288,
+  "actual_sde_transitions": 20971520,
+  "threads": 1,
+  "sampling_wall_seconds": 54.494562637999934,
+  "formulas": {
+    "p": "P_base(Y>0 | X0=x)",
+    "Z": "exp(-5)+(1-exp(-5))*p",
+    "conditional_upper": "E_source[p/Z]",
+    "global_marginal_tilt_upper": "E_source[p]/E_source[Z]",
+    "global_tilt_source_law": "p0(x)*Z(x)/E_source[Z]"
+  },
+  "uncertainty_notes": [
+    "Finite K plug-in estimates are not claims of convergence to conditional tilt.",
+    "Because p/(a+(1-a)*p) is concave, finite-K plug-in conditional success is downward biased in expectation.",
+    "Bootstrap interval resamples source inputs; it does not correct finite-K bias or pretrained-model uncertainty.",
+    "Bonferroni Clopper-Pearson bounds are simultaneous 95% for the fixed source set, over candidate noise; they do not cover the population of source inputs.",
+    "Per-K confidence bounds are not jointly adjusted across the five K comparisons.",
+    "No output resampling is used: conditional success is computed from all weighted candidates, avoiding selection noise."
+  ],
+  "results": [
+    {
+      "K": 8,
+      "n_sources": 512,
+      "logical_reward_queries": 4096,
+      "logical_sde_transitions": 163840,
+      "base_success": 0.507568359375,
+      "Z_mean": 0.510886337670204,
+      "Z_variance_across_sources": 0.23660060021147714,
+      "Z_std_across_sources": 0.48641607725431646,
+      "Z_coefficient_of_variation": 0.9521023393824166,
+      "Z_quantiles_0_10_25_50_75_90_100": [
+        0.006737946999085467,
+        0.006737946999085467,
+        0.006737946999085467,
+        0.8758422433748857,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Z_mean_within_source_MC_variance": 0.0014924822935192099,
+      "Z_noise_corrected_between_source_variance": 0.23510811791795794,
+      "conditional_upper_plugin": 0.5433969823164966,
+      "conditional_upper_plugin_source_bootstrap95": [
+        0.5005489732798212,
+        0.5856002706175254
+      ],
+      "global_marginal_tilt_upper_plugin": 0.9935054471992049,
+      "global_minus_conditional_upper_plugin": 0.4501084648827083,
+      "zero_success_groups": 0.455078125,
+      "all_success_groups": 0.453125,
+      "conditional_upper_true_fixed_sources_simultaneous95": [
+        0.5022070153159037,
+        0.9987061418689074
+      ],
+      "global_upper_true_fixed_sources_simultaneous95": [
+        0.9606765650374801,
+        0.9989252862751135
+      ],
+      "global_minus_conditional_gap_conservative_lower95_fixed_sources": -0.03802957683142727,
+      "source_modewise": [
+        {
+          "source_mode": 0,
+          "n_sources": 125,
+          "base_success": 0.011,
+          "Z_mean": 0.017663829582095537,
+          "Z_std_across_sources": 0.047346182042502884,
+          "conditional_upper": 0.06159067260320799,
+          "zero_success_groups": 0.936
+        },
+        {
+          "source_mode": 1,
+          "n_sources": 126,
+          "base_success": 0.00992063492063492,
+          "Z_mean": 0.01659173720742788,
+          "Z_std_across_sources": 0.03369477590803512,
+          "conditional_upper": 0.07579037849184846,
+          "zero_success_groups": 0.9206349206349206
+        },
+        {
+          "source_mode": 2,
+          "n_sources": 120,
+          "base_success": 0.9875,
+          "Z_mean": 0.9875842243374886,
+          "Z_std_across_sources": 0.03740350095126652,
+          "conditional_upper": 0.9999038361781182,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 3,
+          "n_sources": 141,
+          "base_success": 0.9840425531914894,
+          "Z_mean": 0.9841500736223259,
+          "Z_std_across_sources": 0.0441491730364687,
+          "conditional_upper": 0.9998749846758737,
+          "zero_success_groups": 0.0
+        }
+      ],
+      "global_tilt_source_mode_masses_plugin": [
+        0.008441130787979976,
+        0.007992233354704156,
+        0.4530656537707574,
+        0.5305009820865585
+      ]
+    },
+    {
+      "K": 32,
+      "n_sources": 512,
+      "logical_reward_queries": 16384,
+      "logical_sde_transitions": 655360,
+      "base_success": 0.50909423828125,
+      "Z_mean": 0.5124019352852567,
+      "Z_variance_across_sources": 0.23480506332252707,
+      "Z_std_across_sources": 0.4845668821974187,
+      "Z_coefficient_of_variation": 0.9456773068736712,
+      "Z_quantiles_0_10_25_50_75_90_100": [
+        0.006737946999085467,
+        0.006737946999085467,
+        0.006737946999085467,
+        0.9379211216874428,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Z_mean_within_source_MC_variance": 0.00039401040003388685,
+      "Z_noise_corrected_between_source_variance": 0.23441105292249317,
+      "conditional_upper_plugin": 0.641771423213255,
+      "conditional_upper_plugin_source_bootstrap95": [
+        0.6010033878985205,
+        0.6813056428555178
+      ],
+      "global_marginal_tilt_upper_plugin": 0.9935447218750935,
+      "global_minus_conditional_upper_plugin": 0.3517732986618385,
+      "zero_success_groups": 0.333984375,
+      "all_success_groups": 0.33984375,
+      "conditional_upper_true_fixed_sources_simultaneous95": [
+        0.5117906121864502,
+        0.9919025733931401
+      ],
+      "global_upper_true_fixed_sources_simultaneous95": [
+        0.9882097978381905,
+        0.9964188931631753
+      ],
+      "global_minus_conditional_gap_conservative_lower95_fixed_sources": -0.0036927755549496233,
+      "source_modewise": [
+        {
+          "source_mode": 0,
+          "n_sources": 125,
+          "base_success": 0.0125,
+          "Z_mean": 0.019153722661596897,
+          "Z_std_across_sources": 0.021228388141351934,
+          "conditional_upper": 0.2584429499853986,
+          "zero_success_groups": 0.696
+        },
+        {
+          "source_mode": 1,
+          "n_sources": 126,
+          "base_success": 0.012648809523809524,
+          "Z_mean": 0.019301529514722037,
+          "Z_std_across_sources": 0.020841709717289183,
+          "conditional_upper": 0.280209215963629,
+          "zero_success_groups": 0.6666666666666666
+        },
+        {
+          "source_mode": 2,
+          "n_sources": 120,
+          "base_success": 0.9877604166666667,
+          "Z_mean": 0.9878428863304575,
+          "Z_std_across_sources": 0.019000596586097575,
+          "conditional_upper": 0.9999139173509859,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 3,
+          "n_sources": 141,
+          "base_success": 0.9855939716312057,
+          "Z_mean": 0.985691038686822,
+          "Z_std_across_sources": 0.02302476416523251,
+          "conditional_upper": 0.9998976499537313,
+          "zero_success_groups": 0.0
+        }
+      ],
+      "global_tilt_source_mode_masses_plugin": [
+        0.009126042467180897,
+        0.009270038717494862,
+        0.45184387595025277,
+        0.5297600428650713
+      ]
+    },
+    {
+      "K": 128,
+      "n_sources": 512,
+      "logical_reward_queries": 65536,
+      "logical_sde_transitions": 2621440,
+      "base_success": 0.50799560546875,
+      "Z_mean": 0.5113107050024187,
+      "Z_variance_across_sources": 0.23502017732725003,
+      "Z_std_across_sources": 0.48478879661895036,
+      "Z_coefficient_of_variation": 0.9481295655968265,
+      "Z_quantiles_0_10_25_50_75_90_100": [
+        0.006737946999085467,
+        0.006737946999085467,
+        0.014497806788155113,
+        0.9534408412655822,
+        0.9922401402109303,
+        1.0,
+        1.0
+      ],
+      "Z_mean_within_source_MC_variance": 9.463111685217596e-05,
+      "Z_noise_corrected_between_source_variance": 0.23492554621039785,
+      "conditional_upper_plugin": 0.7234547456603937,
+      "conditional_upper_plugin_source_bootstrap95": [
+        0.6913620461386282,
+        0.7540574579875132
+      ],
+      "global_marginal_tilt_upper_plugin": 0.9935164675778634,
+      "global_minus_conditional_upper_plugin": 0.2700617219174697,
+      "zero_success_groups": 0.16796875,
+      "all_success_groups": 0.13671875,
+      "conditional_upper_true_fixed_sources_simultaneous95": [
+        0.5278420331904515,
+        0.9699940448132698
+      ],
+      "global_upper_true_fixed_sources_simultaneous95": [
+        0.9920549850886504,
+        0.9946816120618609
+      ],
+      "global_minus_conditional_gap_conservative_lower95_fixed_sources": 0.022060940275380636,
+      "source_modewise": [
+        {
+          "source_mode": 0,
+          "n_sources": 125,
+          "base_success": 0.0106875,
+          "Z_mean": 0.01735343519053274,
+          "Z_std_across_sources": 0.011806969710053798,
+          "conditional_upper": 0.4255160930550493,
+          "zero_success_groups": 0.36
+        },
+        {
+          "source_mode": 1,
+          "n_sources": 126,
+          "base_success": 0.011284722222222222,
+          "Z_mean": 0.01794663336107495,
+          "Z_std_across_sources": 0.012514536630692219,
+          "conditional_upper": 0.4463876345085932,
+          "zero_success_groups": 0.3253968253968254
+        },
+        {
+          "source_mode": 2,
+          "n_sources": 120,
+          "base_success": 0.9878255208333333,
+          "Z_mean": 0.9879075518286997,
+          "Z_std_across_sources": 0.011461085881791852,
+          "conditional_upper": 0.9999160378013997,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 3,
+          "n_sources": 141,
+          "base_success": 0.984375,
+          "Z_mean": 0.9844802804218605,
+          "Z_std_across_sources": 0.018595929057688185,
+          "conditional_upper": 0.999890437319076,
+          "zero_success_groups": 0.0
+        }
+      ],
+      "global_tilt_source_mode_masses_plugin": [
+        0.008285917880975357,
+        0.008637711396402598,
+        0.45283783459756866,
+        0.5302385361250532
+      ]
+    },
+    {
+      "K": 512,
+      "n_sources": 512,
+      "logical_reward_queries": 262144,
+      "logical_sde_transitions": 10485760,
+      "base_success": 0.5085830688476562,
+      "Z_mean": 0.511894210084214,
+      "Z_variance_across_sources": 0.23512857985467625,
+      "Z_std_across_sources": 0.48490058759984633,
+      "Z_coefficient_of_variation": 0.9472671853820601,
+      "Z_quantiles_0_10_25_50_75_90_100": [
+        0.006737946999085467,
+        0.010617876893620289,
+        0.016437771735422525,
+        0.9592607361073844,
+        0.990300175263663,
+        0.9961200701054652,
+        1.0
+      ],
+      "Z_mean_within_source_MC_variance": 2.3288361011596283e-05,
+      "Z_noise_corrected_between_source_variance": 0.23510529149366466,
+      "conditional_upper_plugin": 0.7728911662449154,
+      "conditional_upper_plugin_source_bootstrap95": [
+        0.748986973351595,
+        0.796564235700666
+      ],
+      "global_marginal_tilt_upper_plugin": 0.9935315907636209,
+      "global_minus_conditional_upper_plugin": 0.22064042451870547,
+      "zero_success_groups": 0.0234375,
+      "all_success_groups": 0.021484375,
+      "conditional_upper_true_fixed_sources_simultaneous95": [
+        0.5868816580964424,
+        0.9266266280081992
+      ],
+      "global_upper_true_fixed_sources_simultaneous95": [
+        0.9929884106441872,
+        0.9940249145759099
+      ],
+      "global_minus_conditional_gap_conservative_lower95_fixed_sources": 0.06636178263598802,
+      "source_modewise": [
+        {
+          "source_mode": 0,
+          "n_sources": 125,
+          "base_success": 0.01221875,
+          "Z_mean": 0.018874367709190393,
+          "Z_std_across_sources": 0.010370940254662293,
+          "conditional_upper": 0.5538436446932539,
+          "zero_success_groups": 0.04
+        },
+        {
+          "source_mode": 1,
+          "n_sources": 126,
+          "base_success": 0.010525173611111112,
+          "Z_mean": 0.01719220254824873,
+          "Z_std_across_sources": 0.009356898725905283,
+          "conditional_upper": 0.5199498318897628,
+          "zero_success_groups": 0.05555555555555555
+        },
+        {
+          "source_mode": 2,
+          "n_sources": 120,
+          "base_success": 0.9887044270833333,
+          "Z_mean": 0.9887805360549701,
+          "Z_std_across_sources": 0.007881913785738914,
+          "conditional_upper": 0.9999225913336921,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 3,
+          "n_sources": 141,
+          "base_success": 0.9850814494680851,
+          "Z_mean": 0.9851819698708724,
+          "Z_std_across_sources": 0.013314429205620423,
+          "conditional_upper": 0.9998966790963604,
+          "zero_success_groups": 0.0
+        }
+      ],
+      "global_tilt_source_mode_masses_plugin": [
+        0.009001859833975225,
+        0.008265171811890671,
+        0.4527213505692087,
+        0.5300116177849253
+      ]
+    },
+    {
+      "K": 1024,
+      "n_sources": 512,
+      "logical_reward_queries": 524288,
+      "logical_sde_transitions": 20971520,
+      "base_success": 0.5087699890136719,
+      "Z_mean": 0.512079870792058,
+      "Z_variance_across_sources": 0.23512008183870084,
+      "Z_std_across_sources": 0.4848918248833453,
+      "Z_coefficient_of_variation": 0.9469066302749616,
+      "Z_quantiles_0_10_25_50_75_90_100": [
+        0.006737946999085467,
+        0.011587859367253995,
+        0.016437771735422525,
+        0.9616856922914687,
+        0.9893301927900292,
+        0.9951500876318314,
+        1.0
+      ],
+      "Z_mean_within_source_MC_variance": 1.1637960725706282e-05,
+      "Z_noise_corrected_between_source_variance": 0.23510844387797514,
+      "conditional_upper_plugin": 0.7837403155200134,
+      "conditional_upper_plugin_source_bootstrap95": [
+        0.7614422232187728,
+        0.8051858207499063
+      ],
+      "global_marginal_tilt_upper_plugin": 0.9935363954586488,
+      "global_minus_conditional_upper_plugin": 0.20979607993863536,
+      "zero_success_groups": 0.00390625,
+      "all_success_groups": 0.001953125,
+      "conditional_upper_true_fixed_sources_simultaneous95": [
+        0.6321904145004058,
+        0.9017137079178584
+      ],
+      "global_upper_true_fixed_sources_simultaneous95": [
+        0.9931761132263445,
+        0.9938736223856792
+      ],
+      "global_minus_conditional_gap_conservative_lower95_fixed_sources": 0.09146240530848604,
+      "source_modewise": [
+        {
+          "source_mode": 0,
+          "n_sources": 125,
+          "base_success": 0.012640625,
+          "Z_mean": 0.019293400137800155,
+          "Z_std_across_sources": 0.009570917974455433,
+          "conditional_upper": 0.5845499677596006,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 1,
+          "n_sources": 126,
+          "base_success": 0.010463169642857142,
+          "Z_mean": 0.0171306163594466,
+          "Z_std_across_sources": 0.00883981990060274,
+          "conditional_upper": 0.5335695509630748,
+          "zero_success_groups": 0.015873015873015872
+        },
+        {
+          "source_mode": 2,
+          "n_sources": 120,
+          "base_success": 0.9887858072916667,
+          "Z_mean": 0.988861367927773,
+          "Z_std_across_sources": 0.00756377646089532,
+          "conditional_upper": 0.9999231859652774,
+          "zero_success_groups": 0.0
+        },
+        {
+          "source_mode": 3,
+          "n_sources": 141,
+          "base_success": 0.9853723404255319,
+          "Z_mean": 0.9854709008204654,
+          "Z_std_across_sources": 0.012057509250160066,
+          "conditional_upper": 0.9998989350291924,
+          "zero_success_groups": 0.0
+        }
+      ],
+      "global_tilt_source_mode_masses_plugin": [
+        0.009198375168959425,
+        0.008232578275703128,
+        0.4525942071294287,
+        0.5299748394259086
+      ]
+    }
+  ]
+}

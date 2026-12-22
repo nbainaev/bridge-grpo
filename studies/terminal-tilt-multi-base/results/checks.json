@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "torch_version": "2.16.0+cpu",
+  "threads": 1,
+  "seed": 130013,
+  "all_passed": true,
+  "checks": {
+    "binary_terminal_lr_gradient": {
+      "passed": true,
+      "samples": 1000000,
+      "terminal_reward_values": [
+        -5.0,
+        -0.0
+      ],
+      "dt": 0.025,
+      "sigma": 0.75,
+      "x0": 0.05,
+      "u": 0.1,
+      "exact_gradient": 0.28661343044941867,
+      "mc_gradient": 0.2868059025031883,
+      "mc_standard_error": 0.0002997677518345636,
+      "error_in_standard_errors": 0.6420705782784678,
+      "baseline": "analytic scalar expected reward; independent of innovation",
+      "reward_gradient_used": false
+    },
+    "local_ram_identity_reference_jacobian": {
+      "passed": true,
+      "dt": 0.025,
+      "beta": 1.7,
+      "max_absolute_error": 0.0,
+      "interpretation": "pointwise reduction to epsilon * advantage / (beta sqrt(dt))"
+    },
+    "local_ram_expected_finite_step_bias": {
+      "passed": true,
+      "status": "EXPECTED APPROXIMATION, not exact discrete policy gradient",
+      "kappa": 2.0,
+      "terminal_linear_reward_slope": 0.8,
+      "beta": 1.0,
+      "samples_per_dt": 1000000,
+      "core_formula_matches_at_configured_dt": true,
+      "core_max_absolute_error": 1.9073486328125e-06,
+      "rows": [
+        {
+          "dt": 0.1,
+          "reference_step_jacobian": 1.2,
+          "exact_discrete_optimal_u": 0.6000000000000001,
+          "expected_published_local_ram_target": 0.7200000000000001,
+          "mc_local_ram_target": 0.7206493346209175,
+          "mc_standard_error": 0.0010194333952069207,
+          "expected_bias": 0.12,
+          "relative_expected_bias": 0.19999999999999996,
+          "mc_matches_published_formula": true
+        },
+        {
+          "dt": 0.05,
+          "reference_step_jacobian": 1.1,
+          "exact_discrete_optimal_u": 0.6000000000000001,
+          "expected_published_local_ram_target": 0.6600000000000001,
+          "mc_local_ram_target": 0.6605952234025078,
+          "mc_standard_error": 0.0009344806122729991,
+          "expected_bias": 0.06000000000000005,
+          "relative_expected_bias": 0.10000000000000009,
+          "mc_matches_published_formula": true
+        },
+        {
+          "dt": 0.025,
+          "reference_step_jacobian": 1.05,
+          "exact_discrete_optimal_u": 0.6000000000000001,
+          "expected_published_local_ram_target": 0.6300000000000001,
+          "mc_local_ram_target": 0.6305681677933029,
+          "mc_standard_error": 0.000892004220806044,
+          "expected_bias": 0.030000000000000027,
+          "relative_expected_bias": 0.050000000000000044,
+          "mc_matches_published_formula": true
+        }
+      ]
+    },
+    "gaussian_transition_ratio_and_reference_kl": {
+      "passed": true,
+      "examples": 211,
+      "max_log_ratio_absolute_error": 3.594347042223944e-15,
+      "max_kl_absolute_error": 4.0245584642661925e-16,
+      "comparison": "independent torch.distributions.Normal log_prob and KL"
+    },
+    "potential_all_25_feature_gradients": {
+      "passed": true,
+      "points": 83,
+      "features": 25,
+      "analytic_shape": [
+        83,
+        2,
+        25
+      ],
+      "max_absolute_error": 2.384185791015625e-07,
+      "per_feature_max_absolute_error": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.384185791015625e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07
+      ]
+    },
+    "hard_terminal_reward_interface": {
+      "passed": true,
+      "input_requires_grad": true,
+      "output_requires_grad": false,
+      "output_has_grad_fn": false,
+      "scores_at_negative_zero_positive_y": [
+        -5.0,
+        -5.0,
+        -0.0
+      ],
+      "interpretation": "two-valued terminal score, including boundary y=0 as failure"
+    }
+  },
+  "scope": "Estimator identities and implementation checks; no general TSBM convergence claim."
+}

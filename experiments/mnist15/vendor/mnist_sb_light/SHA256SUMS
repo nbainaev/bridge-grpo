@@ -1,0 +1,3 @@
+65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7  weights/backbone_end.pt
+6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86  weights/finetuning_end.pt
+1421eeba8c927f343cb91455bb1a28bea8312731a7acf156baa8e02fa1ca9db4  weights/scaler.pt

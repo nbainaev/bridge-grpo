@@ -1,0 +1,11 @@
+{
+  "created_before_any_main_GT_result": true,
+  "configured_at": "2026-12-22T20:36:22+0300",
+  "purpose": "Separate predeclared400-update oracle diagnostic, not mainranking",
+  "hashes": {
+    "oracle_long15.py": "7cb5e580d1e65f439a3d16b69cc2fa1dca747514bd6060925649d5f16c20b4cd",
+    "configs/oracle_long/gt_matching_s2101.json": "7982443856c8ca9157f406b18f4fa1e6604071281676d6d3aa16980cd56e0676",
+    "configs/oracle_long/gt_matching_s2102.json": "542409d495b1fb677a89396a9292b15db57ee89ab50f5937dff99d626026f473",
+    "configs/oracle_long/gt_matching_s2103.json": "725dd7157b5519e568dda320efe19e4c8e5a08b8b5baed6cc811bbb26f6bc12f"
+  }
+}

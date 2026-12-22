@@ -1,0 +1,16 @@
+{
+  "groups": 64,
+  "pilot_failed_groups": 54,
+  "normal_proposal_successes": 2,
+  "ea_proposal_successes": 5,
+  "normal_groups_any_success": 2,
+  "ea_groups_any_success": 5,
+  "amplitude": 6.0,
+  "selection": "Fixed a priori; not amplitude tuning.",
+  "source_split": "val",
+  "proposal_paths_in_failed_groups": 216,
+  "normal_proposal_independent_class": 0.828125,
+  "ea_proposal_independent_class": 0.83984375,
+  "terminal_reward_queries": 768,
+  "seconds": 118.3343750439999
+}

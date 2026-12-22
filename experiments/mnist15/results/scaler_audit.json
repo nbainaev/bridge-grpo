@@ -1,0 +1,25 @@
+{
+  "dataset": "all original MNIST TRAIN digits1/7/9 as used by provided pretraining normalization",
+  "images": 18956,
+  "resize": "PIL bilinear32x32 -> float32/255",
+  "checks": {
+    "scale": {
+      "exact_equal": true,
+      "max_abs_error": 0.0
+    },
+    "offset": {
+      "exact_equal": true,
+      "max_abs_error": 0.0
+    },
+    "min": {
+      "exact_equal": true,
+      "max_abs_error": 0.0
+    },
+    "max": {
+      "exact_equal": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "test_used": false,
+  "bridge_optimization_performed": false
+}

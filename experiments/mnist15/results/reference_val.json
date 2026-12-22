@@ -1,0 +1,14 @@
+{
+  "split": "val",
+  "reference_count": 1024,
+  "successful_generated": 48,
+  "reference_ess": 47.99999713897718,
+  "beta": 0.02,
+  "base_reward": 0.046875,
+  "base_independent_class": 0.8193359375,
+  "real_class_count": 1253,
+  "real_subtype_count": 114,
+  "seconds": 66.8097607669988,
+  "data_access": "Evaluation only; never supplied to optimizers",
+  "caveat": "Global tilt is a diagnostic target; fixed-source conditional RL does not guarantee this marginal."
+}

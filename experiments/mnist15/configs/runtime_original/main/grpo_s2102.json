@@ -1,0 +1,20 @@
+{
+  "method": "grpo",
+  "seed": 2102,
+  "lr": 0.001,
+  "batches": 60,
+  "groups": 4,
+  "group_size": 8,
+  "beta": 0.02,
+  "time_samples": 8,
+  "epochs": 1,
+  "eval_every": 20,
+  "eval_samples": 128,
+  "final_samples": 384,
+  "split": "test",
+  "ea_amplitude": 6.0,
+  "ea_bonus": 1.0,
+  "ea_start": 10,
+  "ea_end": 20,
+  "threads": 2
+}

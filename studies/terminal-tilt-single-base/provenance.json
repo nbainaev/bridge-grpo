@@ -1,0 +1,13 @@
+{
+  "study": "bridge13",
+  "date": "2026-12-22",
+  "input_archive": "bridges.zip",
+  "input_library_file_id": "libfile_fde3_f-ae5bae675dc4819198db8fdc277801e8_255fedc5e45081919a51d73ca10258fa",
+  "base_source_inside_archive": "experiments/11_four_to_two_tilt/base.pt",
+  "base_checkpoint_sha256": "2efc9fc0ca617ce190be773df9018ff42fd7bb2bfd3f9c505703a82b625b7bce",
+  "validation_runs": 72,
+  "heldout_runs": 70,
+  "base_pretraining_rerun": false,
+  "original_author_code_executed": false,
+  "raw_data_in_archive": false
+}

@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "35dbc130e20dab98b11dff0173ce1a794f37080800f2dd86eef5a36e15f3dfb4",
+  "checks": [
+    {
+      "file": "weights/backbone_end.pt",
+      "expected": "65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7",
+      "actual": "65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7",
+      "ok": true
+    },
+    {
+      "file": "weights/finetuning_end.pt",
+      "expected": "6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86",
+      "actual": "6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86",
+      "ok": true
+    },
+    {
+      "file": "weights/scaler.pt",
+      "expected": "1421eeba8c927f343cb91455bb1a28bea8312731a7acf156baa8e02fa1ca9db4",
+      "actual": "1421eeba8c927f343cb91455bb1a28bea8312731a7acf156baa8e02fa1ca9db4",
+      "ok": true
+    }
+  ]
+}

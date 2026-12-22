@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "test_only": true,
+  "research_experiments_executed": false,
+  "checks": {
+    "offline_sha256_verified": true,
+    "fit_val_overlap_zero": true,
+    "both_directions_updated": true,
+    "checkpoint_load_exact": true,
+    "research_rejects_smoke_base": true,
+    "hard_reward_detached": true,
+    "privileged_smooth_gradient_finite": true,
+    "grpo_loo_execution": true,
+    "ea_grpo_execution": true,
+    "ea_then_grpo_execution": true,
+    "dpok_execution": true,
+    "flow_grpo_execution": true,
+    "ram_local_execution": true,
+    "am_execution": true,
+    "oracle_execution": true,
+    "frozen_base_unchanged": true,
+    "frozen_evaluators_unchanged": true,
+    "test_partition_never_loaded": true,
+    "all_step_noise_finite": true
+  },
+  "methods": {
+    "grpo_loo": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "ea_grpo": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "ea_then_grpo": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "dpok": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "flow_grpo": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "ram_local": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": false,
+      "test_only": true
+    },
+    "am": {
+      "hard_queries": 16,
+      "updates": 2,
+      "intermediate_task_rewards": 0,
+      "parameters": 1645,
+      "finite_loss": true,
+      "weights_changed": true,
+      "test_only": true
+    },
+    "gt_matching": {
+      "hard_queries": 0,
+      "updates": 2,
+      "target_sample_exposures": 8,
+      "finite_loss": true,
+      "test_only": true
+    }
+  },
+  "pretrain_test_counters": {
+    "optimizer_steps": 8,
+    "matched_examples": 64,
+    "cache_refreshes": 8,
+    "rollout_trajectories": 96,
+    "rollout_drift_evaluations": 384,
+    "regression_drift_evaluations": 64,
+    "wall_seconds": 0.19953953799267765
+  },
+  "evaluator_test_optimizer_updates": 4,
+  "wall_seconds": 2.4506988450011704,
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "torch_threads": 2,
+    "cuda_available": false
+  },
+  "limits": {
+    "image_size": 16,
+    "base_width": 4,
+    "dsbm_projections": 4,
+    "updates_per_projection": 2,
+    "steps": 4,
+    "rl_batches_per_method": 1,
+    "rl_epochs": 2
+  },
+  "claim": "Software integration only; no convergence, accuracy, speedup or method ranking is inferred.",
+  "temporary_weights_retained": false
+}

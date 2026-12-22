@@ -54,7 +54,34 @@ def read_matrix(path):
     return manifest, rows
 
 
-def summary(manifest, rows, out):
+def read_seed_extension(original_path, additional_path):
+    original, original_rows = read_matrix(original_path)
+    additional, additional_rows = read_matrix(additional_path)
+    matching_keys = (
+        "maps",
+        "iterations",
+        "source_sha256",
+        "diagnose_sha256",
+        "archive_base_sha256",
+        "torch",
+        "numpy",
+    )
+    for key in matching_keys:
+        if original[key] != additional[key]:
+            raise ValueError(f"Seed extension does not match the original run on {key}")
+    if not set(additional["methods"]) <= set(original["methods"]):
+        raise ValueError("The additional runs contain a method absent from the original run")
+    if set(original["seeds"]) & set(additional["seeds"]):
+        raise ValueError("Original and additional seed lists overlap")
+
+    methods = additional["methods"]
+    manifest = {**original, "methods": methods, "seeds": original["seeds"] + additional["seeds"]}
+    rows = {key: value for key, value in original_rows.items() if key[1] in methods}
+    rows.update(additional_rows)
+    return manifest, rows
+
+
+def summary(manifest, rows, out, *, filename="extended_summary.csv"):
     rng = np.random.default_rng(20261219)
     final = str(manifest["iterations"])
     table = []
@@ -97,7 +124,7 @@ def summary(manifest, rows, out):
                     ),
                 }
             )
-    with (out / "extended_summary.csv").open("w", newline="") as file:
+    with (out / filename).open("w", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(table[0]))
         writer.writeheader()
         writer.writerows(table)
@@ -122,7 +149,6 @@ def curves(manifest, rows, out):
             sem = y.std(axis=0, ddof=1) / np.sqrt(len(y))
             ax.plot(x, y_mean, color=color, linestyle=linestyle, label=METHOD_LABEL[method], lw=1.9)
             ax.fill_between(x, y_mean - sem, y_mean + sem, color=color, alpha=0.07, linewidth=0)
-        ax.axvline(80, color=INK, ls="--", lw=1, alpha=0.6)
         ax.set_title(MAP_LABEL[name], loc="left", fontweight="bold", color=INK)
         ax.set_xlabel("Training batches", color=INK)
         ax.set_xticks([0, 80, 160, 240])
@@ -143,7 +169,7 @@ def curves(manifest, rows, out):
     fig.text(
         0.055,
         0.9,
-        "Six paired seeds · shading shows one standard error · dashed line marks the original budget",
+        f"{len(manifest['seeds'])} paired seeds · shading shows one standard error",
         color=INK,
         fontsize=9,
     )
@@ -372,20 +398,30 @@ def diffusion_gif(cloud, out, name):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", required=True, type=Path)
-    parser.add_argument("--cloud", required=True, type=Path)
+    parser.add_argument("--additional-results", type=Path)
+    parser.add_argument("--cloud", type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument(
-        "--gif-map", choices=MAP_LABEL, action="append", help="Render selected maps instead of all maps"
+        "--gif-map",
+        choices=MAP_LABEL,
+        action="append",
+        help="Render selected maps instead of all maps",
     )
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    manifest, rows = read_matrix(args.results)
-    summary(manifest, rows, args.output)
+    if args.additional_results:
+        manifest, rows = read_seed_extension(args.results, args.additional_results)
+        filename = f"extended_summary_{len(manifest['seeds'])}_seeds.csv"
+    else:
+        manifest, rows = read_matrix(args.results)
+        filename = "extended_summary.csv"
+    summary(manifest, rows, args.output, filename=filename)
     curves(manifest, rows, args.output)
-    with np.load(args.cloud) as cloud:
-        stages_figure(cloud, args.output)
-        for name in args.gif_map or manifest["maps"]:
-            diffusion_gif(cloud, args.output, name)
+    if args.cloud:
+        with np.load(args.cloud) as cloud:
+            stages_figure(cloud, args.output)
+            for name in args.gif_map or manifest["maps"]:
+                diffusion_gif(cloud, args.output, name)
 
 
 if __name__ == "__main__":

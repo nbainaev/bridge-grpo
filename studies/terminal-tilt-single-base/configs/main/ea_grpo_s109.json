@@ -1,0 +1,23 @@
+{
+  "method": "ea_grpo",
+  "seed": 109,
+  "lr": 0.002,
+  "epochs": 4,
+  "batches": 150,
+  "groups": 12,
+  "group_size": 8,
+  "corrector_every": 25,
+  "corrector_samples": 1024,
+  "eval_every": 10,
+  "eval_samples": 1024,
+  "final_samples": 8192,
+  "beta": 1.0,
+  "kl_scale": 1.0,
+  "clip": 0.2,
+  "steepness": 5.0,
+  "ea_amplitude": 3.0,
+  "ea_bonus": 5.0,
+  "split": "test",
+  "label": "ea_grpo_s109",
+  "save_model": true
+}

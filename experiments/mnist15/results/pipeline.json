@@ -1,0 +1,126 @@
+{
+  "workers": 3,
+  "wall_seconds": 5344.343835772001,
+  "attempts": [
+    {
+      "file": "flow_grpo_s2101.json",
+      "status": "completed",
+      "seconds": 511.73494026299886
+    },
+    {
+      "file": "dpok_s2101.json",
+      "status": "completed",
+      "seconds": 686.5605624890013
+    },
+    {
+      "file": "ram_local_s2101.json",
+      "status": "completed",
+      "seconds": 1047.374885016001
+    },
+    {
+      "file": "grpo_s2101.json",
+      "status": "completed",
+      "seconds": 662.6968482619995
+    },
+    {
+      "file": "ea_anneal_s2101.json",
+      "status": "completed",
+      "seconds": 2109.1395381660004
+    },
+    {
+      "file": "ea_grpo_s2101.json",
+      "status": "completed",
+      "seconds": 2748.1794723870007
+    },
+    {
+      "file": "dpok_s2102.json",
+      "status": "completed",
+      "seconds": 290.53420868600006
+    },
+    {
+      "file": "flow_grpo_s2102.json",
+      "status": "completed",
+      "seconds": 283.88831437800036
+    },
+    {
+      "file": "gt_matching_s2101.json",
+      "status": "completed",
+      "seconds": 910.163658139998
+    },
+    {
+      "file": "grpo_s2102.json",
+      "status": "completed",
+      "seconds": 283.5810357900009
+    },
+    {
+      "file": "ram_local_s2102.json",
+      "status": "completed",
+      "seconds": 359.5561682760017
+    },
+    {
+      "file": "am_s2101.json",
+      "status": "completed",
+      "seconds": 3407.3906338550005
+    },
+    {
+      "file": "ea_grpo_s2102.json",
+      "status": "completed",
+      "seconds": 302.5000855899998
+    },
+    {
+      "file": "ea_anneal_s2102.json",
+      "status": "completed",
+      "seconds": 290.5173150890005
+    },
+    {
+      "file": "gt_matching_s2102.json",
+      "status": "completed",
+      "seconds": 101.99772351700085
+    },
+    {
+      "file": "dpok_s2103.json",
+      "status": "completed",
+      "seconds": 182.8728394009995
+    },
+    {
+      "file": "flow_grpo_s2103.json",
+      "status": "completed",
+      "seconds": 184.57072394699935
+    },
+    {
+      "file": "am_s2102.json",
+      "status": "completed",
+      "seconds": 368.71051498499946
+    },
+    {
+      "file": "ram_local_s2103.json",
+      "status": "completed",
+      "seconds": 192.95633886400174
+    },
+    {
+      "file": "grpo_s2103.json",
+      "status": "completed",
+      "seconds": 150.1750607210015
+    },
+    {
+      "file": "ea_grpo_s2103.json",
+      "status": "completed",
+      "seconds": 146.72530789200027
+    },
+    {
+      "file": "gt_matching_s2103.json",
+      "status": "completed",
+      "seconds": 41.13455525699828
+    },
+    {
+      "file": "ea_anneal_s2103.json",
+      "status": "completed",
+      "seconds": 134.40721657000176
+    },
+    {
+      "file": "am_s2103.json",
+      "status": "completed",
+      "seconds": 239.0164411149999
+    }
+  ]
+}

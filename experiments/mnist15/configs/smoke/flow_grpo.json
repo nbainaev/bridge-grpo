@@ -1,0 +1,11 @@
+{
+  "method": "flow_grpo",
+  "seed": 15075,
+  "batches": 1,
+  "eval_every": 1,
+  "eval_samples": 8,
+  "final_samples": 8,
+  "split": "val",
+  "threads": 1,
+  "save_checkpoints": false
+}

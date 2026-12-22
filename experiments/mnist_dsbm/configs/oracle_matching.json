@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "oracle",
+  "name": "ground_truth_supervised_matching",
+  "test_only": false,
+  "data": {
+    "root": "data/mnist",
+    "split_seed": 1601,
+    "val_fraction": 0.15,
+    "image_size": 32
+  },
+  "method": "gt_matching",
+  "privileged": true,
+  "target_examples_visible": true,
+  "source_partition": "fit",
+  "target_partition": "fit",
+  "base_direction": "forward",
+  "controller": {
+    "width": 12,
+    "image_channels": 1
+  },
+  "evaluation": {
+    "partition": "test",
+    "samples": 256
+  },
+  "batches": 200,
+  "eval_every": 20,
+  "oracle": {
+    "steps": 30,
+    "sigma": 0.4,
+    "batch_size": 32,
+    "epochs": 4,
+    "lr": 0.0003,
+    "grad_clip": 1,
+    "seed": 2101
+  },
+  "target_selection": "same_frozen_attribute_criterion_on_real_FIT_only",
+  "reward_access": "real_target_examples_privileged",
+  "proposal_status": "unvalidated_defaults_not_executed"
+}

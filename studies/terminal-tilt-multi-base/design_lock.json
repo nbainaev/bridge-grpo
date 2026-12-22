@@ -1,0 +1,13 @@
+{
+  "design_locked_before_main": true,
+  "main_results_present": 0,
+  "revision_reason": "Structured numeric failures found in validation; preserve attempts and disqualify failed configs before any held-out run. No optimizer formula or settings changed.",
+  "files": {
+    "core.py": "17bd3405f9c4e470edad845febaf858c4a2c122147ccd65f5d40764daf204d02",
+    "train.py": "f06d748c757df096c6fe13c1c6bde226869b6bb10be3ef9dbae6a7218221bc84",
+    "evaluation.py": "9fa46fd9e9f7efc7d04aa5d73d3374ab8dfd27a92a51d922e926ff2380d583b5",
+    "run_study.py": "04b0ca2046c688e2b3617c2596fa260f82fb69a2ae246d164b0490e9659e99cc",
+    "design.md": "3eb336bc56e1441bfd3d2e5101aaa774ca7244be69a3e396527cc7cdba2e5b07",
+    "check_schedule.py": "1a3a04aad24867c801f29abf6a323597cf87a3588828ecd798e94e80c0cc5ae1"
+  }
+}

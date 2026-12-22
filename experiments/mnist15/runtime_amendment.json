@@ -1,0 +1,221 @@
+{
+  "time": "2026-12-22T21:05:52+0300",
+  "reason": "CPU-only runtime allocation optimization before any seed2102/2103 run starts. One-thread CPU time is about2.49xlower; concurrent wall-time is nearly equal. No reward data used.",
+  "thread_probe": "results/thread_probe.json",
+  "compatibility": "results/thread_compatibility.json",
+  "parameters_and_algorithm_code_unchanged": true,
+  "budgets_and_all_non_thread_config_values_unchanged": true,
+  "threads_by_seed": {
+    "2101": 2,
+    "2102": 1,
+    "2103": 1
+  },
+  "workers": 3,
+  "changes": [
+    {
+      "file": "configs/main/am_s2102.json",
+      "original": "configs/runtime_original/main/am_s2102.json",
+      "old_sha256": "aa305fad907a43d5b6cd56150ce31b5e84e6a56618bc5eb50cfeb51b72f49945",
+      "new_sha256": "b7d314eaf14707b31c691d7df7ff82499a4b24215a63cc6cb82186a236a47180",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/dpok_s2102.json",
+      "original": "configs/runtime_original/main/dpok_s2102.json",
+      "old_sha256": "6f5bb29d130768f1e0609c2f1c29aa2e0727a6519158eb5502d2ca4652c6b6a9",
+      "new_sha256": "b2ad9a76424045b479a681a5973f504b7e65ac6a4cb9ed765bb7ebb6efdafd5f",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ea_anneal_s2102.json",
+      "original": "configs/runtime_original/main/ea_anneal_s2102.json",
+      "old_sha256": "ba4ba133aba38d4ce885b46d4c2b41baab32112fb5287fbd2452a8d7104c171e",
+      "new_sha256": "6c36af2cf1cb18ef81efa4565e21282c82970cd27db31d2045bc1dbeade0d4a9",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ea_grpo_s2102.json",
+      "original": "configs/runtime_original/main/ea_grpo_s2102.json",
+      "old_sha256": "b7d85e288ed007910b3aeaf1abb983f3aed66887dc8b5c17a1487f2e3276af45",
+      "new_sha256": "957466462d1c794222489bc6d77252102a648e830208b2500513bf82ef9fc90d",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/flow_grpo_s2102.json",
+      "original": "configs/runtime_original/main/flow_grpo_s2102.json",
+      "old_sha256": "068daf133ba6f02f465e4f7df04418cc76b69b1946e007481c8cc4e916a3d39f",
+      "new_sha256": "2873146435a3974eaf064303e7ce78223456bed90478b0c5266687b0a2c238d4",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/grpo_s2102.json",
+      "original": "configs/runtime_original/main/grpo_s2102.json",
+      "old_sha256": "de7b57076bd04c3883b442ddab0349c9f18a4180984808839178a4e7366254ca",
+      "new_sha256": "abf0331e3bc71462fc84cd351683bf7a251139aba838b7db7a1e6f60eb1cea5d",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/gt_matching_s2102.json",
+      "original": "configs/runtime_original/main/gt_matching_s2102.json",
+      "old_sha256": "a621e195c2bf6c43d1f2b6a69ea8acf432edb3005707ce4efe5952b9e7958462",
+      "new_sha256": "e1a92b07ab4f31aeec6cb16d755ab0de41a053cbff2959cf2052844a08dcbecd",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ram_local_s2102.json",
+      "original": "configs/runtime_original/main/ram_local_s2102.json",
+      "old_sha256": "659dcbdfb033ef80f81080dba90bffcfbe4552791cf9c19fcf23455c37246542",
+      "new_sha256": "e17bb79c097dac8d96298d7a45d35fa3bb8c4d0235e0892eec8f9ca6be6d752d",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/am_s2103.json",
+      "original": "configs/runtime_original/main/am_s2103.json",
+      "old_sha256": "f33cbf4e5ab8ac19e440163b9942e4535f710db06115e71a108a176d06689e21",
+      "new_sha256": "902cecfd20466427cbff0b035d4daa897a780a433caa24a5a461bbda9e8096b3",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/dpok_s2103.json",
+      "original": "configs/runtime_original/main/dpok_s2103.json",
+      "old_sha256": "fa320a3aaa7f8c88946497ea1d5f207ee93f9c635236b6d33c6d06b5d9d20d67",
+      "new_sha256": "e4a827623a36f4c28dae0beb01d24f67572f8e3dd39584842d0bd8957872f93b",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ea_anneal_s2103.json",
+      "original": "configs/runtime_original/main/ea_anneal_s2103.json",
+      "old_sha256": "e756a8de20a14dbddb040e640d95c2d6b0933be9480c0fe6ceec53b83921197e",
+      "new_sha256": "a90e612e348973263324a1832ebe03224abb6d115d6f744e0801e03fd7d8c929",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ea_grpo_s2103.json",
+      "original": "configs/runtime_original/main/ea_grpo_s2103.json",
+      "old_sha256": "c7cb081d120a44ba59d971104fbdffb0debd24841f56f34cbf47edc2cbcebae7",
+      "new_sha256": "99145ef6a18c8f67fdecabf4ef4a984d3ae37fbf8a554e8a23540c338622aee7",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/flow_grpo_s2103.json",
+      "original": "configs/runtime_original/main/flow_grpo_s2103.json",
+      "old_sha256": "7ff4106dd8f8a6232e44866e053576c33237fa1c70f54d038c8ec52a93ab3d72",
+      "new_sha256": "880897294f5ddaa86cf65d256fbadfb89a5f368caf395d90b855ef591988ec8e",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/grpo_s2103.json",
+      "original": "configs/runtime_original/main/grpo_s2103.json",
+      "old_sha256": "d53d2a26e7b65e8df208aac503071d85808db87ff9bfed31ffd9f9ebd178774d",
+      "new_sha256": "245b74ec400f16f967833c7c19c13785b4ac2b4e8aa7b367ca0c27426c932be9",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/gt_matching_s2103.json",
+      "original": "configs/runtime_original/main/gt_matching_s2103.json",
+      "old_sha256": "3b3d81c568cf69b74f24403937e14b9b33144be2ae40cb470547ddf89ca0550c",
+      "new_sha256": "163750c9f9d8332d37411450c756956d58a60c8b463b514af97917327409accb",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/main/ram_local_s2103.json",
+      "original": "configs/runtime_original/main/ram_local_s2103.json",
+      "old_sha256": "d79024c0d0e47ef032091e64e2dddd20207a6055a0351dff6f40bcafd4eafb5b",
+      "new_sha256": "bb25e16fdfa9694f721c39959e1f9ef9a544d61f393ad74828b77ca796536a8e",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/oracle_long/gt_matching_s2102.json",
+      "original": "configs/runtime_original/oracle_long/gt_matching_s2102.json",
+      "old_sha256": "542409d495b1fb677a89396a9292b15db57ee89ab50f5937dff99d626026f473",
+      "new_sha256": "cfc57df09ce5c0c0bb97b38c7126b05a712d423cfbe428d7eba9951ab721ec58",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    },
+    {
+      "file": "configs/oracle_long/gt_matching_s2103.json",
+      "original": "configs/runtime_original/oracle_long/gt_matching_s2103.json",
+      "old_sha256": "725dd7157b5519e568dda320efe19e4c8e5a08b8b5baed6cc811bbb26f6bc12f",
+      "new_sha256": "b9a5b9337d1a5905e6a9ed75ee35e6d858b4d3f6e2024702987e98eab85b9860",
+      "changed_keys": [
+        "threads"
+      ],
+      "from": 2,
+      "to": 1
+    }
+  ],
+  "initial_plan_preserved_in": [
+    "main_code_lock.json",
+    "design15.json",
+    "oracle_long_design_lock.json",
+    "configs/runtime_original"
+  ],
+  "caveat": "Inference compatibility was exact for the8checked FIT inputs; not a claim of bitwise identical entire training under different thread allocation. Per-seed method comparisons use the same allocation. Wall-time measured under changing shared load."
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "suite",
+  "name": "mnist_dsbm_research_matrix",
+  "test_only": false,
+  "base_seeds": [
+    1601,
+    1602,
+    1603
+  ],
+  "rl_seeds": [
+    2101,
+    2102,
+    2103
+  ],
+  "seed_design": "nested: run each RL seed under each independently pretrained base; report both levels",
+  "evaluators": "configs/evaluators.json",
+  "pretrains": [
+    "configs/pretrain_1to7.json",
+    "configs/pretrain_7to9.json",
+    "configs/pretrain_1to79.json"
+  ],
+  "tasks": [
+    "configs/task_7_thick.json",
+    "configs/task_7_rare.json",
+    "configs/task_7_slant.json",
+    "configs/task_9_thick.json",
+    "configs/task_79_select9.json"
+  ],
+  "finetunes": [
+    "configs/finetune_grpo_loo.json",
+    "configs/finetune_ea_grpo.json",
+    "configs/finetune_ea_then_grpo.json",
+    "configs/finetune_dpok.json",
+    "configs/finetune_flow_grpo.json",
+    "configs/finetune_ram_local.json",
+    "configs/finetune_am.json"
+  ],
+  "oracles": [
+    "configs/oracle_matching.json"
+  ],
+  "execution": "explicit_commands_only_no_auto_launch",
+  "stage_order": [
+    "evaluator_fit_and_VAL_gate",
+    "one_base_pretrain_then_VAL_quality_gate",
+    "freeze_VAL_threshold_and_rare_success_diagnostics",
+    "one_seed_pilot_all_methods_plus_privileged_oracle",
+    "expand_seeds_only_after_pilot_review",
+    "TEST_evaluation_only"
+  ],
+  "status": "proposed_not_executed"
+}

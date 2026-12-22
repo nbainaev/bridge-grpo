@@ -1,0 +1,29 @@
+{
+  "ea_full": {
+    "pilot_failed_groups": 44,
+    "proposal_paths": 176,
+    "proposal_successes": 18,
+    "proposal_success_fraction": 0.10227272727272728,
+    "groups_with_at_least_one_proposal_success": 13,
+    "group_success_fraction": 0.29545454545454547,
+    "note": "Descriptive count from first batch before any controller update, one legacy base."
+  },
+  "ea_drift_only": {
+    "pilot_failed_groups": 44,
+    "proposal_paths": 176,
+    "proposal_successes": 18,
+    "proposal_success_fraction": 0.10227272727272728,
+    "groups_with_at_least_one_proposal_success": 13,
+    "group_success_fraction": 0.29545454545454547,
+    "note": "Descriptive count from first batch before any controller update, one legacy base."
+  },
+  "split_only": {
+    "pilot_failed_groups": 44,
+    "proposal_paths": 176,
+    "proposal_successes": 1,
+    "proposal_success_fraction": 0.005681818181818182,
+    "groups_with_at_least_one_proposal_success": 1,
+    "group_success_fraction": 0.022727272727272728,
+    "note": "Descriptive count from first batch before any controller update, one legacy base."
+  }
+}

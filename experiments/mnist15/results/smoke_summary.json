@@ -1,0 +1,71 @@
+{
+  "runs": [
+    {
+      "method": "am",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 11.86085095800081,
+      "loss": 0.01399881113320589
+    },
+    {
+      "method": "dpok",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 29.741261071001645,
+      "loss": 0.0
+    },
+    {
+      "method": "ea_anneal",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 9.19072137600233,
+      "loss": 0.0
+    },
+    {
+      "method": "ea_grpo",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 6.549846748999698,
+      "loss": 0.0
+    },
+    {
+      "method": "flow_grpo",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 11.408808074997069,
+      "loss": 0.0
+    },
+    {
+      "method": "grpo",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 6.563503732002573,
+      "loss": 0.0
+    },
+    {
+      "method": "gt_matching",
+      "status": "completed",
+      "queries": 0,
+      "updates": 1,
+      "seconds": 3.612036459002411,
+      "loss": 1.1230683326721191
+    },
+    {
+      "method": "ram_local",
+      "status": "completed",
+      "queries": 32,
+      "updates": 1,
+      "seconds": 6.911272262997954,
+      "loss": 0.0
+    }
+  ],
+  "smoke_envelope_denominator": 30,
+  "main_envelope_denominator": 29,
+  "note": "Initial one-batch validation-only smoke verified all algorithm branches. Before main, envelope was aligned with fixed-proposal diagnostic using denominator K=29; AM/GT reward-policy metadata was clarified. No held-out result or main setting selected from these smoke outcomes."
+}

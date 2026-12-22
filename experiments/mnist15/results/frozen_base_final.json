@@ -1,0 +1,272 @@
+{
+  "study": "mnist15",
+  "role": "frozen-base evaluation with matched final source/noise samples; no optimization",
+  "base_hash": "08e17d3bcd50163db6e81a46bd0e207e3772103a9b3c54bdda26c9e5b8656478",
+  "specifications": {
+    "2101": {
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27301
+    },
+    "2102": {
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27302
+    },
+    "2103": {
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27303
+    }
+  },
+  "rows": [
+    {
+      "seed": 2101,
+      "metrics": {
+        "reward": 0.0520833320915699,
+        "reward_class": 0.9192708134651184,
+        "independent_class": 0.8411458134651184,
+        "independent_success": 0.0390625,
+        "attribute": 0.0625,
+        "ink": 0.13096147775650024,
+        "independent_confidence": 0.8081989288330078,
+        "n": 384,
+        "kl": 0.0,
+        "kl_max": 0.0,
+        "raw_endpoint_rms": 9.108081817626953,
+        "centroid_shift": 0.05146343633532524,
+        "feature_spread": 0.5151030421257019,
+        "source_indices_sha256": "cb712731a1723c57e6c9c3139c2ea9b415c67525437dfe3768b7472fed878a99",
+        "sw1_global": 0.25975896448920843,
+        "sw1_real_subtype": 0.2328110816121923,
+        "sw1_real_class": 0.25495202136708905
+      },
+      "seconds": 65.87309424799969,
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27301
+    },
+    {
+      "seed": 2102,
+      "metrics": {
+        "reward": 0.0364583320915699,
+        "reward_class": 0.9114583134651184,
+        "independent_class": 0.8489583134651184,
+        "independent_success": 0.03125,
+        "attribute": 0.0546875,
+        "ink": 0.13002455234527588,
+        "independent_confidence": 0.8230016231536865,
+        "n": 384,
+        "kl": 0.0,
+        "kl_max": 0.0,
+        "raw_endpoint_rms": 9.129179954528809,
+        "centroid_shift": 0.04880033805966377,
+        "feature_spread": 0.5122851133346558,
+        "source_indices_sha256": "44f4affea88978a05e214a55b5d032b4e5cf6a5d60e8fb16da7d80bc5b1a3913",
+        "sw1_global": 0.2689294171965371,
+        "sw1_real_subtype": 0.22958914849248627,
+        "sw1_real_class": 0.24392930122032097
+      },
+      "seconds": 56.80007530399962,
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27302
+    },
+    {
+      "seed": 2103,
+      "metrics": {
+        "reward": 0.0442708320915699,
+        "reward_class": 0.8697916865348816,
+        "independent_class": 0.8151041865348816,
+        "independent_success": 0.03125,
+        "attribute": 0.0572916679084301,
+        "ink": 0.1313656121492386,
+        "independent_confidence": 0.7789180874824524,
+        "n": 384,
+        "kl": 0.0,
+        "kl_max": 0.0,
+        "raw_endpoint_rms": 9.119987487792969,
+        "centroid_shift": 0.05010288953781128,
+        "feature_spread": 0.5404413938522339,
+        "source_indices_sha256": "04121b32376505b2756878a89b912bdd52604da7a6a06ba208ce595bab721b53",
+        "sw1_global": 0.25102234040955856,
+        "sw1_real_subtype": 0.24271198203824795,
+        "sw1_real_class": 0.2644315378380416
+      },
+      "seconds": 56.55305839299763,
+      "split": "test",
+      "n": 384,
+      "evaluation_seed": 27303
+    }
+  ],
+  "total_evaluation_reward_queries": 1152,
+  "training_reward_queries": 0,
+  "summary": {
+    "reward": {
+      "n": 3,
+      "mean": 0.0442708320915699,
+      "sd": 0.0078125,
+      "median": 0.0442708320915699,
+      "min": 0.0364583320915699,
+      "max": 0.0520833320915699,
+      "ci95_low": 0.024863506218520445,
+      "ci95_high": 0.06367815796461936,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "reward_class": {
+      "n": 3,
+      "mean": 0.9001736044883728,
+      "sd": 0.02659989648404677,
+      "median": 0.9114583134651184,
+      "min": 0.8697916865348816,
+      "max": 0.9192708134651184,
+      "ci95_low": 0.8340957985036972,
+      "ci95_high": 0.9662514104730484,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_class": {
+      "n": 3,
+      "mean": 0.8350694378217062,
+      "sd": 0.01772617367826562,
+      "median": 0.8411458134651184,
+      "min": 0.8151041865348816,
+      "max": 0.8489583134651184,
+      "ci95_low": 0.7910351813024905,
+      "ci95_high": 0.8791036943409218,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_success": {
+      "n": 3,
+      "mean": 0.033854166666666664,
+      "sd": 0.004510548978043952,
+      "median": 0.03125,
+      "min": 0.03125,
+      "max": 0.0390625,
+      "ci95_low": 0.022649341849610774,
+      "ci95_high": 0.045058991483722555,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "attribute": {
+      "n": 3,
+      "mean": 0.058159722636143364,
+      "sd": 0.0039779301552728425,
+      "median": 0.0572916679084301,
+      "min": 0.0546875,
+      "max": 0.0625,
+      "ci95_low": 0.04827799632272125,
+      "ci95_high": 0.06804144894956549,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "ink": {
+      "n": 3,
+      "mean": 0.13078388075033823,
+      "sd": 0.0006879432185140028,
+      "median": 0.13096147775650024,
+      "min": 0.13002455234527588,
+      "max": 0.1313656121492386,
+      "ci95_low": 0.1290749350576847,
+      "ci95_high": 0.13249282644299176,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "independent_confidence": {
+      "n": 3,
+      "mean": 0.803372879823049,
+      "sd": 0.022434517848711102,
+      "median": 0.8081989288330078,
+      "min": 0.7789180874824524,
+      "max": 0.8230016231536865,
+      "ci95_low": 0.7476424479901298,
+      "ci95_high": 0.8591033116559681,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "kl": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "kl_max": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "raw_endpoint_rms": {
+      "n": 3,
+      "mean": 9.119083086649576,
+      "sd": 0.010578104804429068,
+      "median": 9.119987487792969,
+      "min": 9.108081817626953,
+      "max": 9.129179954528809,
+      "ci95_low": 9.092805617586047,
+      "ci95_high": 9.145360555713106,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "centroid_shift": {
+      "n": 3,
+      "mean": 0.05012222131093343,
+      "sd": 0.0013316543825433109,
+      "median": 0.05010288953781128,
+      "min": 0.04880033805966377,
+      "max": 0.05146343633532524,
+      "ci95_low": 0.04681420844023999,
+      "ci95_high": 0.05343023418162687,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "feature_spread": {
+      "n": 3,
+      "mean": 0.5226098497708639,
+      "sd": 0.015506713188559134,
+      "median": 0.5151030421257019,
+      "min": 0.5122851133346558,
+      "max": 0.5404413938522339,
+      "ci95_low": 0.48408903875386794,
+      "ci95_high": 0.5611306607878599,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_global": {
+      "n": 3,
+      "mean": 0.25990357403176806,
+      "sd": 0.008954414202142765,
+      "median": 0.25975896448920843,
+      "min": 0.25102234040955856,
+      "max": 0.2689294171965371,
+      "ci95_low": 0.23765957602559246,
+      "ci95_high": 0.28214757203794366,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_real_subtype": {
+      "n": 3,
+      "mean": 0.23503740404764217,
+      "sd": 0.006838828390695489,
+      "median": 0.2328110816121923,
+      "min": 0.22958914849248627,
+      "max": 0.24271198203824795,
+      "ci95_low": 0.2180488125381267,
+      "ci95_high": 0.25202599555715766,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    },
+    "sw1_real_class": {
+      "n": 3,
+      "mean": 0.2544376201418172,
+      "sd": 0.010260793490158146,
+      "median": 0.25495202136708905,
+      "min": 0.24392930122032097,
+      "max": 0.2644315378380416,
+      "ci95_low": 0.22894839608043305,
+      "ci95_high": 0.27992684420320135,
+      "ci_scope": "Exploratory evaluation-source/noise-seed interval on one fixed base; no trained-controller or pretraining variation."
+    }
+  },
+  "caveat": "Variation here is evaluation source/noise sampling on one fixed base, not variation across pretrained models."
+}

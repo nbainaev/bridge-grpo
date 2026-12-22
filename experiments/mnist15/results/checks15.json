@@ -1,0 +1,92 @@
+{
+  "manifest_hash_checks": [
+    {
+      "file": "weights/backbone_end.pt",
+      "sha256": "65d3776686ab999372c33911ece35fd8dd6fd1b20fc84acd1fcc39f25a5da5c7",
+      "passed": true
+    },
+    {
+      "file": "weights/finetuning_end.pt",
+      "sha256": "6d845be1fba0adf666e87830036af12462d0cfaeb9070fe52f0d604d1604cc86",
+      "passed": true
+    },
+    {
+      "file": "weights/scaler.pt",
+      "sha256": "1421eeba8c927f343cb91455bb1a28bea8312731a7acf156baa8e02fa1ca9db4",
+      "passed": true
+    }
+  ],
+  "whitened_likelihood_ratio_max_abs_error": 1.687538997430238e-14,
+  "conditional_gaussian_kl": {
+    "exact": 0.01976470588235294,
+    "monte_carlo": 0.01998422726988261,
+    "standard_error": 0.0006287241983947006,
+    "dimensions": 17
+  },
+  "deterministic_final_vjp_max_abs_error": 0.0,
+  "ram_local_whitened_scaling": "passed; V*J_ref.T*eps, no extra 1/s",
+  "checkpoint_loading": {
+    "parameters_per_direction": 84529,
+    "backward_matches_backward_state": true,
+    "backward_squared_distance_to_wrong_forward_state": 721.2146002666559
+  },
+  "normalization_roundtrip_max_abs_error": 5.960464477539063e-08,
+  "adapter_noise": {
+    "upstream": {
+      "expected_variance_nonfinal": 0.011111111111111112,
+      "empirical_variance_nonfinal": 0.011162656642056934,
+      "final_residual_max_abs": 4.76837158203125e-07,
+      "final_step_is_noiseless": true,
+      "standard_em": null
+    },
+    "euler": {
+      "expected_variance_nonfinal": 0.3333333333333333,
+      "empirical_variance_nonfinal": 0.3348796771406567,
+      "final_residual_max_abs": 4.76837158203125e-07,
+      "final_step_is_noiseless": true,
+      "standard_em": false
+    }
+  },
+  "tilt_counterexample": {
+    "source": [
+      0.5,
+      0.5
+    ],
+    "transition": [
+      [
+        0.99,
+        0.01
+      ],
+      [
+        0.1,
+        0.9
+      ]
+    ],
+    "conditional_tilt_endpoint": [
+      0.4596229458614779,
+      0.540377054138522
+    ],
+    "global_tilt_endpoint": [
+      0.1069676153091266,
+      0.8930323846908734
+    ],
+    "source_under_global_path_tilt": [
+      0.1069676153091266,
+      0.8930323846908734
+    ],
+    "interpretation": "Keeping the source fixed and reward/path-KL optimization does not imply the global endpoint tilt."
+  },
+  "implementation": {
+    "status": "passed",
+    "dtype": "float64 synthetic drift/control",
+    "bgt_layout": true,
+    "recurrent_equation_max_abs_error": 0.0,
+    "source_exactly_preserved": true,
+    "deterministic_final_exact": true,
+    "ram_scaling_error": 8.526512829121202e-14,
+    "am_current_state_scaling_error": 5.963111948670274e-19,
+    "controller_parameters": 1645
+  },
+  "status": "passed",
+  "scope": "Mathematical/adapter checks on TRAIN inputs only; no model optimization, no test reads."
+}

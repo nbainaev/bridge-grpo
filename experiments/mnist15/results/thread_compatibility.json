@@ -1,0 +1,11 @@
+{
+  "paths": 8,
+  "source": "FIT",
+  "reward_queries": 0,
+  "optimizer_updates": 0,
+  "max_abs_normalized": 0.0,
+  "max_abs_pixel": 0.0,
+  "all_finite": true,
+  "tolerance_normalized": 0.0005,
+  "caveat": "Fixed-input forward numerical check, not bitwise equivalence of entire training trajectories; no reward data used for runtime choice."
+}

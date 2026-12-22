@@ -1,0 +1,248 @@
+[
+  {
+    "config": {
+      "seed": 401,
+      "stages": 30,
+      "steps_per_direction": 400,
+      "pool": 8192,
+      "batch": 256,
+      "architecture_width": 128,
+      "n_euler_steps": 40,
+      "sigma": 0.75,
+      "component_std": 0.19,
+      "training_endpoints": "balanced modes; within-mode Gaussian",
+      "lr_initial": 0.001,
+      "lr_final": 0.00025,
+      "lr_schedule": "linear in last 10 stages",
+      "validation_n": 4096,
+      "validation_seed": 24680,
+      "test_n": 32768,
+      "test_seed": 97531,
+      "selection": "minimum mean forward/reverse validation SW1, stages>=10",
+      "no_downstream_reward": true,
+      "threads": 1,
+      "parameters_per_direction": 17282
+    },
+    "selected_stage": 30,
+    "selected_validation_score": 0.06650911244195776,
+    "seconds_total": 61.532287347999954,
+    "test": {
+      "n": 32768,
+      "seed": 97531,
+      "forward_SW1": 0.05758064358863972,
+      "reverse_SW1": 0.06395357365810501,
+      "forward_mode_mass": [
+        0.223297119140625,
+        0.280242919921875,
+        0.231109619140625,
+        0.265350341796875
+      ],
+      "reverse_mode_mass": [
+        0.27996826171875,
+        0.222747802734375,
+        0.279541015625,
+        0.217742919921875
+      ],
+      "upper": 0.4964599609375,
+      "target_radius_042": 0.701263427734375,
+      "source_to_target_mass": [
+        [
+          0.169281005859375,
+          0.081634521484375,
+          0.00201416015625,
+          0.000762939453125
+        ],
+        [
+          0.050506591796875,
+          0.194366455078125,
+          0.000640869140625,
+          0.002227783203125
+        ],
+        [
+          0.00238037109375,
+          0.001434326171875,
+          0.174346923828125,
+          0.072998046875
+        ],
+        [
+          0.001129150390625,
+          0.0028076171875,
+          0.054107666015625,
+          0.189361572265625
+        ]
+      ],
+      "upper_given_source_mode": [
+        0.010946709662675858,
+        0.011579207144677639,
+        0.9848116636276245,
+        0.9840878248214722
+      ],
+      "selection_score": 0.06076710862337237
+    },
+    "base_sha256": "e478961e1e7a4bb05a134f2d41a199c0e55425fe40e69ccc0ef853075bacf9d1"
+  },
+  {
+    "config": {
+      "seed": 402,
+      "stages": 30,
+      "steps_per_direction": 400,
+      "pool": 8192,
+      "batch": 256,
+      "architecture_width": 128,
+      "n_euler_steps": 40,
+      "sigma": 0.75,
+      "component_std": 0.19,
+      "training_endpoints": "balanced modes; within-mode Gaussian",
+      "lr_initial": 0.001,
+      "lr_final": 0.00025,
+      "lr_schedule": "linear in last 10 stages",
+      "validation_n": 4096,
+      "validation_seed": 24680,
+      "test_n": 32768,
+      "test_seed": 97531,
+      "selection": "minimum mean forward/reverse validation SW1, stages>=10",
+      "no_downstream_reward": true,
+      "threads": 1,
+      "parameters_per_direction": 17282
+    },
+    "selected_stage": 27,
+    "selected_validation_score": 0.07904061425655054,
+    "seconds_total": 73.46691679699961,
+    "test": {
+      "n": 32768,
+      "seed": 97531,
+      "forward_SW1": 0.07058233315461453,
+      "reverse_SW1": 0.07230108174345305,
+      "forward_mode_mass": [
+        0.20281982421875,
+        0.302581787109375,
+        0.216217041015625,
+        0.27838134765625
+      ],
+      "reverse_mode_mass": [
+        0.27313232421875,
+        0.228546142578125,
+        0.260833740234375,
+        0.23748779296875
+      ],
+      "upper": 0.494598388671875,
+      "target_radius_042": 0.691925048828125,
+      "source_to_target_mass": [
+        [
+          0.155670166015625,
+          0.0958251953125,
+          0.0013427734375,
+          0.0008544921875
+        ],
+        [
+          0.04296875,
+          0.202178955078125,
+          0.00048828125,
+          0.002105712890625
+        ],
+        [
+          0.00299072265625,
+          0.00164794921875,
+          0.16552734375,
+          0.08099365234375
+        ],
+        [
+          0.001190185546875,
+          0.0029296875,
+          0.048858642578125,
+          0.194427490234375
+        ]
+      ],
+      "upper_given_source_mode": [
+        0.008661133237183094,
+        0.010470558889210224,
+        0.9815309643745422,
+        0.9833477139472961
+      ],
+      "selection_score": 0.07144170744903379
+    },
+    "base_sha256": "32ae7bd8a6e094edf05b2efee122d78adda05a9c3511e0bc3252b19152508ba8"
+  },
+  {
+    "config": {
+      "seed": 403,
+      "stages": 30,
+      "steps_per_direction": 400,
+      "pool": 8192,
+      "batch": 256,
+      "architecture_width": 128,
+      "n_euler_steps": 40,
+      "sigma": 0.75,
+      "component_std": 0.19,
+      "training_endpoints": "balanced modes; within-mode Gaussian",
+      "lr_initial": 0.001,
+      "lr_final": 0.00025,
+      "lr_schedule": "linear in last 10 stages",
+      "validation_n": 4096,
+      "validation_seed": 24680,
+      "test_n": 32768,
+      "test_seed": 97531,
+      "selection": "minimum mean forward/reverse validation SW1, stages>=10",
+      "no_downstream_reward": true,
+      "threads": 1,
+      "parameters_per_direction": 17282
+    },
+    "selected_stage": 30,
+    "selected_validation_score": 0.06022553334729965,
+    "seconds_total": 56.91904951500055,
+    "test": {
+      "n": 32768,
+      "seed": 97531,
+      "forward_SW1": 0.04296290046103662,
+      "reverse_SW1": 0.05644462614649671,
+      "forward_mode_mass": [
+        0.232086181640625,
+        0.266876220703125,
+        0.241302490234375,
+        0.259735107421875
+      ],
+      "reverse_mode_mass": [
+        0.27130126953125,
+        0.236083984375,
+        0.26971435546875,
+        0.222900390625
+      ],
+      "upper": 0.50103759765625,
+      "target_radius_042": 0.74114990234375,
+      "source_to_target_mass": [
+        [
+          0.17559814453125,
+          0.073638916015625,
+          0.00341796875,
+          0.00103759765625
+        ],
+        [
+          0.053985595703125,
+          0.190185546875,
+          0.00103759765625,
+          0.002532958984375
+        ],
+        [
+          0.001617431640625,
+          0.000823974609375,
+          0.181182861328125,
+          0.067535400390625
+        ],
+        [
+          0.000885009765625,
+          0.002227783203125,
+          0.0556640625,
+          0.188629150390625
+        ]
+      ],
+      "upper_given_source_mode": [
+        0.017562853172421455,
+        0.014412417076528072,
+        0.9902794361114502,
+        0.9874182939529419
+      ],
+      "selection_score": 0.04970376330376666
+    },
+    "base_sha256": "3b49c122a7e43b732d230fea854a8c306fe995b7f1ba962809cdb50db5f2138d"
+  }
+]

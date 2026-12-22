@@ -1,0 +1,45 @@
+{
+  "paths": 32,
+  "steps": 30,
+  "reward_queries": 0,
+  "optimizer_updates": 0,
+  "order": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "context": "During three-worker main; API/runtime allocation diagnostic, not a model hyperparameter search.",
+  "trials": [
+    {
+      "threads": 1,
+      "wall": 4.427216492000298,
+      "cpu": 1.3158419949999995
+    },
+    {
+      "threads": 2,
+      "wall": 4.299570979001146,
+      "cpu": 3.168790263
+    },
+    {
+      "threads": 2,
+      "wall": 4.302951147001295,
+      "cpu": 3.142484217
+    },
+    {
+      "threads": 1,
+      "wall": 4.033452191000833,
+      "cpu": 1.2187710079999992
+    }
+  ],
+  "median": {
+    "1": {
+      "wall": 4.230334341500566,
+      "cpu": 1.2673065014999993
+    },
+    "2": {
+      "wall": 4.3012610630012205,
+      "cpu": 3.15563724
+    }
+  }
+}

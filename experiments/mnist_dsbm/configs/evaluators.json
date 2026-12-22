@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "evaluators",
+  "name": "frozen_reward_and_independent_evaluators",
+  "test_only": false,
+  "data": {
+    "root": "data/mnist",
+    "split_seed": 1601,
+    "val_fraction": 0.15,
+    "image_size": 32
+  },
+  "train_partition": "fit",
+  "selection_partition": "val",
+  "evaluation_partition": "test",
+  "evaluators": {
+    "seed": 1601,
+    "device": "cpu",
+    "steps": 1200,
+    "batch_size": 128,
+    "lr": 0.001,
+    "width": 16,
+    "feature_dim": 64,
+    "eval_every": 100,
+    "feature_samples": 4096,
+    "projections": 64
+  }
+}

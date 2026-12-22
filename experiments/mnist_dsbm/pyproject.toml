@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bridge-mnist"
+version = "0.1.0"
+description = "From-scratch MNIST DSBM-IMF and terminal-reward fine-tuning research harness"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "MNIST DSBM research contributors"}]
+dependencies = [
+  "torch>=2.2,<3",
+  "numpy>=1.26,<=2.3.5",
+  "Pillow>=10,<14",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+bridge-mnist = "bridge_mnist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Standard-library unittest is used; pytest is not a dependency. Data, configs,
+# and reports ship in the research archive, separately from the Python wheel.
+# uv selects official CPU torch on Linux/Windows to avoid pulling CUDA runtime
+# packages for this CPU-ready harness. Other installers can install the correct
+# torch build first; GPU users should deliberately override this source.
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

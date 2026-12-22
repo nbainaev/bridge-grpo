@@ -1,0 +1,24 @@
+{
+  "1_to_7": {
+    "n": 8,
+    "seconds": 0.1864051160000031,
+    "shape": [
+      8,
+      31,
+      1024
+    ],
+    "finite": true
+  },
+  "7_to_9": {
+    "n": 8,
+    "seconds": 0.18455531900002597,
+    "shape": [
+      8,
+      31,
+      1024
+    ],
+    "finite": true
+  },
+  "params_per_direction": 84529,
+  "backward_finite": true
+}

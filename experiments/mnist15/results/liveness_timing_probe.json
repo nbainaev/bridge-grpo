@@ -1,0 +1,7 @@
+{
+  "wall": 8.065620728000795,
+  "cpu": 5.884833157,
+  "paths": 32,
+  "threads": 2,
+  "reason": "Diagnose prolonged lack of progress output; inputs synthetic; no reward calls"
+}

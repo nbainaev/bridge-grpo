@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "task",
+  "name": "one_to_seven_right_slant",
+  "test_only": false,
+  "data": {
+    "root": "data/mnist",
+    "split_seed": 1601,
+    "val_fraction": 0.15,
+    "image_size": 32
+  },
+  "pretrain_config": "configs/pretrain_1to7.json",
+  "target_classes": [
+    7
+  ],
+  "attribute": {
+    "kind": "slant",
+    "threshold_mode": "fixed",
+    "threshold": 0.15
+  },
+  "calibration_partition": "val",
+  "calibration": {
+    "samples": 2048,
+    "groups": 128,
+    "group_size": 8,
+    "seed": 1701,
+    "min_accepted": 64
+  },
+  "reward": {
+    "kind": "terminal_binary",
+    "intermediate_rewards": false,
+    "evaluator": "frozen_reward_classifier"
+  },
+  "evaluation": {
+    "partition": "test",
+    "samples": 256
+  },
+  "source_preserved": true,
+  "tilt_interpretation": "conditional_fixed_source_no_global_TSBM_claim"
+}

@@ -1,0 +1,12 @@
+{
+  "data": "Existing validation64groups x8paths; derived diagnostic, no new reward calls",
+  "accepted_paths": 18,
+  "groups": 64,
+  "source_groups_with_accepted_paths": 6,
+  "two_largest_source_share_among_accepted": 0.7777777777777778,
+  "empirical_source_ESS_after_hard_acceptance": 3.1153846153846154,
+  "uniform_source_ESS_before": 64,
+  "constant_p_mixed_probability_from_global_p": 0.24897238942173094,
+  "observed_mixed_fraction": 0.078125,
+  "interpretation": "Hypothetical terminal rejection or joint global reweighting would concentrate sampled source identities. Actual RL keeps uniform source draws. Finite8-path conditional estimates, not a population impossibility theorem or proof of achieved TSBM."
+}
